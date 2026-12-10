@@ -373,11 +373,84 @@
       margin-bottom: 4px;
     }
 
+    p.interview-q {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 0 0 3px;
+      padding: 2.5px 7px;
+      background: #FAF9F7;
+      border-left: 2px solid #DCDCD7;
+      font-size: 9pt;
+      line-height: 1.38;
+      color: #1A1A1A;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    p.interview-q .q-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.1pt;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .meta-id-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 14px;
+      padding: 8px 11px;
+      border: 1px solid #E2E1DD;
+      border-left: 2.5px solid var(--accent, #BC8275);
+      background: #FAF9F7;
+      font-size: 8.7pt;
+      line-height: 1.45;
+      color: #1F1F1F;
+    }
+
+    .chapter-compact {
+      font-size: 9.15pt;
+      line-height: 1.46;
+    }
+
+    .chapter-compact .doc-section {
+      margin-bottom: 7px;
+    }
+
+    .chapter-compact h3 {
+      margin: 9px 0 4px;
+      font-size: 10.8pt;
+    }
+
+    .chapter-compact p {
+      margin-bottom: 4.5px;
+    }
+
+    .chapter-compact .acad-quote {
+      margin: 6px 0;
+      padding: 5px 11px;
+    }
+
+    .chapter-compact .eq-grid {
+      margin: 5px 0 6px;
+    }
+
+    .chapter-compact .eq-box {
+      padding: 6px 9px;
+    }
+
+    .keep-together {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
     .method-note {
-      font-size: 8.4pt;
+      font-size: 8.3pt;
       font-style: italic;
       color: #525252;
-      margin-bottom: 9px;
+      margin: 4px 0 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .acad-quote {
@@ -701,7 +774,7 @@
     .board-frame img {
       display: block;
       width: 100%;
-      max-height: 92mm;
+      max-height: 82mm;
       height: auto;
       object-fit: contain;
       margin: 0 auto;
@@ -731,8 +804,8 @@
     }
 
     .fig-compact img {
-      max-height: 58mm;
-      max-width: 105mm;
+      max-height: 44mm;
+      max-width: 96mm;
     }
 
     .fig-medium img {
@@ -862,6 +935,59 @@
     .gif-plate.compact .gif-main-frame { align-self: center; }
     .gif-plate.compact .gif-main-frame img { max-height: 44mm; }
 
+    .gif-stage-side {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 6px;
+      align-items: stretch;
+      width: 100%;
+    }
+
+    .gif-plate.compact .gif-stage-side .gif-main-frame {
+      margin: 0;
+      width: 100%;
+      height: 52mm;
+      display: block;
+      background: #141414;
+      padding: 0;
+      border: 1px solid #D5D5D2;
+      overflow: hidden;
+    }
+
+    .gif-plate.compact .gif-stage-side .gif-main-frame img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      max-width: none;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .gif-strip-vert {
+      display: grid;
+      grid-template-rows: repeat(3, 1fr);
+      gap: 4px;
+      height: 52mm;
+    }
+
+    .gif-strip-vert .strip-cell {
+      height: 100%;
+    }
+
+    .gif-strip-vert .strip-cell img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+    }
+
+    .media-duo .gif-plate.compact .gif-stage-side .gif-main-frame,
+    .media-duo .gif-strip-vert {
+      height: 46mm;
+    }
+
     .gif-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -888,6 +1014,10 @@
       display: block;
     }
 
+    .gif-strip-vert .strip-cell img {
+      height: 100%;
+    }
+
     .strip-idx {
       position: absolute;
       right: 3px;
@@ -912,8 +1042,8 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      align-items: start;
-      margin: 10px 0 13px;
+      align-items: stretch;
+      margin: 10px 0 12px;
       break-inside: avoid;
       page-break-inside: avoid;
     }
@@ -924,7 +1054,7 @@
     }
 
     .media-duo .fig-cell img {
-      max-height: 68mm;
+      max-height: 52mm;
       max-width: 100%;
     }
 
@@ -981,7 +1111,7 @@
       <span>EM PROCESSO. · EDIÇÃO DIGITAL DE REFERÊNCIA</span>
       <span class="html-bar-actions">
         <button type="button" id="toggle-motion-btn" class="motion-toggle-btn" aria-pressed="false">Pausar animações</button>
-        <a href="./2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf" download="2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf">PDF Académico</a>
+        <a href="../../public/documents/2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf" download="2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf">PDF Académico</a>
       </span>
     </div>
 
@@ -996,7 +1126,7 @@
         <div class="film-swatches" aria-hidden="true"><span class="swatch" style="background:#BC8275" title="Capítulo 01"></span><span class="swatch" style="background:#8D9F83" title="Capítulo 02"></span><span class="swatch" style="background:#8099B2" title="Capítulo 03"></span><span class="swatch" style="background:#C7B177" title="Capítulo 04"></span><span class="swatch" style="background:#A48CB2" title="Capítulo 05"></span><span class="swatch" style="background:#B78A73" title="Capítulo 06"></span><span class="swatch" style="background:#789E98" title="Capítulo 07"></span><span class="swatch" style="background:#C39CA7" title="Capítulo 08"></span><span class="swatch" style="background:#9DA782" title="Capítulo 09"></span><span class="swatch" style="background:#8B94B3" title="Capítulo 10"></span><span class="swatch" style="background:#BE8D7D" title="Capítulo 11"></span><span class="swatch" style="background:#AD9F8B" title="Capítulo 12"></span><span class="swatch" style="background:#B5A5C2" title="Capítulo 13"></span></div>
         <h1 class="cover-title">EM PROCESSO.</h1>
         <p class="cover-subtitle">Diário de bordo de uma aprendizagem em internacionalização.</p>
-        <p class="cover-edition-note">Documento académico integral · 13 capítulos · 18 fotografias · 4 quadros visuais · evidências audiovisuais</p>
+        <p class="cover-edition-note">Documento académico integral · 13 capítulos · seleção representativa de 18 fotografias (de 28 no website) · 4 quadros visuais · evidências audiovisuais</p>
       </div>
 
       <div class="cover-meta">
@@ -1016,7 +1146,7 @@
     <!-- ÍNDICE -->
     <section class="toc-page">
       <div class="toc-header">
-        <p class="eyebrow">ESTRUTURA INTEGRAL · 13 CAPÍTULOS</p>
+        <p class="eyebrow">ESTRUTURA INTEGRAL · 13 CAPÍTULOS · ÍNDICE CLICÁVEL</p>
         <h1>Índice</h1>
       </div>
       <table class="toc-table">
@@ -1024,111 +1154,111 @@
           
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#BC8275"></span></td>
-          <td class="toc-id">01</td>
+          <td class="toc-id"><a href="#cap-01" class="toc-link">01</a></td>
           <td class="toc-title"><a href="#cap-01" class="toc-link">Apresentação</a></td>
-          <td class="toc-pnum">3</td>
+          <td class="toc-pnum"><a href="#cap-01" class="toc-link">3</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8D9F83"></span></td>
-          <td class="toc-id">02</td>
+          <td class="toc-id"><a href="#cap-02" class="toc-link">02</a></td>
           <td class="toc-title"><a href="#cap-02" class="toc-link">Identidade e expectativas</a></td>
-          <td class="toc-pnum">5</td>
+          <td class="toc-pnum"><a href="#cap-02" class="toc-link">4</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8099B2"></span></td>
-          <td class="toc-id">03</td>
+          <td class="toc-id"><a href="#cap-03" class="toc-link">03</a></td>
           <td class="toc-title"><a href="#cap-03" class="toc-link">A AlibiJá e o Design Thinking</a></td>
-          <td class="toc-pnum">9</td>
+          <td class="toc-pnum"><a href="#cap-03" class="toc-link">8</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#C7B177"></span></td>
-          <td class="toc-id">04</td>
+          <td class="toc-id"><a href="#cap-04" class="toc-link">04</a></td>
           <td class="toc-title"><a href="#cap-04" class="toc-link">Investigação e definição do problema</a></td>
-          <td class="toc-pnum">12</td>
+          <td class="toc-pnum"><a href="#cap-04" class="toc-link">11</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#A48CB2"></span></td>
-          <td class="toc-id">05</td>
+          <td class="toc-id"><a href="#cap-05" class="toc-link">05</a></td>
           <td class="toc-title"><a href="#cap-05" class="toc-link">Ideação e responsabilidade</a></td>
-          <td class="toc-pnum">16</td>
+          <td class="toc-pnum"><a href="#cap-05" class="toc-link">14</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#B78A73"></span></td>
-          <td class="toc-id">06</td>
+          <td class="toc-id"><a href="#cap-06" class="toc-link">06</a></td>
           <td class="toc-title"><a href="#cap-06" class="toc-link">Prototipagem, teste e iteração</a></td>
-          <td class="toc-pnum">18</td>
+          <td class="toc-pnum"><a href="#cap-06" class="toc-link">15</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#789E98"></span></td>
-          <td class="toc-id">07</td>
+          <td class="toc-id"><a href="#cap-07" class="toc-link">07</a></td>
           <td class="toc-title"><a href="#cap-07" class="toc-link">Colaboração e contributo individual</a></td>
-          <td class="toc-pnum">20</td>
+          <td class="toc-pnum"><a href="#cap-07" class="toc-link">17</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#C39CA7"></span></td>
-          <td class="toc-id">08</td>
+          <td class="toc-id"><a href="#cap-08" class="toc-link">08</a></td>
           <td class="toc-title"><a href="#cap-08" class="toc-link">Modelo de negócio e financiamento</a></td>
-          <td class="toc-pnum">23</td>
+          <td class="toc-pnum"><a href="#cap-08" class="toc-link">20</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#9DA782"></span></td>
-          <td class="toc-id">09</td>
+          <td class="toc-id"><a href="#cap-09" class="toc-link">09</a></td>
           <td class="toc-title"><a href="#cap-09" class="toc-link">Internacionalização e viabilidade</a></td>
-          <td class="toc-pnum">25</td>
+          <td class="toc-pnum"><a href="#cap-09" class="toc-link">22</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8B94B3"></span></td>
-          <td class="toc-id">10</td>
+          <td class="toc-id"><a href="#cap-10" class="toc-link">10</a></td>
           <td class="toc-title"><a href="#cap-10" class="toc-link">Curveball: diagnóstico e alternativas</a></td>
-          <td class="toc-pnum">34</td>
+          <td class="toc-pnum"><a href="#cap-10" class="toc-link">30</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#BE8D7D"></span></td>
-          <td class="toc-id">11</td>
+          <td class="toc-id"><a href="#cap-11" class="toc-link">11</a></td>
           <td class="toc-title"><a href="#cap-11" class="toc-link">Curveball: decisão e adaptação</a></td>
-          <td class="toc-pnum">37</td>
+          <td class="toc-pnum"><a href="#cap-11" class="toc-link">33</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#AD9F8B"></span></td>
-          <td class="toc-id">12</td>
+          <td class="toc-id"><a href="#cap-12" class="toc-link">12</a></td>
           <td class="toc-title"><a href="#cap-12" class="toc-link">Reflexão e evolução pessoal</a></td>
-          <td class="toc-pnum">42</td>
+          <td class="toc-pnum"><a href="#cap-12" class="toc-link">38</a></td>
         </tr>
       
 
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#B5A5C2"></span></td>
-          <td class="toc-id">13</td>
+          <td class="toc-id"><a href="#cap-13" class="toc-link">13</a></td>
           <td class="toc-title"><a href="#cap-13" class="toc-link">Arquivo, referências e conclusão</a></td>
-          <td class="toc-pnum">45</td>
+          <td class="toc-pnum"><a href="#cap-13" class="toc-link">41</a></td>
         </tr>
       
         </tbody>
       </table>
       <div class="toc-note">
-        <strong>Nota editorial e metodológica:</strong> este documento PDF reúne o conteúdo académico integral do Diário de Bordo <em>EM PROCESSO.</em>, sincronizado com a versão digital interativa do website. Os registos em vídeo do website são aqui representados de forma estável e proporcional através do fotograma representativo principal e de uma tira sequencial de três fotogramas (assegurando leitura universal em qualquer leitor de PDF), enquanto o protótipo da AlibiJá, a equivalência competitiva, os cenários financeiros e o plano operacional de 14 dias integram quadros visuais de elevada legibilidade. Exclusivamente as fotografias e o registo em vídeo de infância (Capítulos 01 e 02) retratam a autora; os restantes registos documentam colegas, a docente e o contexto letivo.
+        <strong>Nota editorial e metodológica:</strong> este documento PDF reúne o conteúdo académico integral do Diário de Bordo <em>EM PROCESSO.</em>, sincronizado com a versão digital interativa do website. Enquanto o website apresenta a totalidade das <strong>28 fotografias autorizadas</strong> e os <strong>8 vídeos originais</strong> em reprodução contínua, esta edição PDF integra uma <strong>seleção editorial representativa de 18 fotografias</strong> (sem duplicações visuais), 4 quadros visuais analíticos de elevada legibilidade (protótipo AlibiJá, equivalência competitiva, cenários financeiros e plano operacional de 14 dias) e placas proporcionais dos registos audiovisuais (fotograma principal e tira sequencial de três fotogramas). Exclusivamente as fotografias e o registo em vídeo de infância (Capítulos 01 e 02) retratam a autora; os restantes registos documentam colegas, a docente e o contexto letivo.
       </div>
     </section>
 
@@ -1154,37 +1284,35 @@
 
     <figure class="photo-fig fig-compact" style="--accent:#BC8275">
       <div class="fig-frame">
-        <img src="../assets/aistudio/P3140490_8b0687dc.jpg" alt="Arquivo pessoal da autora — infância em contexto escolar." />
+        <img src="../../public/assets/aistudio/P3140490_8b0687dc.jpg" alt="Arquivo pessoal da autora — infância em contexto escolar." />
       </div>
       <figcaption><span class="fig-num">Figura 1</span> — Arquivo pessoal da autora — infância em contexto escolar.</figcaption>
     </figure>
   
-<section class="doc-section"><h3>Identificação académica</h3>
-<p>Paloma Alexandra Jones Manuel</p>
-<p>N.º 2251145</p>
-<p>Turma D02</p>
-<p>CTeSP de Gestão de Negócios Internacionais</p>
-<p>IPAM</p>
-<p>Unidade curricular: Laboratório de Internacionalização</p>
-<p>Docente: Mafalda Silva</p>
-<p>Ano letivo: 2026/2027</p>
-<p>Início do semestre: 7 de setembro de 2026</p>
-<p>Projeto de grupo: AlibiJá</p></section>
-<section class="doc-section"><h3>Índice de capítulos</h3>
-<p>Este diário encontra-se organizado em treze capítulos que apresentam o meu percurso individual, o desenvolvimento do projeto AlibiJá, as aprendizagens sobre internacionalização e a reflexão crítica sobre o semestre.</p>
-<p>01 — Apresentação</p>
-<p>02 — Identidade e expectativas</p>
-<p>03 — A AlibiJá e o Design Thinking</p>
-<p>04 — Investigação e definição do problema</p>
-<p>05 — Ideação e responsabilidade</p>
-<p>06 — Prototipagem, teste e iteração</p>
-<p>07 — Colaboração e contributo individual</p>
-<p>08 — Modelo de negócio e financiamento</p>
-<p>09 — Internacionalização e viabilidade</p>
-<p>10 — Curveball: diagnóstico e alternativas</p>
-<p>11 — Curveball: decisão e adaptação</p>
-<p>12 — Reflexão e evolução pessoal</p>
-<p>13 — Arquivo, referências e conclusão</p></section>
+
+      <section class="doc-section keep-together">
+        <h3>Identificação académica</h3>
+        <div class="meta-id-grid" style="--accent:#BC8275">
+          <div class="meta-id-item">Paloma Alexandra Jones Manuel</div>
+<div class="meta-id-item">N.º 2251145</div>
+<div class="meta-id-item">Turma D02</div>
+<div class="meta-id-item">CTeSP de Gestão de Negócios Internacionais</div>
+<div class="meta-id-item">IPAM</div>
+<div class="meta-id-item">Unidade curricular: Laboratório de Internacionalização</div>
+<div class="meta-id-item">Docente: Mafalda Silva</div>
+<div class="meta-id-item">Ano letivo: 2026/2027</div>
+<div class="meta-id-item">Início do semestre: 7 de setembro de 2026</div>
+<div class="meta-id-item">Projeto de grupo: AlibiJá</div>
+        </div>
+      </section>
+    
+
+      <section class="doc-section keep-together">
+        <h3>Organização do diário</h3>
+        <p>Este diário encontra-se organizado em treze capítulos que apresentam o meu percurso individual, o desenvolvimento do projeto AlibiJá, as aprendizagens sobre internacionalização e a reflexão crítica sobre o semestre.</p>
+        <p class="method-note">A estrutura completa e clicável dos treze capítulos encontra-se no Índice da página 2 e nos marcadores de navegação do documento PDF.</p>
+      </section>
+    
           </div>
         </article>
       
@@ -1211,13 +1339,13 @@
     <div class="fig-pair" style="--accent:#8D9F83">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/P3130392.JPG_30fd16b9.jpg" alt="Arquivo pessoal da autora — primeiros registos de infância em jardim de infância." />
+          <img src="../../public/assets/aistudio/P3130392.JPG_30fd16b9.jpg" alt="Arquivo pessoal da autora — primeiros registos de infância em jardim de infância." />
         </div>
         <figcaption><span class="fig-num">Figura 2</span> — Arquivo pessoal da autora — primeiros registos de infância em jardim de infância.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/P3130432.JPG_0e156dab.jpg" alt="Arquivo pessoal da autora — momento quotidiano no refeitório durante a infância." />
+          <img src="../../public/assets/aistudio/P3130432.JPG_0e156dab.jpg" alt="Arquivo pessoal da autora — momento quotidiano no refeitório durante a infância." />
         </div>
         <figcaption><span class="fig-num">Figura 3</span> — Arquivo pessoal da autora — momento quotidiano no refeitório durante a infância.</figcaption>
       </figure>
@@ -1227,13 +1355,13 @@
     <div class="fig-pair" style="--accent:#8D9F83">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/014.JPG_c043842f.jpg" alt="Arquivo pessoal da autora — memória familiar em casa durante a infância." />
+          <img src="../../public/assets/aistudio/014.JPG_c043842f.jpg" alt="Arquivo pessoal da autora — memória familiar em casa durante a infância." />
         </div>
         <figcaption><span class="fig-num">Figura 4</span> — Arquivo pessoal da autora — memória familiar em casa durante a infância.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/034.JPG_84245fef.jpg" alt="Arquivo pessoal da autora — curiosidade infantil diante do computador portátil." />
+          <img src="../../public/assets/aistudio/034.JPG_84245fef.jpg" alt="Arquivo pessoal da autora — curiosidade infantil diante do computador portátil." />
         </div>
         <figcaption><span class="fig-num">Figura 5</span> — Arquivo pessoal da autora — curiosidade infantil diante do computador portátil.</figcaption>
       </figure>
@@ -1243,13 +1371,13 @@
     <div class="fig-pair" style="--accent:#8D9F83">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/DSCN0085.JPG_fb43e5d8.jpg" alt="Arquivo pessoal da autora — retrato espontâneo em casa na infância." />
+          <img src="../../public/assets/aistudio/DSCN0085.JPG_fb43e5d8.jpg" alt="Arquivo pessoal da autora — retrato espontâneo em casa na infância." />
         </div>
         <figcaption><span class="fig-num">Figura 6</span> — Arquivo pessoal da autora — retrato espontâneo em casa na infância.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/SAM_0125_345a1134.jpg" alt="Arquivo pessoal da autora — retrato numa etapa seguinte da infância." />
+          <img src="../../public/assets/aistudio/SAM_0125_345a1134.jpg" alt="Arquivo pessoal da autora — retrato numa etapa seguinte da infância." />
         </div>
         <figcaption><span class="fig-num">Figura 7</span> — Arquivo pessoal da autora — retrato numa etapa seguinte da infância.</figcaption>
       </figure>
@@ -1283,7 +1411,7 @@
       </div>
       <figcaption>
         <span class="fig-num">Sequência 01</span> — Arquivo pessoal da autora — registo em vídeo da infância (sequência animada GIF e fotogramas representativos de compatibilidade).
-        <span class="gif-compat-note">Duração original do registo no website: 5,5 s (reprodução contínua integrada no capítulo 02 do website <em>EM PROCESSO.</em>).</span>
+        <span class="gif-compat-note">Duração original do vídeo no website: 39,8 s (reprodução contínua integrada no Capítulo 02 da versão digital interativa).</span>
       </figcaption>
     </figure>
   
@@ -1313,13 +1441,13 @@
     <div class="fig-pair" style="--accent:#8D9F83">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-2_10801a59.jpeg" alt="Registo informal de uma colega durante uma deslocação académica em transportes públicos." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-2_10801a59.jpeg" alt="Registo informal de uma colega durante uma deslocação académica em transportes públicos." />
         </div>
         <figcaption><span class="fig-num">Figura 8</span> — Registo informal de uma colega durante uma deslocação académica em transportes públicos.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-4_ccb18fa4.jpeg" alt="Momento de descontração entre colegas — retrato informal de uma colega fora da sala de aula." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-4_ccb18fa4.jpeg" alt="Momento de descontração entre colegas — retrato informal de uma colega fora da sala de aula." />
         </div>
         <figcaption><span class="fig-num">Figura 9</span> — Momento de descontração entre colegas — retrato informal de uma colega fora da sala de aula.</figcaption>
       </figure>
@@ -1334,10 +1462,11 @@
           <span class="gif-dot"></span>
           <span class="gif-tag">SEQUÊNCIA 02 · GIF ANIMADO</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="./gifs/ch02-quotidiano-noite.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-noite.gif" data-static-src="./frames/ch02-quotidiano-noite-key.jpg" alt="Registo noturno no exterior com colegas após as aulas — memórias do quotidiano académico (sequência animada GIF e fotogramas de compatibilidade)." />
-        </div>
-        <div class="gif-strip">
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="./gifs/ch02-quotidiano-noite.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-noite.gif" data-static-src="./frames/ch02-quotidiano-noite-key.jpg" alt="Registo noturno no exterior com colegas após as aulas — memórias do quotidiano académico (sequência animada GIF e fotogramas de compatibilidade)." />
+          </div>
+          <div class="gif-strip-vert">
         <div class="strip-cell">
           <img src="./frames/ch02-quotidiano-noite-f1.jpg" alt="Fotograma 1" />
           <span class="strip-idx">01</span>
@@ -1350,8 +1479,10 @@
           <img src="./frames/ch02-quotidiano-noite-f3.jpg" alt="Fotograma 3" />
           <span class="strip-idx">03</span>
         </div></div>
+        </div>
         <figcaption>
           <span class="fig-num">Sequência 02</span> — Registo noturno no exterior com colegas após as aulas — memórias do quotidiano académico (sequência animada GIF e fotogramas de compatibilidade).
+          <span class="gif-compat-note">Vídeo original de 33,9 s em reprodução contínua no Capítulo 02 do website.</span>
         </figcaption>
       </figure>
     
@@ -1361,10 +1492,11 @@
           <span class="gif-dot"></span>
           <span class="gif-tag">SEQUÊNCIA 03 · GIF ANIMADO</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="./gifs/ch02-quotidiano-autocarro.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-autocarro.gif" data-static-src="./frames/ch02-quotidiano-autocarro-key.jpg" alt="Sequência audiovisual de uma colega a correr para apanhar o autocarro — registo do quotidiano académico fora da sala de aula (sequência animada GIF e fotogramas de compatibilidade)." />
-        </div>
-        <div class="gif-strip">
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="./gifs/ch02-quotidiano-autocarro.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-autocarro.gif" data-static-src="./frames/ch02-quotidiano-autocarro-key.jpg" alt="Sequência audiovisual de uma colega a correr para apanhar o autocarro — registo do quotidiano académico fora da sala de aula (sequência animada GIF e fotogramas de compatibilidade)." />
+          </div>
+          <div class="gif-strip-vert">
         <div class="strip-cell">
           <img src="./frames/ch02-quotidiano-autocarro-f1.jpg" alt="Fotograma 1" />
           <span class="strip-idx">01</span>
@@ -1377,8 +1509,10 @@
           <img src="./frames/ch02-quotidiano-autocarro-f3.jpg" alt="Fotograma 3" />
           <span class="strip-idx">03</span>
         </div></div>
+        </div>
         <figcaption>
           <span class="fig-num">Sequência 03</span> — Sequência audiovisual de uma colega a correr para apanhar o autocarro — registo do quotidiano académico fora da sala de aula (sequência animada GIF e fotogramas de compatibilidade).
+          <span class="gif-compat-note">Vídeo original de 26,8 s em reprodução contínua no Capítulo 02 do website.</span>
         </figcaption>
       </figure>
     
@@ -1411,13 +1545,13 @@
     <div class="fig-pair" style="--accent:#8099B2">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.30_52843766.jpeg" alt="Sessão letiva de Design Thinking conduzida pela docente Mafalda Silva no IPAM." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.30_52843766.jpeg" alt="Sessão letiva de Design Thinking conduzida pela docente Mafalda Silva no IPAM." />
         </div>
         <figcaption><span class="fig-num">Figura 10</span> — Sessão letiva de Design Thinking conduzida pela docente Mafalda Silva no IPAM.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-8_caa81f85.jpeg" alt="Ambiente de trabalho em sala de aula no IPAM durante o primeiro semestre." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-8_caa81f85.jpeg" alt="Ambiente de trabalho em sala de aula no IPAM durante o primeiro semestre." />
         </div>
         <figcaption><span class="fig-num">Figura 11</span> — Ambiente de trabalho em sala de aula no IPAM durante o primeiro semestre.</figcaption>
       </figure>
@@ -1563,7 +1697,7 @@
     <div class="media-duo" style="--accent:#C7B177">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.31_c6c136c0.jpeg" alt="Colegas em sala de aula no IPAM — registo informal de contexto académico, não correspondente às entrevistas exploratórias." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.31_c6c136c0.jpeg" alt="Colegas em sala de aula no IPAM — registo informal de contexto académico, não correspondente às entrevistas exploratórias." />
         </div>
         <figcaption><span class="fig-num">Figura 12</span> — Colegas em sala de aula no IPAM — registo informal de contexto académico, não correspondente às entrevistas exploratórias.</figcaption>
       </figure>
@@ -1572,10 +1706,11 @@
           <span class="gif-dot"></span>
           <span class="gif-tag">SEQUÊNCIA 04 · GIF ANIMADO</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="./gifs/ch04-sala-aula.gif" class="animatable-gif" data-gif-src="./gifs/ch04-sala-aula.gif" data-static-src="./frames/ch04-sala-aula-key.jpg" alt="Discussão coletiva com colegas em sala de aula durante as sessões da unidade curricular (sequência animada GIF e fotogramas de compatibilidade)." />
-        </div>
-        <div class="gif-strip">
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="./gifs/ch04-sala-aula.gif" class="animatable-gif" data-gif-src="./gifs/ch04-sala-aula.gif" data-static-src="./frames/ch04-sala-aula-key.jpg" alt="Discussão coletiva com colegas em sala de aula durante as sessões da unidade curricular (sequência animada GIF e fotogramas de compatibilidade)." />
+          </div>
+          <div class="gif-strip-vert">
       <div class="strip-cell">
         <img src="./frames/ch04-sala-aula-f1.jpg" alt="Fotograma 1" />
         <span class="strip-idx">01</span>
@@ -1588,31 +1723,33 @@
         <img src="./frames/ch04-sala-aula-f3.jpg" alt="Fotograma 3" />
         <span class="strip-idx">03</span>
       </div></div>
+        </div>
         <figcaption>
           <span class="fig-num">Sequência 04</span> — Discussão coletiva com colegas em sala de aula durante as sessões da unidade curricular (sequência animada GIF e fotogramas de compatibilidade).
+          <span class="gif-compat-note">Vídeo original de 2,3 s em reprodução contínua no Capítulo 04 do website.</span>
         </figcaption>
       </figure>
     </div>
   
 <section class="doc-section"><h3>Guião das entrevistas</h3>
 <p>GUIÃO ORIGINAL DAS ENTREVISTAS (19 de novembro de 2026, às 15h01)</p>
-<p>1. Já estiveste num encontro ou jantar de onde querias sair, mas não sabias como?</p>
-<h4 class="sub-label" style="color:#C7B177">2. O que costumas fazer nessas situações?</h4>
-<p>3. Utilizarias uma aplicação que simula chamadas de emergência para te ajudar a sair?</p>
-<h4 class="sub-label" style="color:#C7B177">4. Achas que uma chamada com voz de IA seria convincente?</h4>
-<h4 class="sub-label" style="color:#C7B177">5. Em que situações utilizarias a AlibiJá?</h4>
-<h4 class="sub-label" style="color:#C7B177">6. Que funcionalidades gostarias que tivesse?</h4>
-<h4 class="sub-label" style="color:#C7B177">7. Pagarias por esta aplicação? Quanto?</h4>
-<h4 class="sub-label" style="color:#C7B177">8. Preferias pagar por chamada ou uma mensalidade?</h4>
-<h4 class="sub-label" style="color:#C7B177">9. Recomendarias esta aplicação a amigos?</h4>
-<h4 class="sub-label" style="color:#C7B177">10. O que melhorarias nesta ideia?</h4>
-<p>Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01.</p></section>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">01.</span><span>Já estiveste num encontro ou jantar de onde querias sair, mas não sabias como?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">02.</span><span>O que costumas fazer nessas situações?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">03.</span><span>Utilizarias uma aplicação que simula chamadas de emergência para te ajudar a sair?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">04.</span><span>Achas que uma chamada com voz de IA seria convincente?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">05.</span><span>Em que situações utilizarias a AlibiJá?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">06.</span><span>Que funcionalidades gostarias que tivesse?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">07.</span><span>Pagarias por esta aplicação? Quanto?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">08.</span><span>Preferias pagar por chamada ou uma mensalidade?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">09.</span><span>Recomendarias esta aplicação a amigos?</span></p>
+<p class="interview-q"><span class="q-num" style="color:#C7B177">10.</span><span>O que melhorarias nesta ideia?</span></p>
+<p class="method-note">Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01.</p></section>
 <section class="doc-section"><h3>Análise crítica do instrumento de recolha</h3>
 <p>Estas perguntas permitiram explorar diferentes dimensões do problema, incluindo experiências pessoais, utilidade percebida, funcionalidades, confiança na tecnologia e disponibilidade para pagar.</p>
 <p>Ao analisar retrospetivamente o guião, considero que algumas perguntas poderiam ser formuladas de maneira mais aberta, reduzindo a possibilidade de influenciar as respostas.</p>
 <p>Por exemplo, antes de apresentar diretamente a aplicação, seria interessante investigar com maior profundidade as estratégias que as pessoas já utilizam em situações desconfortáveis.</p>
 <p>Isso permitiria compreender melhor o problema antes de avaliar a solução.</p>
-<p>Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01 • Boas práticas de pesquisa qualitativa (Aula 4).</p></section>
+<p class="method-note">Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01 • Boas práticas de pesquisa qualitativa (Aula 4).</p></section>
 <section class="doc-section"><h3>Acessibilidade e disponibilidade para pagar</h3>
 <p>Um dos resultados que mais me chamou a atenção durante as entrevistas foi a preferência por uma aplicação gratuita, devido à sua finalidade de segurança.</p>
 <p>Esta informação levou-me a refletir sobre o facto de o preço não representar apenas uma decisão comercial. Numa aplicação relacionada com a segurança, pode também representar uma barreira de acesso.</p>
@@ -1645,7 +1782,7 @@
         </article>
       
 
-        <article id="cap-05" class="chapter" data-chapter-id="05">
+        <article id="cap-05" class="chapter chapter-compact" data-chapter-id="05">
           <header class="chapter-header" style="--accent:#A48CB2">
             <div class="chapter-eyebrow">
               <span class="chapter-swatch" style="background:#A48CB2"></span>
@@ -1660,7 +1797,7 @@
 <p>A minha proposta individual foi a inclusão de um modo SOS.</p>
 <p>Considerei que, para além de permitir simular chamadas e facilitar a saída de situações desconfortáveis, a aplicação poderia futuramente explorar funcionalidades complementares relacionadas com pedidos reais de ajuda.</p>
 <p>A ideia permitiria distinguir dois níveis de utilização: uma ferramenta de apoio em situações desconfortáveis e uma eventual funcionalidade de emergência.</p>
-<p>Fonte: proposta individual registada em 19 de novembro de 2026, às 16h05.</p>
+<p class="method-note">Fonte: proposta individual registada em 19 de novembro de 2026, às 16h05.</p>
 <h4 class="sub-label" style="color:#A48CB2">CONDIÇÕES E RIGOR EXIGIDOS PELA PROPOSTA</h4>
 <p>Contudo, compreendo que uma proposta desta natureza envolve responsabilidades adicionais e não pode ser implementada apenas porque parece interessante.</p>
 <p>O desenvolvimento exigiria:</p>
@@ -1669,19 +1806,31 @@
 <p class="bullet">• Conformidade total com proteção de dados e privacidade.</p>
 <p class="bullet">• Eventual articulação oficial com entidades competentes.</p>
 <blockquote class="acad-quote" style="border-left-color:#A48CB2"><p>«Idear é abrir possibilidades; avaliar criticamente é garantir que são responsáveis.»</p></blockquote></section>
-<section class="doc-section"><h3>A proposta de modo SOS e os limites éticos</h3>
-<p>Uma das ideias que apresentei ao grupo foi a criação de um botão SOS que pudesse ser utilizado em situações de maior gravidade.</p>
+
+      <section class="doc-section">
+        <h3>A proposta de modo SOS e os limites éticos</h3>
+        <p>Uma das ideias que apresentei ao grupo foi a criação de um botão SOS que pudesse ser utilizado em situações de maior gravidade.</p>
 <p>Imaginei uma funcionalidade discreta que, mediante integração oficial e devidamente autorizada, pudesse facilitar um pedido real de ajuda ou a comunicação da localização da pessoa.</p>
 <p>O objetivo seria aproximar a aplicação da sua finalidade de segurança e responder a situações que vão para além do desconforto social.</p>
 <p>No entanto, é fundamental reconhecer as limitações desta proposta.</p>
 <p>Uma chamada simulada não constitui um pedido real de emergência. Uma ligação a serviços de emergência exige autorização, integração oficial, avaliação jurídica e testes rigorosos.</p>
 <p>Além disso, a recolha de localização implica cuidados especiais com a privacidade e a proteção de dados. Não seria responsável anunciar uma funcionalidade SOS como operacional antes de confirmar que funciona adequadamente.</p>
 <p>Esta proposta foi uma forma de contribuir criativamente para o projeto, mas também me ajudou a compreender a distância que existe entre uma ideia e a sua implementação.</p>
-<h4 class="sub-label" style="color:#A48CB2">ESQUEMA CONCEPTUAL: DOIS NÍVEIS DISTINTOS</h4>
-<h4 class="sub-label" style="color:#A48CB2">NÍVEL 01 — CHAMADA SIMULADA (PROTÓTIPO)</h4>
-<p>Chamada simulada → saída discreta de uma situação desconfortável. Ferramenta complementar de autonomia pessoal.</p>
-<h4 class="sub-label" style="color:#A48CB2">NÍVEL 02 — MODO SOS (HIPÓTESE FUTURA POR VALIDAR)</h4>
-<p>Modo SOS → hipótese de apoio real, sujeita a validação independente, integração oficial autorizada e conformidade jurídica.</p></section>
+        <div class="keep-together">
+          <h4 class="sub-label" style="color:#A48CB2">ESQUEMA CONCEPTUAL: DOIS NÍVEIS DISTINTOS</h4>
+          <div class="eq-grid">
+            <div class="eq-box" style="border-top-color:#A48CB2">
+              <div class="eq-label" style="color:#A48CB2">NÍVEL 01 — CHAMADA SIMULADA (PROTÓTIPO)</div>
+              <p class="eq-note">Chamada simulada → saída discreta de uma situação desconfortável. Ferramenta complementar de autonomia pessoal.</p>
+            </div>
+            <div class="eq-box" style="border-top-color:#A48CB2">
+              <div class="eq-label" style="color:#A48CB2">NÍVEL 02 — MODO SOS (HIPÓTESE FUTURA POR VALIDAR)</div>
+              <p class="eq-note">Modo SOS → hipótese de apoio real, sujeita a validação independente, integração oficial autorizada e conformidade jurídica.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    
           </div>
         </article>
       
@@ -1708,14 +1857,16 @@
 <p>O protótipo permitiu-nos visualizar a proposta de valor da AlibiJá e compreender como uma ideia pode ser comunicada através de uma interface.</p>
 <p>Este resultado representa uma etapa do processo de desenvolvimento, e não uma demonstração de que todas as funcionalidades se encontram tecnicamente implementadas.</p></section>
 
+      <div class="keep-together">
+        
     <figure class="board-fig" style="--accent:#B78A73">
       <div class="board-frame">
-        <img src="../assets/aistudio/04_registo_prototipo_documento_a329a777.png" alt="Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape." />
+        <img src="../../public/assets/aistudio/04_registo_prototipo_documento_a329a777.png" alt="Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape." />
       </div>
       <figcaption><span class="fig-num">Quadro Visual 01 (Protótipo)</span> — Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape.</figcaption>
     </figure>
   
-
+        
     <figure class="gif-plate featured gif-portrait" style="--accent:#B78A73">
       <div class="gif-header">
         <span class="gif-dot"></span>
@@ -1743,10 +1894,12 @@
       </div>
       <figcaption>
         <span class="fig-num">Sequência 05</span> — Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape (sequência animada GIF e fotogramas de compatibilidade).
-        <span class="gif-compat-note">Duração original do registo no website: 8,0 s (reprodução contínua integrada no capítulo 06 do website <em>EM PROCESSO.</em>).</span>
+        <span class="gif-compat-note">Duração original do vídeo no website: 46,1 s (reprodução contínua integrada no Capítulo 06 da versão digital interativa).</span>
       </figcaption>
     </figure>
   
+      </div>
+    
 <section class="doc-section"><h3>Teste, feedback e iteração</h3>
 <p>A última fase do Design Thinking consiste em testar a solução desenvolvida e compreender se esta responde adequadamente ao problema identificado.</p>
 <p>O feedback positivo da professora sobre o protótipo da AlibiJá foi um momento importante para o grupo. Contudo, uma reação positiva não equivale necessariamente a uma validação completa do produto.</p>
@@ -1782,7 +1935,7 @@
 
     <figure class="photo-fig fig-wide" style="--accent:#789E98">
       <div class="fig-frame">
-        <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.37_c9232b2b.jpeg" alt="Sessão de trabalho em grupo no IPAM durante o desenvolvimento do projeto AlibiJá." />
+        <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.37_c9232b2b.jpeg" alt="Sessão de trabalho em grupo no IPAM durante o desenvolvimento do projeto AlibiJá." />
       </div>
       <figcaption><span class="fig-num">Figura 13</span> — Sessão de trabalho em grupo no IPAM durante o desenvolvimento do projeto AlibiJá.</figcaption>
     </figure>
@@ -1812,13 +1965,13 @@
     <div class="fig-pair" style="--accent:#789E98">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-7_3085759c.jpeg" alt="Colegas em discussão colaborativa sobre as fichas metodológicas do projeto." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-7_3085759c.jpeg" alt="Colegas em discussão colaborativa sobre as fichas metodológicas do projeto." />
         </div>
         <figcaption><span class="fig-num">Figura 14</span> — Colegas em discussão colaborativa sobre as fichas metodológicas do projeto.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-2_7afba34f.jpeg" alt="Colegas em sessão de desenvolvimento ao final da tarde no IPAM." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-2_7afba34f.jpeg" alt="Colegas em sessão de desenvolvimento ao final da tarde no IPAM." />
         </div>
         <figcaption><span class="fig-num">Figura 15</span> — Colegas em sessão de desenvolvimento ao final da tarde no IPAM.</figcaption>
       </figure>
@@ -1852,7 +2005,7 @@
       </div>
       <figcaption>
         <span class="fig-num">Sequência 06</span> — Sessão de trabalho em grupo em sala de aula no IPAM durante o desenvolvimento do projeto (sequência animada GIF e fotogramas de compatibilidade).
-        <span class="gif-compat-note">Duração original do registo no website: 2,9 s (reprodução contínua integrada no capítulo 07 do website <em>EM PROCESSO.</em>).</span>
+        <span class="gif-compat-note">Duração original do vídeo no website: 2,9 s (reprodução contínua integrada no Capítulo 07 da versão digital interativa).</span>
       </figcaption>
     </figure>
   
@@ -2244,7 +2397,7 @@
         
     <figure class="board-fig" style="--accent:#9DA782">
       <div class="board-frame">
-        <img src="../assets/aistudio/01_equivalencia_competitiva_documento_53448d05.png" alt="Síntese gráfica da simulação hipotética de equivalência competitiva: distinção entre taxa de penetração no universo universitário (0,10% de 1 827 272 estudantes) e exercício didático de quota de mercado (10% num mercado relevante hipotético de 18 270 contas ativas)." />
+        <img src="../../public/assets/aistudio/01_equivalencia_competitiva_documento_53448d05.png" alt="Síntese gráfica da simulação hipotética de equivalência competitiva: distinção entre taxa de penetração no universo universitário (0,10% de 1 827 272 estudantes) e exercício didático de quota de mercado (10% num mercado relevante hipotético de 18 270 contas ativas)." />
       </div>
       <figcaption><span class="fig-num">Quadro Visual 02 (Equivalência Competitiva)</span> — Síntese gráfica da simulação hipotética de equivalência competitiva: distinção entre taxa de penetração no universo universitário (0,10% de 1 827 272 estudantes) e exercício didático de quota de mercado (10% num mercado relevante hipotético de 18 270 contas ativas).</figcaption>
     </figure>
@@ -2275,7 +2428,7 @@
         
     <figure class="board-fig" style="--accent:#9DA782">
       <div class="board-frame">
-        <img src="../assets/aistudio/02_cenarios_financeiros_documento_8378925a.png" alt="Comparação gráfica dos três cenários financeiros hipotéticos (Prudente: 8 contratos; Base: 12 contratos; Favorável: 16 contratos), mantendo constantes os restantes pressupostos operacionais." />
+        <img src="../../public/assets/aistudio/02_cenarios_financeiros_documento_8378925a.png" alt="Comparação gráfica dos três cenários financeiros hipotéticos (Prudente: 8 contratos; Base: 12 contratos; Favorável: 16 contratos), mantendo constantes os restantes pressupostos operacionais." />
       </div>
       <figcaption><span class="fig-num">Quadro Visual 03 (Cenários Financeiros)</span> — Comparação gráfica dos três cenários financeiros hipotéticos (Prudente: 8 contratos; Base: 12 contratos; Favorável: 16 contratos), mantendo constantes os restantes pressupostos operacionais.</figcaption>
     </figure>
@@ -2285,17 +2438,19 @@
 <p>No cenário base, seria possível alcançar um resultado operacional positivo, embora insuficiente para recuperar integralmente o investimento inicial durante o primeiro ano.</p>
 <p>No cenário favorável, a contratação de dezasseis programas institucionais permitiria cobrir os custos operacionais e o investimento inicial, de acordo com os pressupostos simplificados utilizados.</p>
 <p>Esta análise reforça a importância de validar o interesse dos potenciais financiadores antes de comprometer recursos significativos com a expansão internacional.</p>
-        <div class="eq-grid">
-          <div class="eq-box" style="border-top-color:#9DA782">
-            <div class="eq-label" style="color:#9DA782">EQUILÍBRIO OPERACIONAL</div>
-            <p class="eq-formula">27 654 ÷ 2 500 = 11,0616 → 12 contratos inteiros</p>
+        <div class="keep-together">
+          <div class="eq-grid">
+            <div class="eq-box" style="border-top-color:#9DA782">
+              <div class="eq-label" style="color:#9DA782">EQUILÍBRIO OPERACIONAL</div>
+              <p class="eq-formula">27 654 ÷ 2 500 = 11,0616 → 12 contratos inteiros</p>
+            </div>
+            <div class="eq-box" style="border-top-color:#9DA782">
+              <div class="eq-label" style="color:#9DA782">COBERTURA OPERACIONAL + INVESTIMENTO (1.º ANO)</div>
+              <p class="eq-formula">(27 654 + 12 000) ÷ 2 500 = 15,8616 → 16 contratos inteiros</p>
+            </div>
           </div>
-          <div class="eq-box" style="border-top-color:#9DA782">
-            <div class="eq-label" style="color:#9DA782">COBERTURA OPERACIONAL + INVESTIMENTO (1.º ANO)</div>
-            <p class="eq-formula">(27 654 + 12 000) ÷ 2 500 = 15,8616 → 16 contratos inteiros</p>
-          </div>
+          <p class="method-note">Estes cálculos assumem que os custos permanecem constantes nos três cenários e não incluem impostos, depreciações, encargos financeiros ou alterações adicionais na estrutura de custos.</p>
         </div>
-        <p class="method-note">Estes cálculos assumem que os custos permanecem constantes nos três cenários e não incluem impostos, depreciações, encargos financeiros ou alterações adicionais na estrutura de custos.</p>
       </section>
     
           </div>
@@ -2437,7 +2592,7 @@
 
     <figure class="board-fig" style="--accent:#BE8D7D">
       <div class="board-frame">
-        <img src="../assets/aistudio/03_curveball_14_dias_documento_06d31450.png" alt="Representação visual do plano operacional hipotético de 14 dias proposto individualmente em resposta à Internationalisation Curveball (dias 1–2, 3–5, 6–8, 9–12 e decisão final nos dias 13–14)." />
+        <img src="../../public/assets/aistudio/03_curveball_14_dias_documento_06d31450.png" alt="Representação visual do plano operacional hipotético de 14 dias proposto individualmente em resposta à Internationalisation Curveball (dias 1–2, 3–5, 6–8, 9–12 e decisão final nos dias 13–14)." />
       </div>
       <figcaption><span class="fig-num">Quadro Visual 04 (Plano Operacional de 14 Dias)</span> — Representação visual do plano operacional hipotético de 14 dias proposto individualmente em resposta à Internationalisation Curveball (dias 1–2, 3–5, 6–8, 9–12 e decisão final nos dias 13–14).</figcaption>
     </figure>
@@ -2463,7 +2618,7 @@
 <h4 class="sub-label" style="color:#BE8D7D">CENÁRIO ALTERNATIVO &amp; RIGOR DOCUMENTAL</h4>
 <p>Caso o parceiro decidisse manter a suspensão, procuraria compreender essa decisão e estudar outras possibilidades de colaboração.</p>
 <p>No entanto, não apresentaria um novo parceiro como confirmado sem existir um acordo efetivo.</p>
-<h4 class="sub-label" style="color:#BE8D7D">POR QUE IMPORTAM OS PARCEIROS LOCAIS?</h4>
+<p>POR QUE IMPORTAM OS PARCEIROS LOCAIS?</p>
 <p>A existência de parceiros locais pode ser especialmente importante na internacionalização, porque permite compreender melhor o mercado, as diferenças culturais e as expectativas dos consumidores.</p></section>
 <section class="doc-section"><h3>Recursos, fundamentação e indicadores</h3>
 <p>Uma crise de reputação pode obrigar uma empresa a rever o seu investimento inicial, os custos de comunicação e as previsões de adesão.</p>
@@ -2481,7 +2636,7 @@
 <h4 class="sub-label" style="color:#BE8D7D">07. Cobertura financeira do funcionamento.</h4>
 <p>Nota de rigor: não são atribuídos valores numéricos ou percentagens sem dados recolhidos.</p></section>
 
-      <section class="doc-section">
+      <section class="doc-section keep-together">
         <h3>Evolução do raciocínio individual na Internationalisation Curveball</h3>
         <p>Em resposta individual ao desafio atribuído em aula (08/12/2026), o meu raciocínio evoluiu progressivamente da leitura imediata da crise reputacional para uma decisão estruturada, assente nas metodologias trabalhadas ao longo da unidade curricular:</p>
         <div class="evo-grid" style="--accent:#BE8D7D">
@@ -2567,15 +2722,15 @@
 <p>Também distinguiria desde o início as hipóteses das funcionalidades efetivamente validadas. No caso do modo SOS, procuraria compreender antecipadamente as condições técnicas, jurídicas e operacionais necessárias.</p>
 <p>Relativamente à internacionalização, desenvolveria uma comparação estruturada de mercados antes de assumir uma estratégia de disponibilidade mundial. Por fim, procuraria validar o modelo de financiamento em paralelo com o desenvolvimento da aplicação.</p>
 <p>Acredito que estas alterações permitiriam tomar decisões mais fundamentadas e melhorar a organização do projeto.</p>
-<h4 class="sub-label" style="color:#AD9F8B">1. Governação do grupo</h4>
+<p>1. Governação do grupo</p>
 <p>Registo claro de tarefas, responsáveis e decisões desde o início.</p>
-<h4 class="sub-label" style="color:#AD9F8B">2. Rigor nas entrevistas</h4>
+<p>2. Rigor nas entrevistas</p>
 <p>Perguntas mais abertas, registo sistemático e perfis mais diversificados.</p>
-<h4 class="sub-label" style="color:#AD9F8B">3. Separação hipótese vs. validação</h4>
+<p>3. Separação hipótese vs. validação</p>
 <p>Avaliar antecipadamente viabilidade técnica e jurídica (ex.: modo SOS).</p>
-<h4 class="sub-label" style="color:#AD9F8B">4. Seleção estruturada de mercados</h4>
+<p>4. Seleção estruturada de mercados</p>
 <p>Comparar critérios objetivos antes de assumir presença global.</p>
-<h4 class="sub-label" style="color:#AD9F8B">5. Financiamento em paralelo</h4>
+<p>5. Financiamento em paralelo</p>
 <p>Testar a viabilidade institucional enquanto o produto evolui.</p>
 <blockquote class="acad-quote" style="border-left-color:#AD9F8B"><p>«Reconhecer aquilo que faria diferente não desvaloriza o trabalho — comprova que aprendi.»</p></blockquote></section>
 <section class="doc-section"><h3>Memórias das entrevistas</h3>
@@ -2589,7 +2744,7 @@
     <div class="media-duo" style="--accent:#AD9F8B">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.21.56_b794ccab.jpeg" alt="Momento informal de descontração com colegas durante o semestre." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.21.56_b794ccab.jpeg" alt="Momento informal de descontração com colegas durante o semestre." />
         </div>
         <figcaption><span class="fig-num">Figura 16</span> — Momento informal de descontração com colegas durante o semestre.</figcaption>
       </figure>
@@ -2598,10 +2753,11 @@
           <span class="gif-dot"></span>
           <span class="gif-tag">SEQUÊNCIA 07 · GIF ANIMADO</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="./gifs/ch12-corredor-ipam.gif" class="animatable-gif" data-gif-src="./gifs/ch12-corredor-ipam.gif" data-static-src="./frames/ch12-corredor-ipam-key.jpg" alt="Momento espontâneo de descontração com uma colega nos corredores do IPAM entre sessões (sequência animada GIF e fotogramas de compatibilidade)." />
-        </div>
-        <div class="gif-strip">
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="./gifs/ch12-corredor-ipam.gif" class="animatable-gif" data-gif-src="./gifs/ch12-corredor-ipam.gif" data-static-src="./frames/ch12-corredor-ipam-key.jpg" alt="Momento espontâneo de descontração com uma colega nos corredores do IPAM entre sessões (sequência animada GIF e fotogramas de compatibilidade)." />
+          </div>
+          <div class="gif-strip-vert">
       <div class="strip-cell">
         <img src="./frames/ch12-corredor-ipam-f1.jpg" alt="Fotograma 1" />
         <span class="strip-idx">01</span>
@@ -2614,8 +2770,10 @@
         <img src="./frames/ch12-corredor-ipam-f3.jpg" alt="Fotograma 3" />
         <span class="strip-idx">03</span>
       </div></div>
+        </div>
         <figcaption>
           <span class="fig-num">Sequência 07</span> — Momento espontâneo de descontração com uma colega nos corredores do IPAM entre sessões (sequência animada GIF e fotogramas de compatibilidade).
+          <span class="gif-compat-note">Vídeo original de 18,4 s em reprodução contínua no Capítulo 12 do website.</span>
         </figcaption>
       </figure>
     </div>
@@ -2649,13 +2807,13 @@
     <div class="fig-pair" style="--accent:#B5A5C2">
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-1_d1b05061.jpeg" alt="Colegas na fase final de organização do projeto em sala de aula no IPAM." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-1_d1b05061.jpeg" alt="Colegas na fase final de organização do projeto em sala de aula no IPAM." />
         </div>
         <figcaption><span class="fig-num">Figura 17</span> — Colegas na fase final de organização do projeto em sala de aula no IPAM.</figcaption>
       </figure>
       <figure class="photo-fig fig-cell">
         <div class="fig-frame">
-          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17_22f0d754.jpeg" alt="Colegas em momento de pausa durante as últimas sessões do semestre." />
+          <img src="../../public/assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17_22f0d754.jpeg" alt="Colegas em momento de pausa durante as últimas sessões do semestre." />
         </div>
         <figcaption><span class="fig-num">Figura 18</span> — Colegas em momento de pausa durante as últimas sessões do semestre.</figcaption>
       </figure>
@@ -2689,7 +2847,7 @@
       </div>
       <figcaption>
         <span class="fig-num">Sequência 08</span> — Momento de descontração com colegas fora das aulas, nos corredores e elevador do campus (sequência animada GIF e fotogramas de compatibilidade).
-        <span class="gif-compat-note">Duração original do registo no website: 6,0 s (reprodução contínua integrada no capítulo 13 do website <em>EM PROCESSO.</em>).</span>
+        <span class="gif-compat-note">Duração original do vídeo no website: 6,6 s (reprodução contínua integrada no Capítulo 13 da versão digital interativa).</span>
       </figcaption>
     </figure>
   
@@ -2730,7 +2888,7 @@
 <p class="bullet">• Entrevistas exploratórias realizadas a alunas do IPAM.</p>
 <p class="bullet">• Protótipo da AlibiJá desenvolvido pelo grupo.</p>
 <p class="bullet">• Fotografias do arquivo pessoal e académico.</p>
-<p>Nota metodológica: as referências identificam os materiais da unidade curricular e as fontes primárias utilizadas; não foram acrescentadas fontes que não constem do trabalho ou dos materiais disponibilizados.</p></section>
+<p class="method-note">Nota metodológica: as referências identificam os materiais da unidade curricular e as fontes primárias utilizadas; não foram acrescentadas fontes que não constem do trabalho ou dos materiais disponibilizados.</p></section>
 
       <section class="doc-section">
         <h4 class="sub-label" style="color:#B5A5C2">FONTES ESTATÍSTICAS E DE MERCADO (SIMULAÇÃO DE INTERNACIONALIZAÇÃO — CAPÍTULO 09)</h4>
@@ -2748,15 +2906,15 @@
       <section class="doc-section credits-grid">
         <div class="credit-box">
           <h4 class="sub-label" style="color:#B5A5C2">ARQUIVO PESSOAL DA AUTORA</h4>
-          <p>Exclusivamente as dez fotografias e o registo em vídeo da infância (Capítulos 01 e 02) retratam Paloma Alexandra Jones Manuel e pertencem ao seu arquivo pessoal.</p>
+          <p>Exclusivamente as dez fotografias e o registo em vídeo da infância (Capítulos 01 e 02) retratam Paloma Alexandra Jones Manuel e pertencem ao seu arquivo pessoal (7 dessas fotografias integram a seleção editorial deste PDF e todas as 10 constam na versão digital do website).</p>
         </div>
         <div class="credit-box">
           <h4 class="sub-label" style="color:#B5A5C2">REGISTOS ACADÉMICOS E COLETIVOS</h4>
-          <p>Todas as restantes fotografias e registos audiovisuais atuais (incluindo registos de deslocações e quotidiano académico) documentam colegas, a docente Mafalda Silva, o campus do IPAM e a demonstração do protótipo coletivo AlibiJá.</p>
+          <p>Todas as restantes fotografias (18 no website; 11 na seleção representativa deste PDF) e registos audiovisuais atuais (incluindo registos de deslocações e quotidiano académico) documentam colegas, a docente Mafalda Silva, o campus do IPAM e a demonstração do protótipo coletivo AlibiJá.</p>
         </div>
         <div class="credit-box">
           <h4 class="sub-label" style="color:#B5A5C2">RECURSOS AUDIOVISUAIS, BANDA SONORA E APOIO TECNOLÓGICO</h4>
-          <p>A versão digital interativa do website integra os oito vídeos originais em reprodução contínua e banda sonora ambiente de C418 (<em>Minecraft — Volume Alpha</em> e <em>Volume Beta</em>: Aria Math, Biome Fest, Sweden, Haggstrom, Living Mice, Wet Hands, Subwoofer Lullaby e Taswell), exclusivamente para audição no website (sem transferência). O apoio tecnológico (Gemini na prototipagem coletiva e apoio no desenvolvimento web) não substitui fontes científicas, jurídicas ou estatísticas verificáveis.</p>
+          <p>A versão digital interativa do website integra a totalidade das 28 fotografias autorizadas, os 8 vídeos originais em reprodução contínua e banda sonora ambiente de C418 (<em>Minecraft — Volume Alpha</em> e <em>Volume Beta</em>: Aria Math, Biome Fest, Sweden, Haggstrom, Living Mice, Wet Hands, Subwoofer Lullaby e Taswell), exclusivamente para audição no website (sem transferência). Este PDF apresenta a seleção editorial representativa de 18 fotografias sem duplicações visuais, 4 quadros visuais e evidências proporcionais dos 8 vídeos. O apoio tecnológico (Gemini na prototipagem coletiva e apoio no desenvolvimento web) não substitui fontes científicas, jurídicas ou estatísticas verificáveis.</p>
         </div>
       </section>
     

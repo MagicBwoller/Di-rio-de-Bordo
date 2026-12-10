@@ -18,7 +18,7 @@ import {
 
 const ROOT = process.cwd();
 const CAPITULOS_PATH = path.join(ROOT, 'src', 'data', 'capitulos.json');
-const MANIFEST_PATH = path.join(ROOT, 'public', 'documents', 'gifs', 'manifest.json');
+const MANIFEST_PATH = path.join(ROOT, 'internal', 'academic-edition', 'gifs', 'manifest.json');
 
 const diary = JSON.parse(fs.readFileSync(CAPITULOS_PATH, 'utf8'));
 const gifManifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
@@ -107,14 +107,29 @@ function renderTable(rows, accent, numericRightFromCol = -1) {
   `;
 }
 
-function resolveUrl(publicPath, mode) {
+function resolveUrl(assetPath, mode) {
   if (mode === 'pdf') {
-    return publicPath.startsWith('/') ? publicPath : `/${publicPath}`;
+    if (assetPath.startsWith('/internal/')) return assetPath;
+    if (assetPath.startsWith('/assets/')) return `/public${assetPath}`;
+    return assetPath.startsWith('/') ? `/public${assetPath}` : `/public/${assetPath}`;
   }
-  if (publicPath.startsWith('/documents/')) {
-    return `./${publicPath.slice('/documents/'.length)}`;
+  // Companion HTML lives in internal/academic-edition/
+  if (assetPath.startsWith('/internal/academic-edition/')) {
+    return `./${assetPath.slice('/internal/academic-edition/'.length)}`;
   }
-  return `..${publicPath}`;
+  if (assetPath.startsWith('/assets/')) {
+    return `../../public${assetPath}`;
+  }
+  return `../../public${assetPath.startsWith('/') ? assetPath : `/${assetPath}`}`;
+}
+
+function getVideoDurationText(g) {
+  const sec = typeof g.videoDurationSec === 'number' ? g.videoDurationSec : g.durationSec;
+  return `${sec.toFixed(1).replace('.', ',')} s`;
+}
+
+function getVideoCaption(g, mode) {
+  return mode === 'pdf' && g.pdfCaption ? g.pdfCaption : g.caption;
 }
 
 function renderPhotoFigure(figNum, imgPath, caption, accent, mode, sizeClass = 'fig-medium') {
@@ -195,6 +210,9 @@ function renderGifPlate(seqNum, gifId, accent, mode, variant = 'standard') {
       ? `class="animatable-gif" data-gif-src="${esc(gifUrl)}" data-static-src="${esc(keyUrl)}"`
       : '';
 
+  const captionText = getVideoCaption(g, mode);
+  const durationLabel = getVideoDurationText(g);
+
   return `
     <figure class="gif-plate ${variant} ${orientationClass}" style="--accent:${accent}">
       <div class="gif-header">
@@ -203,17 +221,15 @@ function renderGifPlate(seqNum, gifId, accent, mode, variant = 'standard') {
       </div>
       <div class="gif-stage">
         <div class="gif-main-frame">
-          <img src="${esc(mainSrc)}" ${imgAttrs} alt="${esc(g.caption)}" />
+          <img src="${esc(mainSrc)}" ${imgAttrs} alt="${esc(captionText)}" />
         </div>
         <div class="gif-strip" aria-label="Progressão temporal da sequência">
           ${stripHtml}
         </div>
       </div>
       <figcaption>
-        <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(g.caption)}
-        <span class="gif-compat-note">Duração original do registo no website: ${g.durationSec
-          .toFixed(1)
-          .replace('.', ',')} s (reprodução contínua integrada no capítulo ${esc(g.chapter)} do website <em>EM PROCESSO.</em>).</span>
+        <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(captionText)}
+        <span class="gif-compat-note">Duração original do vídeo no website: ${esc(durationLabel)} (reprodução contínua integrada no Capítulo ${esc(g.chapter)} da versão digital interativa).</span>
       </figcaption>
     </figure>
   `;
@@ -224,6 +240,8 @@ function renderPhotoAndGifPair(photoSpec, seqNum, gifId, accent, mode) {
   const gifUrl = resolveUrl(g.gifPath, mode);
   const keyUrl = resolveUrl(g.keyFramePath, mode);
   const gifMainSrc = mode === 'html' ? gifUrl : keyUrl;
+  const captionText = getVideoCaption(g, mode);
+  const durationLabel = getVideoDurationText(g);
   const imgAttrs =
     mode === 'html'
       ? `class="animatable-gif" data-gif-src="${esc(gifUrl)}" data-static-src="${esc(keyUrl)}"`
@@ -252,15 +270,18 @@ function renderPhotoAndGifPair(photoSpec, seqNum, gifId, accent, mode) {
           <span class="gif-tag">${
             mode === 'html'
               ? `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · GIF ANIMADO`
-              : `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · EVIDÊNCIA AUDIOVISUAL`
+              : `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · EVIDÊNCIA AUDIOVISUAL (${durationLabel})`
           }</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="${esc(gifMainSrc)}" ${imgAttrs} alt="${esc(g.caption)}" />
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="${esc(gifMainSrc)}" ${imgAttrs} alt="${esc(captionText)}" />
+          </div>
+          <div class="gif-strip-vert">${stripHtml}</div>
         </div>
-        <div class="gif-strip">${stripHtml}</div>
         <figcaption>
-          <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(g.caption)}
+          <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(captionText)}
+          <span class="gif-compat-note">Vídeo original de ${esc(durationLabel)} em reprodução contínua no Capítulo ${esc(g.chapter)} do website.</span>
         </figcaption>
       </figure>
     </div>
@@ -273,6 +294,8 @@ function renderGifPair(leftSpec, rightSpec, accent, mode) {
     const gifUrl = resolveUrl(g.gifPath, mode);
     const keyUrl = resolveUrl(g.keyFramePath, mode);
     const mainSrc = mode === 'html' ? gifUrl : keyUrl;
+    const captionText = getVideoCaption(g, mode);
+    const durationLabel = getVideoDurationText(g);
     const imgAttrs =
       mode === 'html'
         ? `class="animatable-gif" data-gif-src="${esc(gifUrl)}" data-static-src="${esc(keyUrl)}"`
@@ -293,15 +316,18 @@ function renderGifPair(leftSpec, rightSpec, accent, mode) {
           <span class="gif-tag">${
             mode === 'html'
               ? `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · GIF ANIMADO`
-              : `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · EVIDÊNCIA AUDIOVISUAL`
+              : `SEQUÊNCIA ${String(seqNum).padStart(2, '0')} · EVIDÊNCIA AUDIOVISUAL (${durationLabel})`
           }</span>
         </div>
-        <div class="gif-main-frame">
-          <img src="${esc(mainSrc)}" ${imgAttrs} alt="${esc(g.caption)}" />
+        <div class="gif-stage-side">
+          <div class="gif-main-frame">
+            <img src="${esc(mainSrc)}" ${imgAttrs} alt="${esc(captionText)}" />
+          </div>
+          <div class="gif-strip-vert">${stripHtml}</div>
         </div>
-        <div class="gif-strip">${stripHtml}</div>
         <figcaption>
-          <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(g.caption)}
+          <span class="fig-num">Sequência ${String(seqNum).padStart(2, '0')}</span> — ${esc(captionText)}
+          <span class="gif-compat-note">Vídeo original de ${esc(durationLabel)} em reprodução contínua no Capítulo ${esc(g.chapter)} do website.</span>
         </figcaption>
       </figure>
     `;
@@ -391,6 +417,10 @@ function renderCanvasGridSection(section, accent, startIdx) {
 
 function renderGenericSection(section, accent) {
   const out = [];
+  const isInterviewGuide =
+    section.sourceSlide === 13 ||
+    /guião das entrevistas/i.test(section.blocks[0]?.text || '');
+
   section.blocks.forEach((b, idx) => {
     if (b.type === 'table' && b.rows) {
       out.push(renderTable(b.rows, accent));
@@ -400,10 +430,22 @@ function renderGenericSection(section, accent) {
     if (!text) return;
     if (idx === 0 && b.type === 'heading') {
       out.push(`<h3>${esc(text)}</h3>`);
+    } else if (isInterviewGuide && /^\d{1,2}\.\s+/.test(text)) {
+      const m = text.match(/^(\d{1,2}\.)\s+(.*)$/);
+      if (m) {
+        out.push(
+          `<p class="interview-q"><span class="q-num" style="color:${accent}">${esc(m[1].padStart(3, '0'))}</span><span>${esc(m[2])}</span></p>`,
+        );
+      } else {
+        out.push(`<p class="interview-q">${esc(text)}</p>`);
+      }
+    } else if (/^fonte:/i.test(text) || /^nota metodol/i.test(text)) {
+      out.push(`<p class="method-note">${esc(text)}</p>`);
     } else if (
       text.length < 78 &&
+      !text.endsWith('?') &&
       (text === text.toUpperCase() ||
-        /^(DOCUMENTO \d{2}|DIAS \d|\d{2}\.\s|\d\.\s|ALTERNATIVA \d)/i.test(text))
+        /^(DOCUMENTO \d{2}|DIAS \d|\d{2}\.\s|ALTERNATIVA \d)/i.test(text))
     ) {
       out.push(`<h4 class="sub-label" style="color:${accent}">${esc(text)}</h4>`);
     } else if (text.startsWith('«') || text.startsWith('"') || text.startsWith('“')) {
@@ -434,8 +476,29 @@ function renderChapterBody(ch, mode) {
         'fig-compact',
       ),
     );
-    parts.push(renderGenericSection(sections[2], accent));
-    parts.push(renderGenericSection(sections[3], accent));
+    // Slide 3: Identificação académica rendered cleanly as a compact 2-column metadata grid
+    const idTitle = sections[2]?.blocks?.[0]?.text || 'Identificação académica';
+    const idLines = (sections[2]?.blocks?.[1]?.text || '')
+      .split('\n')
+      .map((l) => l.trim())
+      .filter(Boolean);
+    parts.push(`
+      <section class="doc-section keep-together">
+        <h3>${esc(idTitle)}</h3>
+        <div class="meta-id-grid" style="--accent:${accent}">
+          ${idLines.map((line) => `<div class="meta-id-item">${esc(line)}</div>`).join('\n')}
+        </div>
+      </section>
+    `);
+    // Slide 4: preserve narrative framing without repeating the 13-chapter TOC already on page 2
+    const introSentence = sections[3]?.blocks?.[1]?.text || '';
+    parts.push(`
+      <section class="doc-section keep-together">
+        <h3>Organização do diário</h3>
+        <p>${esc(introSentence)}</p>
+        <p class="method-note">A estrutura completa e clicável dos treze capítulos encontra-se no Índice da página 2 e nos marcadores de navegação do documento PDF.</p>
+      </section>
+    `);
     return parts.join('\n');
   }
 
@@ -574,26 +637,61 @@ function renderChapterBody(ch, mode) {
     return parts.join('\n');
   }
 
+  if (ch.id === '05') {
+    parts.push(renderGenericSection(sections[0], accent));
+    // Slide 18: Render prose + compact 2-column conceptual scheme so Chapter 05 stays balanced without a sparse tail page
+    const sec1 = sections[1];
+    const title = sec1.blocks[0]?.text || '';
+    const introBody = sec1.blocks[1]?.text || '';
+    const schemeTitle = sec1.blocks[2]?.text || '';
+    const level1Title = sec1.blocks[3]?.text || '';
+    const level1Body = sec1.blocks[4]?.text || '';
+    const level2Title = sec1.blocks[5]?.text || '';
+    const level2Body = sec1.blocks[6]?.text || '';
+    parts.push(`
+      <section class="doc-section">
+        <h3>${esc(title)}</h3>
+        ${renderParagraphs(introBody)}
+        <div class="keep-together">
+          <h4 class="sub-label" style="color:${accent}">${esc(schemeTitle)}</h4>
+          <div class="eq-grid">
+            <div class="eq-box" style="border-top-color:${accent}">
+              <div class="eq-label" style="color:${accent}">${esc(level1Title)}</div>
+              <p class="eq-note">${esc(level1Body)}</p>
+            </div>
+            <div class="eq-box" style="border-top-color:${accent}">
+              <div class="eq-label" style="color:${accent}">${esc(level2Title)}</div>
+              <p class="eq-note">${esc(level2Body)}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    `);
+    return parts.join('\n');
+  }
+
   if (ch.id === '06') {
     parts.push(renderGenericSection(sections[0], accent));
     parts.push(renderGenericSection(sections[1], accent));
-    // Complementary official 4-frame prototype visual board (light document variant)
-    parts.push(
-      renderBoardFigure(
-        'Quadro Visual 01 (Protótipo)',
-        COMPLEMENTARY_VISUALS.prototypeBoard.docSrc,
-        COMPLEMENTARY_VISUALS.prototypeBoard.caption,
-        accent,
-        mode,
-      ),
-    );
-    if (mode === 'html') {
-      parts.push(renderGifPlate(5, 'ch06-prototipo-alibija', accent, mode, 'featured'));
-    } else {
-      parts.push(
-        `<p class="method-note">Nota audiovisual: a demonstração contínua em vídeo do protótipo coletivo (8,0 s) encontra-se integrada no Capítulo 06 da versão digital interativa do website <em>EM PROCESSO.</em>, sendo aqui representada pelos quatro fotogramas reais extraídos do vídeo original.</p>`,
-      );
-    }
+    // Complementary official 4-frame prototype visual board + accurate original video duration (46,1 s) kept together
+    const protoVideo = gifById['ch06-prototipo-alibija'];
+    const protoDur = getVideoDurationText(protoVideo);
+    parts.push(`
+      <div class="keep-together">
+        ${renderBoardFigure(
+          'Quadro Visual 01 (Protótipo)',
+          COMPLEMENTARY_VISUALS.prototypeBoard.docSrc,
+          COMPLEMENTARY_VISUALS.prototypeBoard.caption,
+          accent,
+          mode,
+        )}
+        ${
+          mode === 'html'
+            ? renderGifPlate(5, 'ch06-prototipo-alibija', accent, mode, 'featured')
+            : `<p class="method-note">Nota audiovisual: o vídeo original da demonstração do protótipo coletivo tem a duração total de ${esc(protoDur)} e encontra-se integrado em reprodução contínua no Capítulo 06 da versão digital interativa do website <em>EM PROCESSO.</em>, sendo aqui representado pelos quatro fotogramas reais extraídos aos 02 s, 07 s, 17 s e 32 s.</p>`
+        }
+      </div>
+    `);
     parts.push(renderGenericSection(sections[2], accent));
     return parts.join('\n');
   }
@@ -720,17 +818,19 @@ function renderChapterBody(ch, mode) {
           mode,
         )}
         ${FINANCIAL_SCENARIOS_CONTENT.reflectionParagraphs.map((p) => `<p>${esc(p)}</p>`).join('\n')}
-        <div class="eq-grid">
-          <div class="eq-box" style="border-top-color:${accent}">
-            <div class="eq-label" style="color:${accent}">EQUILÍBRIO OPERACIONAL</div>
-            <p class="eq-formula">${esc(FINANCIAL_SCENARIOS_CONTENT.breakEvenEquation)}</p>
+        <div class="keep-together">
+          <div class="eq-grid">
+            <div class="eq-box" style="border-top-color:${accent}">
+              <div class="eq-label" style="color:${accent}">EQUILÍBRIO OPERACIONAL</div>
+              <p class="eq-formula">${esc(FINANCIAL_SCENARIOS_CONTENT.breakEvenEquation)}</p>
+            </div>
+            <div class="eq-box" style="border-top-color:${accent}">
+              <div class="eq-label" style="color:${accent}">COBERTURA OPERACIONAL + INVESTIMENTO (1.º ANO)</div>
+              <p class="eq-formula">${esc(FINANCIAL_SCENARIOS_CONTENT.fullCoverageEquation)}</p>
+            </div>
           </div>
-          <div class="eq-box" style="border-top-color:${accent}">
-            <div class="eq-label" style="color:${accent}">COBERTURA OPERACIONAL + INVESTIMENTO (1.º ANO)</div>
-            <p class="eq-formula">${esc(FINANCIAL_SCENARIOS_CONTENT.fullCoverageEquation)}</p>
-          </div>
+          <p class="method-note">${esc(FINANCIAL_SCENARIOS_CONTENT.scopeCaveat)}</p>
         </div>
-        <p class="method-note">${esc(FINANCIAL_SCENARIOS_CONTENT.scopeCaveat)}</p>
       </section>
     `);
 
@@ -755,9 +855,9 @@ function renderChapterBody(ch, mode) {
     parts.push(renderGenericSection(sections[4], accent));
     parts.push(renderGenericSection(sections[5], accent));
 
-    // Mandatory Section #17: Evolução do raciocínio individual
+    // Mandatory Section #17: Evolução do raciocínio individual (kept together with methodological disclaimer)
     parts.push(`
-      <section class="doc-section">
+      <section class="doc-section keep-together">
         <h3>${esc(CURVEBALL_REASONING_EVOLUTION.title)}</h3>
         <p>${esc(CURVEBALL_REASONING_EVOLUTION.intro)}</p>
         <div class="evo-grid" style="--accent:${accent}">
@@ -846,15 +946,15 @@ function renderChapterBody(ch, mode) {
       <section class="doc-section credits-grid">
         <div class="credit-box">
           <h4 class="sub-label" style="color:${accent}">ARQUIVO PESSOAL DA AUTORA</h4>
-          <p>Exclusivamente as dez fotografias e o registo em vídeo da infância (Capítulos 01 e 02) retratam Paloma Alexandra Jones Manuel e pertencem ao seu arquivo pessoal.</p>
+          <p>Exclusivamente as dez fotografias e o registo em vídeo da infância (Capítulos 01 e 02) retratam Paloma Alexandra Jones Manuel e pertencem ao seu arquivo pessoal (7 dessas fotografias integram a seleção editorial deste PDF e todas as 10 constam na versão digital do website).</p>
         </div>
         <div class="credit-box">
           <h4 class="sub-label" style="color:${accent}">REGISTOS ACADÉMICOS E COLETIVOS</h4>
-          <p>Todas as restantes fotografias e registos audiovisuais atuais (incluindo registos de deslocações e quotidiano académico) documentam colegas, a docente Mafalda Silva, o campus do IPAM e a demonstração do protótipo coletivo AlibiJá.</p>
+          <p>Todas as restantes fotografias (18 no website; 11 na seleção representativa deste PDF) e registos audiovisuais atuais (incluindo registos de deslocações e quotidiano académico) documentam colegas, a docente Mafalda Silva, o campus do IPAM e a demonstração do protótipo coletivo AlibiJá.</p>
         </div>
         <div class="credit-box">
           <h4 class="sub-label" style="color:${accent}">RECURSOS AUDIOVISUAIS, BANDA SONORA E APOIO TECNOLÓGICO</h4>
-          <p>A versão digital interativa do website integra os oito vídeos originais em reprodução contínua e banda sonora ambiente de C418 (<em>Minecraft — Volume Alpha</em> e <em>Volume Beta</em>: ${esc(MUSIC_TRACKS)}), exclusivamente para audição no website (sem transferência). O apoio tecnológico (Gemini na prototipagem coletiva e apoio no desenvolvimento web) não substitui fontes científicas, jurídicas ou estatísticas verificáveis.</p>
+          <p>A versão digital interativa do website integra a totalidade das 28 fotografias autorizadas, os 8 vídeos originais em reprodução contínua e banda sonora ambiente de C418 (<em>Minecraft — Volume Alpha</em> e <em>Volume Beta</em>: ${esc(MUSIC_TRACKS)}), exclusivamente para audição no website (sem transferência). Este PDF apresenta a seleção editorial representativa de 18 fotografias sem duplicações visuais, 4 quadros visuais e evidências proporcionais dos 8 vídeos. O apoio tecnológico (Gemini na prototipagem coletiva e apoio no desenvolvimento web) não substitui fontes científicas, jurídicas ou estatísticas verificáveis.</p>
         </div>
       </section>
     `);
@@ -895,16 +995,12 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     .map((ch) => {
       const hex = CHAPTER_MATTE[ch.id] || '#888888';
       const pNum = pageMap[ch.id] ? String(pageMap[ch.id]) : '—';
-      const titleCell =
-        mode === 'html'
-          ? `<a href="#cap-${esc(ch.id)}" class="toc-link">${esc(ch.title)}</a>`
-          : esc(ch.title);
       return `
         <tr>
           <td class="toc-swatch-cell"><span class="toc-swatch" style="background:${hex}"></span></td>
-          <td class="toc-id">${esc(ch.id)}</td>
-          <td class="toc-title">${titleCell}</td>
-          <td class="toc-pnum">${esc(pNum)}</td>
+          <td class="toc-id"><a href="#cap-${esc(ch.id)}" class="toc-link">${esc(ch.id)}</a></td>
+          <td class="toc-title"><a href="#cap-${esc(ch.id)}" class="toc-link">${esc(ch.title)}</a></td>
+          <td class="toc-pnum"><a href="#cap-${esc(ch.id)}" class="toc-link">${esc(pNum)}</a></td>
         </tr>
       `;
     })
@@ -917,8 +1013,9 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
       for (const [orig, repl] of Object.entries(imgOverrides)) {
         body = body.split(orig).join(repl);
       }
+      const extraClass = ch.id === '05' ? ' chapter-compact' : '';
       return `
-        <article id="cap-${esc(ch.id)}" class="chapter" data-chapter-id="${esc(ch.id)}">
+        <article id="cap-${esc(ch.id)}" class="chapter${extraClass}" data-chapter-id="${esc(ch.id)}">
           <header class="chapter-header" style="--accent:${accent}">
             <div class="chapter-eyebrow">
               <span class="chapter-swatch" style="background:${accent}"></span>
@@ -1333,11 +1430,84 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
       margin-bottom: 4px;
     }
 
+    p.interview-q {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 0 0 3px;
+      padding: 2.5px 7px;
+      background: #FAF9F7;
+      border-left: 2px solid #DCDCD7;
+      font-size: 9pt;
+      line-height: 1.38;
+      color: #1A1A1A;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    p.interview-q .q-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.1pt;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .meta-id-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 14px;
+      padding: 8px 11px;
+      border: 1px solid #E2E1DD;
+      border-left: 2.5px solid var(--accent, #BC8275);
+      background: #FAF9F7;
+      font-size: 8.7pt;
+      line-height: 1.45;
+      color: #1F1F1F;
+    }
+
+    .chapter-compact {
+      font-size: 9.15pt;
+      line-height: 1.46;
+    }
+
+    .chapter-compact .doc-section {
+      margin-bottom: 7px;
+    }
+
+    .chapter-compact h3 {
+      margin: 9px 0 4px;
+      font-size: 10.8pt;
+    }
+
+    .chapter-compact p {
+      margin-bottom: 4.5px;
+    }
+
+    .chapter-compact .acad-quote {
+      margin: 6px 0;
+      padding: 5px 11px;
+    }
+
+    .chapter-compact .eq-grid {
+      margin: 5px 0 6px;
+    }
+
+    .chapter-compact .eq-box {
+      padding: 6px 9px;
+    }
+
+    .keep-together {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
     .method-note {
-      font-size: 8.4pt;
+      font-size: 8.3pt;
       font-style: italic;
       color: #525252;
-      margin-bottom: 9px;
+      margin: 4px 0 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .acad-quote {
@@ -1661,7 +1831,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     .board-frame img {
       display: block;
       width: 100%;
-      max-height: 92mm;
+      max-height: 82mm;
       height: auto;
       object-fit: contain;
       margin: 0 auto;
@@ -1691,8 +1861,8 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     }
 
     .fig-compact img {
-      max-height: 58mm;
-      max-width: 105mm;
+      max-height: 44mm;
+      max-width: 96mm;
     }
 
     .fig-medium img {
@@ -1822,6 +1992,59 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     .gif-plate.compact .gif-main-frame { align-self: center; }
     .gif-plate.compact .gif-main-frame img { max-height: 44mm; }
 
+    .gif-stage-side {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 6px;
+      align-items: stretch;
+      width: 100%;
+    }
+
+    .gif-plate.compact .gif-stage-side .gif-main-frame {
+      margin: 0;
+      width: 100%;
+      height: 52mm;
+      display: block;
+      background: #141414;
+      padding: 0;
+      border: 1px solid #D5D5D2;
+      overflow: hidden;
+    }
+
+    .gif-plate.compact .gif-stage-side .gif-main-frame img {
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      max-width: none;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .gif-strip-vert {
+      display: grid;
+      grid-template-rows: repeat(3, 1fr);
+      gap: 4px;
+      height: 52mm;
+    }
+
+    .gif-strip-vert .strip-cell {
+      height: 100%;
+    }
+
+    .gif-strip-vert .strip-cell img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+    }
+
+    .media-duo .gif-plate.compact .gif-stage-side .gif-main-frame,
+    .media-duo .gif-strip-vert {
+      height: 46mm;
+    }
+
     .gif-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1848,6 +2071,10 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
       display: block;
     }
 
+    .gif-strip-vert .strip-cell img {
+      height: 100%;
+    }
+
     .strip-idx {
       position: absolute;
       right: 3px;
@@ -1872,8 +2099,8 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      align-items: start;
-      margin: 10px 0 13px;
+      align-items: stretch;
+      margin: 10px 0 12px;
       break-inside: avoid;
       page-break-inside: avoid;
     }
@@ -1884,7 +2111,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     }
 
     .media-duo .fig-cell img {
-      max-height: 68mm;
+      max-height: 52mm;
       max-width: 100%;
     }
 
@@ -1943,7 +2170,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
       <span>EM PROCESSO. · EDIÇÃO DIGITAL DE REFERÊNCIA</span>
       <span class="html-bar-actions">
         <button type="button" id="toggle-motion-btn" class="motion-toggle-btn" aria-pressed="false">Pausar animações</button>
-        <a href="./2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf" download="2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf">PDF Académico</a>
+        <a href="../../public/documents/2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf" download="2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf">PDF Académico</a>
       </span>
     </div>`
         : ''
@@ -1960,7 +2187,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
         <div class="film-swatches" aria-hidden="true">${filmStripSwatches}</div>
         <h1 class="cover-title">EM PROCESSO.</h1>
         <p class="cover-subtitle">Diário de bordo de uma aprendizagem em internacionalização.</p>
-        <p class="cover-edition-note">Documento académico integral · 13 capítulos · 18 fotografias · 4 quadros visuais · evidências audiovisuais</p>
+        <p class="cover-edition-note">Documento académico integral · 13 capítulos · seleção representativa de 18 fotografias (de 28 no website) · 4 quadros visuais · evidências audiovisuais</p>
       </div>
 
       <div class="cover-meta">
@@ -1980,7 +2207,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
     <!-- ÍNDICE -->
     <section class="toc-page">
       <div class="toc-header">
-        <p class="eyebrow">ESTRUTURA INTEGRAL · 13 CAPÍTULOS</p>
+        <p class="eyebrow">ESTRUTURA INTEGRAL · 13 CAPÍTULOS · ÍNDICE CLICÁVEL</p>
         <h1>Índice</h1>
       </div>
       <table class="toc-table">
@@ -1989,7 +2216,7 @@ export function buildDocumentHtml({ mode = 'pdf', pageMap = {}, imgOverrides = {
         </tbody>
       </table>
       <div class="toc-note">
-        <strong>Nota editorial e metodológica:</strong> este documento PDF reúne o conteúdo académico integral do Diário de Bordo <em>EM PROCESSO.</em>, sincronizado com a versão digital interativa do website. Os registos em vídeo do website são aqui representados de forma estável e proporcional através do fotograma representativo principal e de uma tira sequencial de três fotogramas (assegurando leitura universal em qualquer leitor de PDF), enquanto o protótipo da AlibiJá, a equivalência competitiva, os cenários financeiros e o plano operacional de 14 dias integram quadros visuais de elevada legibilidade. Exclusivamente as fotografias e o registo em vídeo de infância (Capítulos 01 e 02) retratam a autora; os restantes registos documentam colegas, a docente e o contexto letivo.
+        <strong>Nota editorial e metodológica:</strong> este documento PDF reúne o conteúdo académico integral do Diário de Bordo <em>EM PROCESSO.</em>, sincronizado com a versão digital interativa do website. Enquanto o website apresenta a totalidade das <strong>28 fotografias autorizadas</strong> e os <strong>8 vídeos originais</strong> em reprodução contínua, esta edição PDF integra uma <strong>seleção editorial representativa de 18 fotografias</strong> (sem duplicações visuais), 4 quadros visuais analíticos de elevada legibilidade (protótipo AlibiJá, equivalência competitiva, cenários financeiros e plano operacional de 14 dias) e placas proporcionais dos registos audiovisuais (fotograma principal e tira sequencial de três fotogramas). Exclusivamente as fotografias e o registo em vídeo de infância (Capítulos 01 e 02) retratam a autora; os restantes registos documentam colegas, a docente e o contexto letivo.
       </div>
     </section>
 

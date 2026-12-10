@@ -259,9 +259,22 @@ test('computeShortestChapterDelta wraps cleanly across 13 chapters', () => {
   assert.equal(computeShortestChapterDelta(7, 2), -5);
 });
 
-test('all 8 animated GIFs, compatibility keyframes, and companion HTML monograph exist permanently and are valid', () => {
-  const manifestPath = path.join(process.cwd(), 'public', 'documents', 'gifs', 'manifest.json');
-  assert.ok(fs.existsSync(manifestPath), 'GIF manifest must exist in public/documents/gifs/');
+test('public/documents exposes only the final PDF with native bookmarks and clickable TOC links, while internal HTML/GIF edition lives outside public/', () => {
+  const publicDocsDir = path.join(process.cwd(), 'public', 'documents');
+  const publicDocEntries = fs.readdirSync(publicDocsDir).sort();
+  assert.deepEqual(
+    publicDocEntries,
+    [ACADEMIC_PDF_FILENAME],
+    'public/documents/ must expose ONLY the final academic PDF (no HTML, gifs/, or frames/)',
+  );
+
+  const pdfRaw = fs.readFileSync(path.join(publicDocsDir, ACADEMIC_PDF_FILENAME));
+  assert.ok(pdfRaw.includes(Buffer.from('/Outlines')), 'Final PDF must contain native Outline bookmarks');
+  const linkMatches = pdfRaw.toString('latin1').match(/\/Subtype\s*\/Link/g) ?? [];
+  assert.ok(linkMatches.length >= 13, `Final PDF must contain clickable TOC /Link annotations, found ${linkMatches.length}`);
+
+  const manifestPath = path.join(process.cwd(), 'internal', 'academic-edition', 'gifs', 'manifest.json');
+  assert.ok(fs.existsSync(manifestPath), 'GIF manifest must exist in internal/academic-edition/gifs/');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')) as Array<{
     id: string;
     chapter: string;
@@ -271,9 +284,10 @@ test('all 8 animated GIFs, compatibility keyframes, and companion HTML monograph
     frames: number;
     width: number;
     height: number;
+    videoDurationSec: number;
   }>;
 
-  assert.equal(manifest.length, 8, 'All 8 original videos must have corresponding animated GIFs');
+  assert.equal(manifest.length, 8, 'All 8 original videos must have corresponding internal edition entries');
 
   const expectedChapterOrder = ['02', '02', '02', '04', '06', '07', '12', '13'];
   assert.deepEqual(
@@ -283,36 +297,40 @@ test('all 8 animated GIFs, compatibility keyframes, and companion HTML monograph
   assert.equal(manifest[1].id, 'ch02-quotidiano-noite');
   assert.equal(manifest[2].id, 'ch02-quotidiano-autocarro');
   assert.equal(manifest[4].id, 'ch06-prototipo-alibija');
+  assert.ok(
+    manifest[4].videoDurationSec > 45 && manifest[4].videoDurationSec < 47,
+    `Prototype video duration must match real 46.1s recording, got ${manifest[4].videoDurationSec}`,
+  );
 
   for (const item of manifest) {
-    const gifDisk = path.join(process.cwd(), 'public', item.gifPath.replace(/^\//, ''));
-    assert.ok(fs.existsSync(gifDisk), `Missing GIF file: ${gifDisk}`);
+    const gifDisk = path.join(process.cwd(), item.gifPath.replace(/^\//, ''));
+    assert.ok(fs.existsSync(gifDisk), `Missing internal GIF file: ${gifDisk}`);
     const header = fs.readFileSync(gifDisk).subarray(0, 6).toString('ascii');
     assert.equal(header, 'GIF89a', `Expected GIF89a header for ${item.id}, got ${header}`);
     assert.ok(item.frames >= 20, `GIF ${item.id} must be multi-frame animated`);
 
-    const keyDisk = path.join(process.cwd(), 'public', item.keyFramePath.replace(/^\//, ''));
-    assert.ok(fs.existsSync(keyDisk), `Missing compatibility keyframe: ${keyDisk}`);
+    const keyDisk = path.join(process.cwd(), item.keyFramePath.replace(/^\//, ''));
+    assert.ok(fs.existsSync(keyDisk), `Missing internal keyframe: ${keyDisk}`);
 
     assert.equal(item.stripFramePaths.length, 3);
     for (const sp of item.stripFramePaths) {
-      const stripDisk = path.join(process.cwd(), 'public', sp.replace(/^\//, ''));
-      assert.ok(fs.existsSync(stripDisk), `Missing strip frame: ${stripDisk}`);
+      const stripDisk = path.join(process.cwd(), sp.replace(/^\//, ''));
+      assert.ok(fs.existsSync(stripDisk), `Missing internal strip frame: ${stripDisk}`);
     }
   }
 
   const htmlDocPath = path.join(
     process.cwd(),
-    'public',
-    'documents',
+    'internal',
+    'academic-edition',
     '2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.html',
   );
-  assert.ok(fs.existsSync(htmlDocPath), 'Companion HTML monograph with live GIFs must exist');
+  assert.ok(fs.existsSync(htmlDocPath), 'Internal companion HTML edition must exist in internal/academic-edition/');
   const htmlDoc = fs.readFileSync(htmlDocPath, 'utf8');
   for (const item of manifest) {
     assert.ok(
       htmlDoc.includes(`./gifs/${item.id}.gif`),
-      `Companion HTML edition must embed animated GIF ${item.id}.gif`,
+      `Internal companion HTML edition must embed animated GIF ${item.id}.gif`,
     );
   }
 });
