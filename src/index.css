@@ -1,0 +1,256 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --hc-bg-light: #F3F3F3;
+    --hc-bg-dark: #0B0B0B;
+    --hc-frame-gray: #B8B8B8;
+    --hc-ink-dark: #0A0A0A;
+    --hc-ink-light: #EBEBEB;
+    --hc-muted-dark: #6E6E6E;
+    --hc-font-brand: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --hc-font-editorial: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --hc-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--hc-bg-light);
+    color: var(--hc-ink-dark);
+    font-family: var(--hc-font-mono);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+}
+
+.font-brand {
+  font-family: var(--hc-font-brand);
+}
+
+.font-editorial {
+  font-family: var(--hc-font-editorial);
+}
+
+.font-mono-tech {
+  font-family: var(--hc-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly while maintaining native wheel/touch scrolling inside chapter views */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle editorial clip reveal */
+@keyframes hcRevealUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hc-reveal {
+  animation: hcRevealUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (pointer: fine) {
+  .hc-hide-native-cursor,
+  .hc-hide-native-cursor * {
+    cursor: none !important;
+  }
+}
+
+/* Understated 3-bar soundwave indicator for global AudioControl */
+@keyframes hcWavePulse {
+  0%,
+  100% {
+    height: 3px;
+  }
+  50% {
+    height: 10px;
+  }
+}
+
+.hc-wave-bar-1 {
+  height: 6px;
+  animation: hcWavePulse 1.4s ease-in-out infinite;
+}
+
+.hc-wave-bar-2 {
+  height: 9px;
+  animation: hcWavePulse 1.15s ease-in-out 0.25s infinite;
+}
+
+.hc-wave-bar-3 {
+  height: 5px;
+  animation: hcWavePulse 1.6s ease-in-out 0.5s infinite;
+}
+
+/* Slow, continuous organic cinema lighting drift (zero flickering, 24–38s smooth cycles) */
+@keyframes hcLightDriftA {
+  0% {
+    transform: translate3d(-2%, -1.5%, 0) scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(2.5%, 2%, 0) scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-2%, -1.5%, 0) scale(1);
+    opacity: 0.92;
+  }
+}
+
+@keyframes hcLightDriftB {
+  0% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.02);
+    opacity: 0.88;
+  }
+  50% {
+    transform: translate3d(-3%, -2%, 0) scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.02);
+    opacity: 0.88;
+  }
+}
+
+@keyframes hcLightDriftC {
+  0% {
+    transform: translate3d(-1.5%, 2%, 0) scale(1);
+    opacity: 0.86;
+  }
+  50% {
+    transform: translate3d(2%, -2.5%, 0) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-1.5%, 2%, 0) scale(1);
+    opacity: 0.86;
+  }
+}
+
+.hc-light-drift-a {
+  will-change: transform, opacity;
+  animation: hcLightDriftA 28s ease-in-out infinite;
+}
+
+.hc-light-drift-b {
+  will-change: transform, opacity;
+  animation: hcLightDriftB 34s ease-in-out -8s infinite;
+}
+
+.hc-light-drift-c {
+  will-change: transform, opacity;
+  animation: hcLightDriftC 38s ease-in-out -15s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hc-wave-bar-1 {
+    animation: none;
+    height: 5px;
+  }
+  .hc-wave-bar-2 {
+    animation: none;
+    height: 9px;
+  }
+  .hc-wave-bar-3 {
+    animation: none;
+    height: 6px;
+  }
+  .hc-light-drift-a,
+  .hc-light-drift-b,
+  .hc-light-drift-c {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Clean semantic print layout for the complete academic diary */
+@media print {
+  html,
+  body,
+  #root {
+    height: auto !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  @page {
+    margin: 16mm;
+  }
+}
+
+/* Exclusively for the initial SoundEntryPrompt: matte milky-white frosted glass surface */
+.hc-sound-frosted-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 12px;
+  color: #202020;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .hc-sound-frosted-card {
+    background-color: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(18px) saturate(85%);
+    -webkit-backdrop-filter: blur(18px) saturate(85%);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+  }
+}
+
+.hc-sound-frosted-btn {
+  background-color: rgba(255, 255, 255, 0.36);
+  border: 1px solid rgba(32, 32, 32, 0.16);
+  border-radius: 8px;
+  color: #202020;
+  transition:
+    background-color 240ms ease,
+    border-color 240ms ease,
+    opacity 240ms ease;
+}
+
+.hc-sound-frosted-btn:hover {
+  background-color: rgba(255, 255, 255, 0.68);
+  border-color: rgba(32, 32, 32, 0.28);
+}
+
+.hc-sound-frosted-btn:focus-visible {
+  outline: 1.5px solid rgba(32, 32, 32, 0.65);
+  outline-offset: 3px;
+}
+
+/* Ambient non-interactive looping videos: suppress native browser overlays & pointer interaction */
+[data-ambient-video-frame="true"] video {
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+[data-ambient-video-frame="true"] video::-webkit-media-controls,
+[data-ambient-video-frame="true"] video::-webkit-media-controls-panel,
+[data-ambient-video-frame="true"] video::-webkit-media-controls-play-button,
+[data-ambient-video-frame="true"] video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+  opacity: 0 !important;
+}

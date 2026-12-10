@@ -1,0 +1,1315 @@
+# EM PROCESSO — FINAL MASTER EDITION
+## REVISÃO ACADÉMICA, EDITORIAL, AUDIOVISUAL E TÉCNICA DEFINITIVA
+
+O website EM PROCESSO encontra-se praticamente concluído.
+
+Esta é a última intervenção antes da entrega académica.
+
+Quero que analises integralmente o projeto existente, o PDF académico mais recente, os materiais complementares que estou a fornecer e todas as instruções seguintes.
+
+Não quero uma nova aplicação. Não quero um redesign. Não quero perder funcionalidades já implementadas.
+
+Quero corrigir, completar, uniformizar, testar e finalizar definitivamente o trabalho.
+
+Executa todas as instruções deste prompt. Não te limites a apresentar um plano de implementação.
+
+# 01 — IDENTIDADE OFICIAL DO TRABALHO
+
+Nome do projeto:
+
+EM PROCESSO.
+
+Subtítulo:
+
+Diário de bordo de uma aprendizagem em internacionalização.
+
+Autora: Paloma Alexandra Jones Manuel.
+
+Número de estudante: 2251145.
+
+Turma: D02.
+
+Curso: CTeSP de Gestão de Negócios Internacionais.
+
+Instituição: IPAM.
+
+Unidade curricular: Laboratório de Internacionalização.
+
+Docente: Mafalda Silva.
+
+Ano letivo: 2026/2027.
+
+Todo o website e o documento académico devem estar escritos em português europeu, com linguagem académica, natural, rigorosa, reflexiva e adequada ao ensino superior.
+
+O Diário de Bordo é individual.
+
+Preserva a escrita na primeira pessoa quando se trata das minhas aprendizagens, experiências, opiniões, propostas e contributos.
+
+Utiliza a primeira pessoa do plural quando se trata de atividades efetivamente realizadas pelo grupo.
+
+A resposta à Internationalisation Curveball deve permanecer individual, hipotética e fundamentada.
+
+# 02 — CORREÇÃO ABSOLUTA DA IDENTIDADE DAS PESSOAS
+
+Esta instrução tem prioridade sobre todas as indicações anteriores.
+
+Existe um erro de interpretação relativamente às pessoas que aparecem nas fotografias e nos vídeos.
+
+EU, PALOMA ALEXANDRA JONES MANUEL, APAREÇO EXCLUSIVAMENTE NAS FOTOGRAFIAS DA MINHA INFÂNCIA E NO VÍDEO DE INFÂNCIA APRESENTADO NO CAPÍTULO 02.
+
+Nenhuma das pessoas que aparecem nos restantes vídeos ou fotografias atuais deve ser identificada como sendo eu.
+
+Os restantes registos são dos meus colegas, da docente, do ambiente académico e do quotidiano dos colegas.
+
+A pessoa que aparece a correr para apanhar o autocarro é uma colega.
+
+A pessoa que aparece sentada nos transportes com um telemóvel junto ao ouvido é uma colega.
+
+A pessoa que aparece na fotografia com efeito espelhado é uma colega.
+
+As pessoas que aparecem a conversar, a trabalhar, a estudar ou a brincar na sala de aula são colegas.
+
+A pessoa que aparece junto ao quadro durante a apresentação da matéria é a docente.
+
+O vídeo do protótipo é uma demonstração académica do projeto de grupo.
+
+Não é um vídeo pessoal da autora.
+
+Revê absolutamente todos os locais onde estas identificações possam aparecer:
+
+- Textos académicos.
+- Introduções aos capítulos.
+- Legendas.
+- Descrições das imagens.
+- Textos alternativos.
+- Metadados.
+- Nomes apresentados nas galerias.
+- Descrições dos vídeos.
+- Arquivo de evidências.
+- PDF académico.
+- Versão HTML do documento académico.
+- Eventuais documentos editáveis existentes.
+
+Não quero qualquer associação incorreta entre a minha identidade e os registos audiovisuais atuais.
+
+Não inventes nomes para os colegas.
+
+Quando não conheces o nome de uma pessoa, identifica-a simplesmente como colega.
+
+Esta correção não significa eliminar os meus contributos académicos ou a minha participação no projeto.
+
+Distingue claramente a autora do diário das pessoas que aparecem nos registos.
+
+# 03 — CORRIGIR A NARRATIVA DO QUOTIDIANO
+
+Revê principalmente os capítulos 01, 02, 07, 12 e 13.
+
+Remove frases que atribuam diretamente à autora acontecimentos que são apenas mostrados em vídeos dos colegas.
+
+Por exemplo, remove a associação pessoal à frase existente:
+
+«A primeira corrida do semestre não foi atrás de uma oportunidade de negócio. Foi atrás do autocarro.»
+
+Substitui a introdução da secção do quotidiano académico, quando necessário, por uma formulação semelhante à seguinte:
+
+«Para além das atividades diretamente relacionadas com o desenvolvimento do projeto, o ambiente académico foi marcado por momentos de convivência, descontração e partilha entre colegas. Os registos audiovisuais incluídos neste Diário de Bordo documentam essa dimensão humana do semestre, complementando a reflexão sobre as aprendizagens desenvolvidas no contexto da unidade curricular.»
+
+Utiliza legendas adequadas, como:
+
+«Registo informal de uma colega durante uma deslocação académica.»
+
+«Momento de descontração entre colegas.»
+
+«Registo do quotidiano académico fora da sala de aula.»
+
+«Sequência audiovisual de uma colega a correr para apanhar o autocarro.»
+
+Não afirmes que a autora está presente nestas imagens.
+
+Preserva as reflexões pessoais que correspondem a experiências efetivamente relatadas por mim.
+
+# 04 — PRESERVAÇÃO ABSOLUTA DA EXPERIÊNCIA VISUAL
+
+O website existente constitui a referência visual principal.
+
+Não alteres:
+
+- A película cinematográfica tridimensional.
+- Os 13 fotogramas numerados.
+- A geometria WebGL.
+- A curvatura da película.
+- A perspetiva.
+- O movimento tridimensional.
+- As deformações durante o scroll.
+- A inércia.
+- O movimento horizontal infinito.
+- As cores matte.
+- As mudanças de cor no hover.
+- As mudanças de cor do fotograma ativo.
+- A iluminação cinematográfica adaptativa.
+- As animações de abertura dos capítulos.
+- As animações inversas de saída.
+- A flutuação tridimensional das fotografias e vídeos.
+- A banda sonora existente.
+- A organização principal do website.
+
+Mantém a experiência visual inspirada no HOLMCHROME:
+
+https://holmchrome.byholm.co/
+
+Preserva a identidade própria do EM PROCESSO.
+
+Não recuperes a antiga identidade gráfica do PowerPoint.
+
+Não introduzas personagens, ilustrações ferroviárias, bilhetes ou outros elementos gráficos anteriormente eliminados.
+
+Não acrescentes novos efeitos apenas para tornar o website mais complexo.
+
+# 05 — ESTRUTURA DEFINITIVA DOS 13 CAPÍTULOS
+
+Mantém exatamente esta organização:
+
+01 — Apresentação.
+
+02 — Identidade e expectativas.
+
+03 — A AlibiJá e o Design Thinking.
+
+04 — Investigação e definição do problema.
+
+05 — Ideação e responsabilidade.
+
+06 — Prototipagem, teste e iteração.
+
+07 — Colaboração e contributo individual.
+
+08 — Modelo de negócio e financiamento.
+
+09 — Internacionalização e viabilidade.
+
+10 — Curveball: diagnóstico e alternativas.
+
+11 — Curveball: decisão e adaptação.
+
+12 — Reflexão e evolução pessoal.
+
+13 — Arquivo, referências e conclusão.
+
+O indicador interativo de progresso deve permanecer disponível.
+
+Não alteres a estrutura dos capítulos para introduzir os novos materiais.
+
+Integra-os nos capítulos correspondentes.
+
+# 06 — AUDITORIA ACADÉMICA INTEGRAL
+
+Consulta o guião oficial do Diário de Bordo, os materiais das aulas e o conteúdo académico existente.
+
+Confirma que estão integralmente respondidos os seguintes elementos:
+
+INTRODUÇÃO PESSOAL
+
+- Quem sou.
+- O que estudo.
+- O que esperava aprender.
+- A minha relação com a criatividade, inovação e internacionalização.
+- Os meus objetivos académicos e profissionais.
+
+REGISTO DAS FASES DO PROJETO
+
+- O que aprendi.
+- O que correu bem.
+- O que correu menos bem.
+- O que faria diferente.
+- Que ferramentas experimentei.
+- Como contribuí individualmente para o grupo.
+
+INTERNACIONALIZAÇÃO
+
+- Pesquisa de mercados.
+- Diferenças culturais.
+- Estratégias B2B e B2C.
+- Adaptação da proposta de valor.
+- Modelo de negócio.
+- Investimento.
+- Custos fixos.
+- Custos variáveis.
+- Concorrência.
+- Dimensão do segmento.
+- Quota de mercado.
+- Previsão de vendas.
+- Sustentabilidade financeira.
+
+INTERNATIONALISATION CURVEBALL
+
+- Impacto.
+- Alternativas.
+- Decisão.
+- Adaptação.
+- Fundamentação.
+- Evolução do raciocínio individual.
+
+REFLEXÃO FINAL
+
+- Crescimento pessoal.
+- Crescimento profissional.
+- Aprendizagens.
+- Dificuldades.
+- Autocrítica.
+- Competências desenvolvidas.
+- O que faria diferente num projeto futuro.
+
+Não inventes acontecimentos ou experiências para preencher lacunas.
+
+Quando não existir evidência suficiente, identifica a limitação de forma académica.
+
+# 07 — DESIGN THINKING E ITERAÇÃO
+
+Confirma que as cinco fases do Design Thinking são explicadas e aplicadas à AlibiJá.
+
+01. EMPATIZAR
+
+Compreender o consumidor, as suas necessidades, dificuldades, motivações e experiências.
+
+02. DEFINIR
+
+Organizar as dores identificadas durante a empatia e formular o problema que necessita efetivamente de ser resolvido.
+
+03. IDEALIZAR
+
+Explorar alternativas e desenvolver possíveis soluções para o problema identificado.
+
+04. PROTOTIPAR
+
+Criar uma versão experimental ou reduzida da solução que permita visualizar, discutir e avaliar a ideia.
+
+05. TESTAR
+
+Recolher feedback e compreender se a solução responde adequadamente ao problema.
+
+ITERAÇÃO
+
+Explicar que o Design Thinking não constitui um processo estritamente linear.
+
+O feedback obtido durante o teste pode justificar um regresso à empatia, à definição do problema, à ideação ou à prototipagem.
+
+Representa visualmente este processo através de um diagrama editorial coerente com a identidade existente.
+
+Utiliza cinco etapas numeradas, associadas à paleta matte, e uma indicação visual do ciclo de iteração.
+
+Não substituas a explicação académica pelo diagrama.
+
+Distingue aquilo que foi efetivamente realizado daquilo que constitui uma proposta de teste futuro.
+
+# 08 — ENTREVISTAS E INTEGRIDADE DAS EVIDÊNCIAS
+
+Preserva integralmente o guião original das dez perguntas apresentado no capítulo 04.
+
+Preserva o meu contributo enquanto entrevistadora e a reflexão sobre as entrevistas realizadas com a Zânia.
+
+Contudo, corrige uma inconsistência existente no PDF.
+
+Na página 21 da versão atual, os áudios originais das entrevistas e as fotografias das sessões de entrevista aparecem apresentados como evidências.
+
+Nas páginas 47 e 48, o documento esclarece que esses materiais não foram disponibilizados como anexos identificados.
+
+Uniformiza esta informação.
+
+Distingue:
+
+EVIDÊNCIAS EFETIVAMENTE DISPONÍVEIS:
+
+- Guião original das entrevistas, transcrito no capítulo 04.
+- Proposta individual de modo SOS, descrita no capítulo 05.
+- Demonstração audiovisual do protótipo, quando integrada.
+- Fotografias e vídeos de contexto académico.
+- Enunciado e resposta à Curveball.
+
+EVIDÊNCIAS MENCIONADAS, MAS NÃO ANEXADAS:
+
+- Gravações originais das entrevistas, caso não estejam efetivamente disponíveis.
+- Fotografias específicas das entrevistas, caso não estejam identificadas e confirmadas.
+- Outros apontamentos ou documentos não disponibilizados.
+
+Não apresentes fotografias informais dos colegas como fotografias das entrevistas.
+
+Não inventes transcrições, números de entrevistadas, percentagens de respostas ou resultados estatísticos.
+
+Mantém a natureza exploratória e qualitativa das entrevistas.
+
+# 09 — PROTÓTIPO ALIBIJÁ
+
+Estou a fornecer o ficheiro:
+
+04_registo_prototipo_site.png
+
+Este ficheiro contém quatro fotogramas reais extraídos do vídeo original do protótipo.
+
+Integra este elemento no capítulo 06, imediatamente junto da demonstração audiovisual.
+
+Apresenta a informação de forma editorial, com uma composição equilibrada.
+
+O vídeo deve permanecer como principal demonstração do protótipo.
+
+Os fotogramas funcionam como evidências visuais complementares.
+
+Utiliza a versão:
+
+04_registo_prototipo_documento.png
+
+no documento académico em PDF.
+
+Existe uma diferença entre a designação DiscreetEscape visível no vídeo e a designação AlibiJá utilizada no trabalho.
+
+Verifica se existem informações anteriores que confirmem a relação entre ambas.
+
+Caso não exista confirmação, utiliza uma legenda neutra:
+
+«Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape.»
+
+Não alteres artificialmente o nome visível na imagem.
+
+Não inventes a história da mudança de nome.
+
+Não apresentes o protótipo como uma aplicação comercial completa ou tecnicamente validada.
+
+Mantém a distinção entre demonstração visual, feedback recebido e testes futuros de segurança, funcionalidade e usabilidade.
+
+# 10 — MODELO DE NEGÓCIO
+
+Preserva integralmente o Business Model Canvas e o Lean Canvas existentes.
+
+Se estiverem apresentados apenas em texto corrido, podes complementar a informação com uma organização visual dos nove blocos de cada modelo.
+
+Utiliza os dados e hipóteses já existentes.
+
+Não inventes novos parceiros, receitas ou vantagens competitivas comprovadas.
+
+Mantém a distinção entre:
+
+B2C — Utilizadores individuais com acesso gratuito às funcionalidades essenciais.
+
+B2B — Potenciais clientes institucionais responsáveis pelo financiamento do serviço.
+
+O financiamento institucional é uma hipótese de modelo de negócio, não uma realidade comercial confirmada.
+
+Preserva a reflexão ética sobre a gratuitidade, a privacidade e a não comercialização de dados pessoais.
+
+# 11 — INTERNACIONALIZAÇÃO E VIABILIDADE FINANCEIRA
+
+O capítulo 09 já contém uma análise financeira.
+
+Não elimines nem substituas o trabalho existente.
+
+Confirma que a tabela apresenta os seguintes valores:
+
+| Indicador | Cenário base |
+|---|---|
+| Mercado internacional experimental | Espanha |
+| Segmento inicial | Estudantes universitários |
+| Dimensão do segmento em 2024/2025 | 1 827 272 estudantes |
+| Concorrente funcional | Fake Call – Prank, GameAndro |
+| Indicador do concorrente | Mais de 50 milhões de transferências globais |
+| Quota real do concorrente | Não determinável com os dados públicos disponíveis |
+| Taxa de adoção assumida | 0,10% |
+| Utilizadores estimados | 1 827 |
+| Investimento inicial | 12 000 € |
+| Custos fixos anuais | 24 000 € |
+| Custo variável anual por utilizador | 2 € |
+| Custos variáveis anuais | 3 654 € |
+| Contratos institucionais previstos | 12 |
+| Valor anual por contrato | 2 500 € |
+| Receitas B2B previstas | 30 000 € |
+| Receitas B2C previstas | 0 € |
+| Custos operacionais | 27 654 € |
+| Resultado operacional simplificado | 2 346 € |
+| Saldo após investimento inicial | −9 654 € |
+| Ponto de equilíbrio operacional | 12 contratos |
+| Cobertura operacional e do investimento no primeiro ano | 16 contratos |
+
+Mantém a distribuição detalhada das rubricas de investimento e custos que já consta do documento.
+
+Utiliza o termo investimento inicial de forma abrangente. Não classifiques automaticamente todas as despesas de preparação, comunicação, formação ou desenvolvimento como CAPEX contabilístico.
+
+Todos os valores financeiros são pressupostos académicos de um projeto-piloto.
+
+Não são orçamentos comerciais, custos observados, receitas efetivas nem contratos confirmados.
+
+Espanha é uma proposta individual para efeitos de simulação.
+
+Não deve ser apresentada como uma escolha oficialmente confirmada pelo grupo.
+
+# 12 — EQUIVALÊNCIA DA QUOTA DO CONCORRENTE
+
+Esta é uma complementação académica obrigatória.
+
+Uma das metodologias trabalhadas em aula consiste em assumir que a empresa poderá atingir uma quota de mercado equivalente à de um concorrente comparável.
+
+O trabalho atual explica esta metodologia, mas necessita de um exemplo numérico explícito.
+
+Acrescenta a seguinte secção ao capítulo 09, após a simulação financeira existente.
+
+## Simulação de equivalência competitiva
+
+«Uma das metodologias exploradas em aula consiste em assumir, para efeitos de previsão, uma quota equivalente à de um concorrente comparável.
+
+A aplicação Fake Call – Prank constitui uma referência funcional devido à possibilidade de simular chamadas. Contudo, os dados públicos disponíveis sobre as suas transferências globais não permitem calcular a sua quota efetiva no segmento universitário espanhol.
+
+Por essa razão, considero mais rigoroso desenvolver uma simulação hipotética de equivalência competitiva, distinguindo a dimensão da população-alvo, a taxa de penetração e a quota do mercado relevante.»
+
+Apresenta o exercício da taxa de penetração:
+
+Dimensão do segmento: 1 827 272 estudantes.
+
+Taxa de penetração assumida: 0,10%.
+
+Utilizadores potenciais:
+
+1 827 272 × 0,001 = 1 827,272.
+
+Resultado arredondado: 1 827 utilizadores.
+
+Apresenta separadamente um exercício didático de quota de mercado.
+
+Pressupostos exclusivamente hipotéticos:
+
+- Mercado relevante: 18 270 utilizadores ativos de aplicações comparáveis.
+- Utilizadores ativos do concorrente nesse mercado: 1 827.
+- Quota hipotética do concorrente: 10%.
+
+Cálculo:
+
+1 827 ÷ 18 270 × 100 = 10%.
+
+Se a AlibiJá alcançasse uma quota equivalente nesse mesmo mercado de dimensão constante:
+
+18 270 × 10% = 1 827 utilizadores.
+
+Acrescenta a seguinte conclusão:
+
+«Este exercício permite aplicar a metodologia de equivalência competitiva trabalhada em aula sem apresentar dados fictícios como informação observada. Os valores de 18 270 utilizadores e 10% de quota são hipóteses exclusivamente ilustrativas, não correspondendo a medições reais do mercado espanhol. A taxa de penetração de 0,10% utiliza como denominador a população universitária, enquanto a quota hipotética de 10% utiliza como denominador um mercado relevante de utilizadores de aplicações comparáveis.»
+
+Explica que o número de utilizadores gratuitos não equivale diretamente ao número de clientes pagantes.
+
+As receitas continuam a resultar do financiamento institucional B2B.
+
+Integra o material gráfico:
+
+01_equivalencia_competitiva_site.png
+
+Utiliza no PDF:
+
+01_equivalencia_competitiva_documento.png
+
+Assegura que a distinção entre os dados oficiais e os exemplos hipotéticos é imediatamente percetível.
+
+# 13 — ANÁLISE DE CENÁRIOS FINANCEIROS
+
+Acrescenta uma análise de sensibilidade ao capítulo 09.
+
+Utiliza três cenários, mantendo o número estimado de utilizadores, o custo variável, os custos fixos, o investimento inicial e o valor por contrato constantes.
+
+| Indicador | Prudente | Base | Favorável |
+|---|---:|---:|---:|
+| Contratos institucionais | 8 | 12 | 16 |
+| Receita anual | 20 000 € | 30 000 € | 40 000 € |
+| Custos fixos | 24 000 € | 24 000 € | 24 000 € |
+| Custos variáveis | 3 654 € | 3 654 € | 3 654 € |
+| Custos operacionais totais | 27 654 € | 27 654 € | 27 654 € |
+| Resultado operacional | −7 654 € | +2 346 € | +12 346 € |
+| Investimento inicial | 12 000 € | 12 000 € | 12 000 € |
+| Saldo após investimento | −19 654 € | −9 654 € | +346 € |
+
+Acrescenta a seguinte reflexão:
+
+«A comparação entre cenários permite compreender a sensibilidade do modelo de negócio à capacidade de estabelecer contratos institucionais.
+
+No cenário prudente, a receita não seria suficiente para cobrir os custos operacionais.
+
+No cenário base, seria possível alcançar um resultado operacional positivo, embora insuficiente para recuperar integralmente o investimento inicial durante o primeiro ano.
+
+No cenário favorável, a contratação de dezasseis programas institucionais permitiria cobrir os custos operacionais e o investimento inicial, de acordo com os pressupostos simplificados utilizados.
+
+Esta análise reforça a importância de validar o interesse dos potenciais financiadores antes de comprometer recursos significativos com a expansão internacional.»
+
+Apresenta também os cálculos:
+
+Equilíbrio operacional:
+
+27 654 ÷ 2 500 = 11,0616.
+
+São necessários 12 contratos inteiros.
+
+Cobertura dos custos operacionais e investimento inicial no primeiro ano:
+
+(27 654 + 12 000) ÷ 2 500 = 15,8616.
+
+São necessários 16 contratos inteiros.
+
+Estes cálculos assumem que os custos permanecem constantes nos três cenários.
+
+Não incluem impostos, depreciações, encargos financeiros ou alterações adicionais na estrutura de custos.
+
+Integra os ficheiros:
+
+02_cenarios_financeiros_site.png
+
+02_cenarios_financeiros.csv
+
+Utiliza no PDF:
+
+02_cenarios_financeiros_documento.png
+
+Apresenta a tabela também como texto HTML acessível, quando necessário.
+
+Não dupliques desnecessariamente a mesma informação gráfica.
+
+# 14 — FONTES EXTERNAS E REFERÊNCIAS
+
+Confirma a validade das fontes utilizadas.
+
+Ministerio de Ciencia, Innovación y Universidades:
+
+https://www.ciencia.gob.es/InfoGeneralPortal/documento/08f45793-116d-4df2-8ddd-207662c3c6ee
+
+Instituto Nacional de Estadística:
+
+https://www.ine.es/dyngs/Prensa/TICH2025.htm
+
+Concorrente funcional:
+
+https://play.google.com/store/apps/details?id=com.fakecallgame
+
+Mantém os períodos estatísticos claramente identificados.
+
+O número de 1 827 272 estudantes corresponde aos dados publicados para 2024/2025, identificados como provisórios na publicação utilizada.
+
+O indicador de utilização da Internet de 96,3% corresponde a 2025.
+
+Existe também uma publicação do INE para 2026, que indica 97,6%.
+
+https://www.ine.es/dyngs/Prensa/TICH2026.htm
+
+Podes apresentar este último valor como atualização contextual complementar, sem confundir os períodos estatísticos nem alterar a base da simulação financeira.
+
+Não apresentes as transferências mundiais da aplicação concorrente como utilizadores ativos ou quota de mercado espanhola.
+
+Organiza as referências bibliográficas segundo APA 7.
+
+Preserva as fontes académicas originais da docente.
+
+Não inventes referências nem URLs.
+
+Distingue fontes académicas, fontes oficiais, fontes primárias, créditos audiovisuais e ferramentas de apoio tecnológico.
+
+# 15 — INTERNATIONALISATION CURVEBALL: ENUNCIADO ORIGINAL
+
+Esta componente deve permanecer integralmente incluída nos capítulos 10 e 11.
+
+Preserva o enunciado original:
+
+«Duas semanas antes do lançamento no mercado internacional escolhido, um vídeo sobre o vosso serviço torna-se viral. No entanto, ao contrário do esperado, uma parte significativa do público considera que o serviço promove a desonestidade nas relações pessoais. A marca começa a receber críticas e um potencial parceiro local suspende a colaboração. Como deverá adaptar a proposta de valor, o posicionamento e a estratégia sem perder a identidade do negócio?»
+
+Não transformes este cenário hipotético num acontecimento real da AlibiJá.
+
+Não inventes o nome do parceiro local.
+
+Não afirmes que o grupo implementou efetivamente a resposta proposta.
+
+# 16 — CURVEBALL: VERIFICAÇÃO DAS CINCO RESPOSTAS
+
+O trabalho deve responder explicitamente às cinco perguntas apresentadas pela docente.
+
+1. QUAL FOI O IMPACTO?
+
+Preserva a análise reputacional, comercial, financeira, estratégica e institucional.
+
+Explica como a interpretação negativa da aplicação pode afetar a confiança, a adesão, o calendário de lançamento e a relação com potenciais parceiros.
+
+2. QUE ALTERNATIVAS EXISTEM?
+
+Preserva as quatro alternativas:
+
+A — Manter o lançamento sem alterações.
+
+B — Reposicionar a aplicação.
+
+C — Alterar profundamente o serviço.
+
+D — Adiar temporariamente o lançamento.
+
+Apresenta as vantagens, desvantagens e consequências de cada opção.
+
+3. QUE DECISÃO TOMARIA?
+
+Reposicionar a aplicação, mantendo a funcionalidade central e a finalidade de autonomia e segurança.
+
+Adiar temporariamente o lançamento caso não existam condições adequadas de confiança, compreensão da proposta de valor e preparação institucional.
+
+4. COMO ADAPTARIA?
+
+Preserva a adaptação da comunicação, da proposta de valor, do posicionamento, dos materiais promocionais, dos testes, do calendário e da estratégia de parcerias.
+
+5. PORQUE TOMARIA ESTA DECISÃO?
+
+Fundamenta através do Design Thinking, da empatia, da investigação de mercados, das diferenças culturais, da gestão de reputação, da responsabilidade ética e da necessidade de preservar a identidade do negócio.
+
+Mantém o comunicado público que já está desenvolvido.
+
+Mantém a estratégia de contacto e recuperação da relação com o parceiro local.
+
+# 17 — EVOLUÇÃO DO RACIOCÍNIO NA CURVEBALL
+
+O guião da docente exige também que seja possível compreender a evolução do raciocínio individual.
+
+Verifica se esta dimensão está suficientemente explícita.
+
+Se necessário, acrescenta uma pequena síntese retrospetiva.
+
+A síntese deve demonstrar como a análise do problema, a consideração de alternativas e a aplicação das ferramentas da unidade curricular conduzem à decisão final.
+
+Utiliza uma estrutura como:
+
+Reação inicial → Compreensão do impacto → Avaliação das alternativas → Reposicionamento → Validação antes do lançamento.
+
+Não inventes datas, acontecimentos, feedback recebido ou mudanças de opinião que não constem do percurso documentado.
+
+Não atribuas decisões hipotéticas ao grupo.
+
+Preserva a autenticidade da reflexão individual.
+
+# 18 — PLANO OPERACIONAL DE 14 DIAS
+
+Integra no capítulo 11 o ficheiro:
+
+03_curveball_14_dias_site.png
+
+Utiliza no PDF:
+
+03_curveball_14_dias_documento.png
+
+A representação visual deve complementar o plano textual existente.
+
+Preserva:
+
+Dias 1–2: compreender as críticas, suspender os materiais problemáticos e contactar o parceiro.
+
+Dias 3–5: investigar a interpretação do serviço junto do público local.
+
+Dias 6–8: reformular a comunicação e desenvolver novas propostas.
+
+Dias 9–12: testar a compreensão, confiança e adequação cultural.
+
+Dias 13–14: decidir se existem condições para avançar ou se o lançamento deve ser temporariamente adiado.
+
+Não inventes resultados desses testes.
+
+O plano representa uma proposta hipotética de resposta à crise.
+
+# 19 — INTEGRAÇÃO DOS MATERIAIS GRÁFICOS
+
+Estou a fornecer o arquivo:
+
+EM_PROCESSO_materiais_complementares.zip
+
+Extrai e guarda persistentemente os ficheiros necessários no projeto.
+
+Organiza os materiais da seguinte forma:
+
+CAPÍTULO 06
+
+04_registo_prototipo_site.png
+
+CAPÍTULO 09
+
+01_equivalencia_competitiva_site.png
+
+02_cenarios_financeiros_site.png
+
+02_cenarios_financeiros.csv
+
+CAPÍTULO 11
+
+03_curveball_14_dias_site.png
+
+As versões terminadas em _documento.png destinam-se ao PDF académico.
+
+Preserva a resolução e a legibilidade dos elementos.
+
+Não estiques imagens.
+
+Não recortes informações importantes.
+
+Não apresentes os quatro materiais como uma galeria isolada.
+
+Cada elemento deve aparecer junto da explicação académica correspondente.
+
+Se já existir um gráfico equivalente, melhora-o ou substitui-o pelo novo material, evitando duplicações.
+
+Os gráficos académicos devem permanecer estáveis durante a leitura.
+
+Aplica a flutuação apenas às fotografias e aos vídeos do quotidiano, não às tabelas financeiras ou aos diagramas que necessitam de precisão visual.
+
+# 20 — TODAS AS FOTOGRAFIAS
+
+Mantém todas as fotografias originais autorizadas e efetivamente disponíveis no projeto.
+
+Não elimines fotografias apenas porque são semelhantes.
+
+Quando existirem fotografias praticamente idênticas, apresenta-as alternadamente dentro da mesma composição.
+
+Não coloques fotografias quase iguais lado a lado.
+
+Mantém uma direção editorial coerente:
+
+- Composição simétrica.
+- Alinhamento rigoroso.
+- Margens consistentes.
+- Diferentes tamanhos quando visualmente justificados.
+- Proporções originais.
+- Espaço negativo.
+- Legendas discretas.
+- Ausência de filtros exagerados.
+
+As fotografias da minha infância pertencem principalmente ao capítulo 02.
+
+Podes manter outros registos de infância já corretamente associados à apresentação ou à reflexão pessoal.
+
+As restantes fotografias são registos dos colegas, da docente e do ambiente académico.
+
+Não identifiques essas pessoas como sendo a autora.
+
+Confirma os ficheiros existentes e apresenta uma contagem real após a integração.
+
+Não afirmes que todas as fotografias foram incluídas se existirem ficheiros em falta.
+
+# 21 — TODOS OS OITO VÍDEOS
+
+A implementação atual indica a existência de oito vídeos.
+
+Preserva os oito vídeos originais, desde que estejam efetivamente disponíveis e autorizados.
+
+Todos os vídeos devem continuar:
+
+- Em reprodução automática.
+- Em looping contínuo.
+- Inicialmente sem som.
+- Inline, incluindo Safari e dispositivos móveis.
+- Sem controlos individuais visíveis.
+- Sem interações por clique sobre o vídeo.
+- Com proporções originais.
+- Com flutuação tridimensional lenta.
+- Com pausa automática fora da área visível.
+
+Na parte do quotidiano académico, mantém fotografias e vídeos juntos, dentro de composições equilibradas.
+
+O vídeo da corrida para apanhar o autocarro deve surgir depois do vídeo anterior relacionado com o quotidiano.
+
+Não atribuas esse vídeo à autora.
+
+O único vídeo pessoal da autora é o vídeo de infância apresentado no capítulo 02.
+
+Não coloques registos de colegas na categoria de arquivo pessoal de infância.
+
+Mantém o vídeo do protótipo no capítulo 06.
+
+# 22 — GIFS E REPRESENTAÇÃO NO PDF
+
+A implementação anterior afirma ter convertido os oito vídeos em GIFs animados.
+
+Preserva esses recursos apenas se estiverem corretamente guardados e forem efetivamente necessários.
+
+No website, privilegia os vídeos MP4 originais, evitando duplicar simultaneamente o vídeo e o GIF correspondente.
+
+Na eventual versão HTML complementar, os GIFs podem ser utilizados como registos animados, desde que exista um mecanismo global para interromper o movimento.
+
+No PDF académico, não dependas da reprodução de GIFs animados.
+
+Um PDF convencional deve permanecer legível nos navegadores, leitores de PDF e dispositivos móveis, mesmo sem suporte multimédia interativo.
+
+Representa os vídeos através de:
+
+- Um fotograma principal.
+- Uma pequena tira de dois a quatro fotogramas, quando relevante.
+- Uma legenda que explique o contexto.
+- Uma ligação discreta para a secção correspondente do website, quando existir um endereço estável e autorizado.
+
+Não coloques oito tiras de fotogramas enormes apenas para aumentar artificialmente o número de páginas.
+
+Integra as evidências de forma académica e proporcional.
+
+Não apresentes a edição HTML como um segundo ficheiro obrigatório de entrega ou como uma opção adicional de transferência.
+
+O website já constitui a versão digital interativa.
+
+O documento académico PDF deve ser a única transferência pública do trabalho.
+
+# 23 — AVISO INICIAL DE SOM
+
+Preserva o aviso inicial de escolha sonora.
+
+O acabamento deve ser branco quase translúcido, semelhante a vidro fosco matte.
+
+A película cinematográfica deve continuar visível atrás da interface.
+
+Utiliza:
+
+- Branco leitoso semitransparente.
+- Desfocagem suave.
+- Contorno fino.
+- Tipografia cinzento-carvão.
+- Cantos discretamente arredondados.
+- Ausência de sombras pesadas.
+- Dois botões com importância visual equivalente.
+
+Mensagem:
+
+Uma experiência para sentir.
+
+Este diário foi concebido para ser explorado com som. Como preferes entrar?
+
+ENTRAR COM SOM
+
+CONTINUAR SEM SOM
+
+Não reproduzas música ou efeitos sonoros antes da autorização explícita do visitante.
+
+Ao selecionar uma opção, o aviso deve desaparecer suavemente.
+
+Preserva a preferência durante a sessão.
+
+Mantém o controlo global de som disponível posteriormente.
+
+Não alteres outras interfaces para branco translúcido.
+
+# 24 — BANDA SONORA
+
+Mantém a banda sonora original atualmente integrada no projeto, caso a utilização dos ficheiros esteja autorizada.
+
+Não geres música artificial.
+
+Não alteres novamente a distribuição musical aprovada.
+
+Preserva:
+
+- O sistema de música adaptativa.
+- As transições graduais.
+- A continuidade entre capítulos com a mesma faixa.
+- A memória das posições de reprodução.
+- O controlo global de volume.
+- O silenciamento.
+- A escolha sonora inicial.
+
+A música não deve mudar durante o hover ou a simples movimentação da película.
+
+As alterações musicais devem ocorrer quando o visitante entra efetivamente noutro ambiente.
+
+Não permitas sobreposições descontroladas.
+
+Não reinicies a música desnecessariamente.
+
+Mantém os créditos de C418 e os títulos das faixas efetivamente utilizadas.
+
+Não disponibilizes os ficheiros musicais para transferência.
+
+# 25 — MODO DE LEITURA E ACESSIBILIDADE
+
+Preserva o modo de leitura existente.
+
+Confirma que este modo consegue efetivamente:
+
+- Pausar a flutuação das fotografias.
+- Pausar todos os vídeos automáticos.
+- Interromper a reprodução de GIFs animados, substituindo-os temporariamente por fotogramas estáticos quando necessário.
+- Reduzir movimentos secundários.
+- Silenciar a música ambiente.
+- Facilitar a leitura de textos e tabelas.
+
+Como os vídeos não possuem controlos individuais visíveis, o controlo global de movimento deve permanecer facilmente acessível.
+
+Não basta alterar visualmente o botão do modo de leitura.
+
+O modo deve interromper efetivamente as animações e reproduções.
+
+Ao desativá-lo, restaura as preferências anteriores.
+
+Respeita prefers-reduced-motion.
+
+Mantém a navegação pelo teclado e o acesso aos conteúdos sem depender exclusivamente do rato.
+
+# 26 — INDICADOR DE PROGRESSO, NAVEGAÇÃO E FAVICON
+
+Preserva o indicador interativo 01/13.
+
+Confirma que o número, o título e o segmento ativo correspondem ao capítulo apresentado.
+
+Mantém a navegação direta pelos 13 capítulos.
+
+Preserva as ligações individuais de cada capítulo.
+
+Mantém a navegação através das setas do teclado e ESC.
+
+Não intercetes as teclas quando o utilizador estiver a interagir com outros controlos.
+
+Preserva o favicon personalizado EP.
+
+Título do separador:
+
+EM PROCESSO — Diário de Bordo | Paloma Alexandra
+
+Remove qualquer referência visual genérica ao React, Vite ou Google AI Studio.
+
+# 27 — ELIMINAR O ENCERRAMENTO CINEMATOGRÁFICO ADICIONAL
+
+Não quero o ecrã adicional de encerramento com a mensagem:
+
+«O trabalho termina. A aprendizagem continua.»
+
+Remove esse elemento caso ainda esteja presente.
+
+Não quero uma secção de despedida artificial, uma animação final de ecrã inteiro ou um capítulo 14.
+
+Preserva a conclusão académica existente no capítulo 13.
+
+O trabalho deve terminar naturalmente com a conclusão, as referências, os créditos e o rodapé académico.
+
+Não deixes um espaço vazio após a remoção da secção.
+
+# 28 — RECONSTRUIR O PDF FINAL A PARTIR DO CONTEÚDO ATUALIZADO
+
+Estou a fornecer a versão mais recente do documento académico.
+
+O ficheiro atual possui 49 páginas.
+
+Utiliza-o como referência para preservar integralmente o conteúdo existente.
+
+Não reescrevas o trabalho de raiz.
+
+Atualiza o documento através da mesma fonte de conteúdo que alimenta o website.
+
+Quero que o PDF final contenha:
+
+- Capa académica.
+- Índice dos 13 capítulos.
+- Todo o conteúdo textual integral.
+- Fotografias corretamente identificadas.
+- Evidências visuais dos vídeos.
+- Guião das entrevistas.
+- Design Thinking.
+- Iteração.
+- Business Model Canvas.
+- Lean Canvas.
+- Análise financeira.
+- Equivalência competitiva.
+- Comparação de cenários.
+- Internationalisation Curveball.
+- Plano de 14 dias.
+- Reflexão final.
+- Referências bibliográficas.
+- Créditos e declaração de integridade académica.
+
+O PDF e o website devem possuir o mesmo conteúdo académico.
+
+As diferenças devem limitar-se à adaptação do formato.
+
+O website pode apresentar vídeos, animações e simuladores.
+
+O PDF deve apresentar as respetivas informações e evidências estáticas.
+
+Não elimines conteúdo académico para reduzir o número de páginas.
+
+# 29 — DESIGN EDITORIAL DO PDF
+
+Quero que o PDF corresponda à identidade visual do EM PROCESSO.
+
+Preserva a inspiração cinematográfica, a película numerada, a paleta matte e a linguagem editorial.
+
+A capa pode utilizar fundo preto e tipografia clara.
+
+Nas páginas interiores, privilegia fundo branco ou branco quente para facilitar a leitura e impressão.
+
+Cada capítulo deve possuir:
+
+- Numeração clara.
+- Título expressivo.
+- Apontamento cromático matte.
+- Hierarquia tipográfica.
+- Margens consistentes.
+- Cabeçalho discreto.
+- Rodapé com paginação.
+- Tabelas legíveis.
+- Fotografias equilibradas.
+- Legendas corretamente numeradas.
+
+Melhora particularmente as páginas que apresentam demasiado espaço vazio.
+
+Na versão atual, as páginas 4 e 8 possuem fotografias isoladas e extensas áreas em branco.
+
+Reorganiza a paginação para reduzir desperdício de espaço, sem tornar as páginas excessivamente densas.
+
+Evita:
+
+- Uma fotografia pequena numa página praticamente vazia.
+- Títulos isolados no final de uma página.
+- Tabelas divididas sem necessidade.
+- Parágrafos cortados de forma inadequada.
+- Fotografias deformadas.
+- Legendas separadas das respetivas imagens.
+- Páginas em branco involuntárias.
+- Numeração incorreta.
+- Texto demasiado pequeno.
+
+Quando uma tabela ocupar várias páginas, repete o cabeçalho.
+
+Atualiza o índice após a exportação final.
+
+O número de páginas deve resultar naturalmente do conteúdo e da paginação.
+
+Não existe uma obrigação de manter 49 ou 50 páginas.
+
+# 30 — TRANSFERÊNCIA DO PDF EM APENAS DOIS LOCAIS
+
+Disponibiliza a opção de transferência exclusivamente em:
+
+LOCAL 01 — MENU PRINCIPAL
+
+TRANSFERIR TRABALHO ACADÉMICO · PDF
+
+LOCAL 02 — RODAPÉ DO CAPÍTULO 13
+
+TRANSFERIR TRABALHO ACADÉMICO
+
+Versão integral · PDF
+
+Remove todas as outras opções de transferência.
+
+Não quero:
+
+- Botões flutuantes de PDF.
+- Botões permanentes junto da película.
+- Transferências repetidas nos capítulos.
+- Transferência de ZIP.
+- Transferência de código-fonte.
+- Transferência de músicas.
+- Transferência individual de fotografias ou vídeos.
+- Uma segunda opção de transferência da edição HTML.
+
+Ambos os botões devem utilizar exatamente o mesmo ficheiro académico final.
+
+Nome obrigatório:
+
+2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf
+
+Guarda o PDF como recurso estático e persistente do projeto.
+
+Se a arquitetura utilizar Vite, podes utilizar:
+
+public/documents/
+
+Utiliza um caminho compatível com o domínio e o base path da versão publicada.
+
+Não dependas de URLs temporários do Google AI Studio, de caminhos locais ou de recursos existentes apenas na sessão de desenvolvimento.
+
+Não interrompas a música nem alteres a posição de leitura quando o visitante transfere o documento.
+
+# 31 — SINCRONIZAÇÃO ENTRE WEBSITE E PDF
+
+Cria ou reutiliza uma fonte central de conteúdo para os 13 capítulos.
+
+Evita manter versões independentes dos mesmos textos que possam ficar desatualizadas.
+
+Confirma que as alterações relativas à identidade das pessoas, às evidências, à equivalência competitiva e à análise financeira aparecem igualmente no website e no PDF.
+
+Revê também a eventual versão HTML complementar ou o documento editável, caso existam.
+
+Não deixes versões antigas acessíveis através dos botões de transferência.
+
+Gera novamente o PDF sempre que o conteúdo académico final seja atualizado.
+
+Confirma que o índice corresponde à paginação real do documento exportado.
+
+# 32 — PRIVACIDADE, AUTORIA E INTEGRIDADE ACADÉMICA
+
+Revê todos os créditos.
+
+Mantém a identificação académica correta da autora.
+
+Não atribuas à autora imagens ou vídeos dos colegas.
+
+Não atribuas individualmente à autora resultados que pertencem ao grupo.
+
+Preserva a informação sobre o apoio tecnológico utilizado na prototipagem e no desenvolvimento do website.
+
+Não apresentes inteligência artificial como fonte de estatísticas, legislação ou informação científica.
+
+Utiliza referências verificáveis.
+
+Não inventes:
+
+- Entrevistas.
+- Testemunhos.
+- Resultados.
+- Contratos.
+- Parceiros.
+- Datas.
+- Identidades.
+- Quotas de mercado observadas.
+- Funcionalidades tecnicamente validadas.
+
+Confirma que existe autorização adequada para disponibilizar fotografias, vídeos e músicas.
+
+Na ausência dessa autorização, identifica a situação e mantém os materiais sujeitos a acesso adequado ou fora da publicação pública.
+
+Não confundas créditos de autoria com autorização de utilização.
+
+# 33 — TESTES ACADÉMICOS E TÉCNICOS OBRIGATÓRIOS
+
+Antes de considerares o website terminado, executa uma revisão completa.
+
+CONTEÚDO
+
+Confirma:
+
+- Os 13 capítulos.
+- A integridade dos textos.
+- Português europeu.
+- Identificação da autora.
+- Identificação das fotografias.
+- Identificação dos vídeos.
+- As cinco fases do Design Thinking.
+- Iteração.
+- Guião das entrevistas.
+- Contributos individuais.
+- Business Model Canvas.
+- Lean Canvas.
+- Custos.
+- Investimento.
+- Previsão de vendas.
+- Concorrente.
+- Equivalência competitiva.
+- Cenários financeiros.
+- As cinco respostas da Curveball.
+- Evolução do raciocínio.
+- Reflexão final.
+- Referências.
+
+WEBSITE
+
+Confirma:
+
+- Movimento tridimensional da película.
+- Scroll horizontal infinito.
+- Scroll vertical dos capítulos.
+- Hover.
+- Mudanças de cor.
+- Mudanças de iluminação.
+- Transições de entrada e saída.
+- Indicador de progresso.
+- Favicon.
+- Navegação pelo teclado.
+- Modo de leitura.
+- Aviso inicial de som.
+- Banda sonora.
+- Flutuação dos elementos.
+- Looping dos vídeos.
+- Pausa fora da área visível.
+- Carregamento correto dos ficheiros.
+- Ausência de erros na consola.
+
+PDF
+
+Confirma:
+
+- O ficheiro existe.
+- O ficheiro possui conteúdo PDF válido.
+- A ligação não devolve uma página HTML.
+- O documento abre corretamente.
+- Todas as páginas são apresentadas.
+- As fotografias estão corretamente identificadas.
+- Os materiais complementares foram integrados.
+- Os cálculos estão corretos.
+- O índice corresponde às páginas reais.
+- Os textos correspondem ao website.
+- As transferências funcionam no menu e no rodapé.
+- Não existem outras opções de transferência.
+
+COMPATIBILIDADE
+
+Testa Chrome, Safari e dispositivos móveis, sempre que o ambiente permitir.
+
+Testa a versão publicada fora da pré-visualização do Google AI Studio, caso exista um endereço disponível.
+
+Confirma que os recursos permanecem acessíveis numa nova sessão.
+
+Não declares que um teste foi realizado se não o executaste.
+
+# 34 — RELATÓRIO FINAL DE IMPLEMENTAÇÃO
+
+Quando todas as alterações estiverem concluídas, apresenta um relatório curto e objetivo.
+
+Indica:
+
+1. Correções académicas efetivamente realizadas.
+2. Confirmação da correção da identidade das pessoas.
+3. Número real de fotografias integradas.
+4. Número real de vídeos integrados.
+5. Materiais gráficos acrescentados.
+6. Número final de páginas do PDF.
+7. Nome e caminho real do PDF.
+8. Resultado dos testes de transferência.
+9. Resultado dos testes de navegação.
+10. Resultado dos testes de áudio e reprodução multimédia.
+11. Testes realizados na versão publicada.
+12. Eventuais limitações ou recursos em falta.
+
+Não afirmes simplesmente que está tudo concluído.
+
+Apresenta resultados verificáveis.
+
+Se algum ficheiro não estiver disponível, identifica-o pelo nome e não inventes a sua integração.
+
+Se algum teste não puder ser executado, indica-o claramente.
+
+# 35 — INSTRUÇÃO FINAL
+
+Esta é a versão definitiva do trabalho.
+
+Não acrescentes novas funcionalidades não solicitadas.
+
+Não redesenhes o website.
+
+Não alteres a direção artística.
+
+Não substituas a película tridimensional.
+
+Não alteres as cores matte.
+
+Não introduzas um novo sistema musical.
+
+Não recuperes o antigo título do PowerPoint.
+
+Não voltes a introduzir o ecrã cinematográfico de despedida.
+
+Preserva tudo o que funciona.
+
+Corrige as inconsistências.
+
+Completa os requisitos académicos.
+
+Integra as evidências.
+
+Uniformiza o website e o PDF.
+
+Valida o resultado.
+
+O objetivo final é entregar um Diário de Bordo individual, academicamente rigoroso, visualmente sofisticado, tecnicamente funcional e fiel ao meu verdadeiro percurso académico.
+
+EM PROCESSO.
+
+PALOMA ALEXANDRA JONES MANUEL.
+
+IPAM — 2026/2027.
+
+FINAL MASTER EDITION.
+
+EXECUTA AGORA TODAS AS ALTERAÇÕES.

@@ -1,0 +1,2594 @@
+{
+  "title": "EM PROCESSO",
+  "subtitle": "Diário de bordo de uma aprendizagem em internacionalização",
+  "author": "Paloma Alexandra Jones Manuel",
+  "studentNumber": "2251145",
+  "className": "D02",
+  "course": "CTeSP de Gestão de Negócios Internacionais",
+  "institution": "IPAM",
+  "teacher": "Mafalda Silva",
+  "academicYear": "2026/2027",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Apresentação",
+      "sourceSlides": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sections": [
+        {
+          "sourceSlide": 1,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "EM PROCESSO"
+            },
+            {
+              "type": "text",
+              "text": "Diário de bordo de uma aprendizagem em internacionalização"
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel"
+            },
+            {
+              "type": "text",
+              "text": "N.º 2251145 · Turma D02 · CTeSP de Gestão de Negócios Internacionais"
+            },
+            {
+              "type": "text",
+              "text": "IPAM · Laboratório de Internacionalização · Docente: Mafalda Silva · 2026/2027"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 2,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Enquadramento do diário"
+            },
+            {
+              "type": "text",
+              "text": "No início do semestre, ainda não conhecia o resultado que o projeto viria a assumir. Entre aulas, ideias, entrevistas, discussões e o ritmo quotidiano do semestre, fui descobrindo que aprender não é apenas chegar a uma resposta. É compreender o percurso que nos levou até ela.\nO Laboratório de Internacionalização proporcionou-me a oportunidade de participar no desenvolvimento de um projeto de negócio e de compreender que transformar uma ideia numa solução exige muito mais do que criatividade.\nÉ necessário investigar, ouvir pessoas, compreender problemas, experimentar soluções, trabalhar em equipa e estar disponível para mudar de direção quando surgem novas informações.\nNeste diário, apresento o meu percurso individual, os meus contributos para a AlibiJá, as dificuldades que enfrentei, os momentos que mais me marcaram e as aprendizagens que pretendo levar para futuros projetos.\nMais do que apresentar um resultado, quero mostrar o caminho que percorri."
+            },
+            {
+              "type": "text",
+              "text": "«O resultado é importante, mas o processo de aprendizagem também.»"
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel — CTeSP GNI, IPAM (2026/2027)"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 3,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Identificação académica"
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel\nN.º 2251145\nTurma D02\nCTeSP de Gestão de Negócios Internacionais\nIPAM\nUnidade curricular: Laboratório de Internacionalização\nDocente: Mafalda Silva\nAno letivo: 2026/2027\nInício do semestre: 7 de setembro de 2026\nProjeto de grupo: AlibiJá"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 4,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Índice de capítulos"
+            },
+            {
+              "type": "text",
+              "text": "Este diário encontra-se organizado em treze capítulos que apresentam o meu percurso individual, o desenvolvimento do projeto AlibiJá, as aprendizagens sobre internacionalização e a reflexão crítica sobre o semestre."
+            },
+            {
+              "type": "text",
+              "text": "01 — Apresentação"
+            },
+            {
+              "type": "text",
+              "text": "02 — Identidade e expectativas"
+            },
+            {
+              "type": "text",
+              "text": "03 — A AlibiJá e o Design Thinking"
+            },
+            {
+              "type": "text",
+              "text": "04 — Investigação e definição do problema"
+            },
+            {
+              "type": "text",
+              "text": "05 — Ideação e responsabilidade"
+            },
+            {
+              "type": "text",
+              "text": "06 — Prototipagem, teste e iteração"
+            },
+            {
+              "type": "text",
+              "text": "07 — Colaboração e contributo individual"
+            },
+            {
+              "type": "text",
+              "text": "08 — Modelo de negócio e financiamento"
+            },
+            {
+              "type": "text",
+              "text": "09 — Internacionalização e viabilidade"
+            },
+            {
+              "type": "text",
+              "text": "10 — Curveball: diagnóstico e alternativas"
+            },
+            {
+              "type": "text",
+              "text": "11 — Curveball: decisão e adaptação"
+            },
+            {
+              "type": "text",
+              "text": "12 — Reflexão e evolução pessoal"
+            },
+            {
+              "type": "text",
+              "text": "13 — Arquivo, referências e conclusão"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/SAM_0124.jpg",
+          "originalFile": "SAM_0124.JPG",
+          "type": "image",
+          "caption": "Arquivo pessoal — Paloma, infância",
+          "role": "portrait",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Identidade e expectativas",
+      "sourceSlides": [
+        5,
+        6,
+        7
+      ],
+      "sections": [
+        {
+          "sourceSlide": 5,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Identidade e percurso pessoal"
+            },
+            {
+              "type": "text",
+              "text": "Sou a Paloma Alexandra Jones Manuel, estudante do CTeSP de Gestão de Negócios Internacionais no IPAM.\nUma das características com que mais me identifico enquanto estudante é a criatividade. Gosto de pensar por mim própria, explorar possibilidades diferentes e encontrar formas menos convencionais de apresentar ideias.\nAcredito que a criatividade não deve limitar-se à aparência de um trabalho. Deve também estar presente na forma como identificamos problemas, questionamos aquilo que já existe e procuramos novas soluções.\nUma das características que mais gostei de encontrar nesta unidade curricular foi precisamente a liberdade para pensar, criar e desenvolver ideias.\nO projeto AlibiJá permitiu-me explorar essa liberdade e perceber que a criatividade pode ter uma aplicação concreta na resolução de problemas sociais.\nAo longo deste percurso, fui também confrontada com a necessidade de ouvir opiniões diferentes das minhas e de reconhecer que uma ideia interessante precisa de ser fundamentada, testada e melhorada."
+            },
+            {
+              "type": "text",
+              "text": "«Criativa por natureza. Curiosa por escolha.»"
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel • IPAM Lisboa"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 6,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Expectativas e objetivos de aprendizagem"
+            },
+            {
+              "type": "text",
+              "text": "O Laboratório de Internacionalização despertou o meu interesse pela possibilidade de desenvolver um projeto de forma prática e criativa.\nUma das dimensões que considero mais interessantes na Gestão de Negócios Internacionais é a necessidade de compreender que uma solução não existe isoladamente. Está inserida num contexto económico, cultural e social.\nA possibilidade de transformar uma ideia num projeto e estudar a sua aplicação em diferentes mercados permite compreender de forma mais concreta aquilo que significa internacionalizar um negócio.\nAo refletir sobre a unidade curricular, identifico várias competências que considero importantes para o meu futuro profissional: investigação, criatividade, comunicação, resolução de problemas, trabalho em equipa e capacidade de adaptação.\nO meu objetivo não é apenas aprender conceitos, mas compreender como os posso aplicar em situações reais.\nA liberdade criativa desta cadeira permitiu-me perceber que desenvolver uma solução significa também estar disposto a questionar as próprias ideias."
+            },
+            {
+              "type": "text",
+              "text": "COMPETÊNCIAS-CHAVE PROCURADAS NA UC"
+            },
+            {
+              "type": "text",
+              "text": "01. Investigação"
+            },
+            {
+              "type": "text",
+              "text": "Procurar evidências antes de assumir conclusões."
+            },
+            {
+              "type": "text",
+              "text": "02. Criatividade Aplicada"
+            },
+            {
+              "type": "text",
+              "text": "Questionar o existente e propor alternativas úteis."
+            },
+            {
+              "type": "text",
+              "text": "03. Comunicação & Empatia"
+            },
+            {
+              "type": "text",
+              "text": "Ouvir utilizadores reais e colaborar em grupo."
+            },
+            {
+              "type": "text",
+              "text": "04. Resolução de Problemas"
+            },
+            {
+              "type": "text",
+              "text": "Ligar necessidades humanas a soluções viáveis."
+            },
+            {
+              "type": "text",
+              "text": "05. Adaptação Cultural"
+            },
+            {
+              "type": "text",
+              "text": "Ajustar propostas de valor a novos mercados."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 7,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "O quotidiano académico"
+            },
+            {
+              "type": "text",
+              "text": "Para além das atividades diretamente relacionadas com o desenvolvimento do projeto, o ambiente académico foi marcado por momentos de convivência, descontração e partilha entre colegas. Os registos audiovisuais incluídos neste Diário de Bordo documentam essa dimensão humana do semestre, complementando a reflexão sobre as aprendizagens desenvolvidas no contexto da unidade curricular.\nEstas experiências ajudaram-me a perceber que a vida académica não acontece exclusivamente dentro da sala de aula e que o trabalho colaborativo também se constrói na proximidade quotidiana com colegas."
+            },
+            {
+              "type": "text",
+              "text": "«O percurso académico constrói-se tanto no rigor das aulas e do projeto como na convivência quotidiana entre colegas.»"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/SAM_0125.jpg",
+          "originalFile": "SAM_0125.JPG",
+          "type": "image",
+          "caption": "Arquivo pessoal — Paloma, infância",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "media/P3140489.jpg",
+          "originalFile": "P3140489.JPG",
+          "type": "image",
+          "caption": "Arquivo pessoal de infância — contexto escolar.",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "media/P3140490.jpg",
+          "originalFile": "P3140490.JPG",
+          "type": "image",
+          "caption": "Arquivo pessoal de infância — contexto escolar.",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "media/P3130442.jpg",
+          "originalFile": "P3130442.JPG",
+          "type": "image",
+          "caption": "Arquivo pessoal de infância.",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-2.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (2).jpeg",
+          "type": "image",
+          "caption": "Uma memória dos transportes",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-3.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (3).jpeg",
+          "type": "image",
+          "caption": "Uma memória dos transportes",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-4.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (4).jpeg",
+          "type": "image",
+          "caption": "Um registo pessoal com efeito espelhado",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Video-2026-12-08-at-16.23.53.mp4",
+          "originalFile": "WhatsApp Video 2026-12-08 at 16.23.53.mp4",
+          "type": "video",
+          "caption": "Registo do quotidiano fora da sala de aula.",
+          "role": "wide",
+          "width": 576,
+          "height": 1024
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "A AlibiJá e o Design Thinking",
+      "sourceSlides": [
+        8,
+        9,
+        10
+      ],
+      "sections": [
+        {
+          "sourceSlide": 8,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Da teoria à aplicação prática"
+            },
+            {
+              "type": "text",
+              "text": "A unidade curricular permitiu-me compreender que desenvolver um projeto de internacionalização não consiste apenas em escolher um produto e tentar comercializá-lo noutro país.\nÉ necessário começar por compreender o problema, identificar necessidades, investigar o mercado e desenvolver uma solução que tenha valor para as pessoas.\nA metodologia do Design Thinking foi particularmente importante neste processo, porque apresenta uma abordagem centrada no utilizador.\nAo longo do projeto, percebi a importância de relacionar os conceitos estudados nas aulas com situações práticas.\nUma aprendizagem importante é que uma ideia não deve ser considerada correta apenas porque parece interessante para quem a criou.\nÉ necessário ouvir outras pessoas, analisar evidências e utilizar o feedback para tomar decisões.\nConsidero que este processo aproxima a teoria da realidade dos negócios."
+            },
+            {
+              "type": "text",
+              "text": "Fonte conceptual: materiais da Aula 1 de Laboratório de Internacionalização e Aula 2 sobre Design Thinking (Silva, 2026)."
+            },
+            {
+              "type": "text",
+              "text": "O laboratório em ação: da teoria à prática nas sessões de trabalho."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 9,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "A AlibiJá: problema e proposta de valor"
+            },
+            {
+              "type": "text",
+              "text": "O projeto desenvolvido pelo meu grupo chama-se AlibiJá.\nA ideia consiste numa aplicação que permite simular chamadas para ajudar pessoas a abandonar encontros, jantares ou outras situações sociais desconfortáveis.\nA proposta surgiu da exploração de um problema relacionado com a dificuldade que algumas pessoas podem sentir quando desejam sair de uma situação sem saber como o fazer.\nA aplicação procura oferecer uma alternativa discreta e acessível, contribuindo para a autonomia do utilizador.\nUma das hipóteses exploradas foi a utilização de uma voz gerada por inteligência artificial para tornar a chamada simulada mais convincente.\nNo entanto, a finalidade que considero mais importante na AlibiJá é a segurança e a possibilidade de devolver à pessoa algum controlo sobre a situação em que se encontra.\nÉ importante distinguir esta finalidade da garantia de proteção. Uma chamada simulada pode constituir uma ferramenta complementar, mas não garante que uma situação de perigo seja resolvida.\nA aplicação encontra-se numa fase de desenvolvimento académico e prototipagem."
+            },
+            {
+              "type": "text",
+              "text": "PROBLEMA EXPLORADO"
+            },
+            {
+              "type": "text",
+              "text": "Dificuldade de abandonar situações sociais desconfortáveis."
+            },
+            {
+              "type": "text",
+              "text": "SOLUÇÃO PROPOSTA"
+            },
+            {
+              "type": "text",
+              "text": "Simulação de chamadas."
+            },
+            {
+              "type": "text",
+              "text": "VALOR PRETENDIDO"
+            },
+            {
+              "type": "text",
+              "text": "Autonomia, discrição e acessibilidade."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 10,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "O processo de Design Thinking"
+            },
+            {
+              "type": "text",
+              "text": "O Design Thinking é uma abordagem de resolução de problemas centrada nas necessidades das pessoas.\nEm vez de começar diretamente pela criação de uma solução, procura compreender primeiro o contexto e as dificuldades enfrentadas pelo consumidor.\nO processo inclui cinco fases fundamentais (Empatizar, Definir, Idealizar, Prototipar e Testar).\nO processo não é necessariamente linear. A fase de teste pode revelar a necessidade de regressar à empatia, redefinir o problema ou modificar a solução.\nEssa repetição e melhoria do processo constitui a iteração."
+            },
+            {
+              "type": "text",
+              "text": "«Compreender o problema antes de me comprometer com a solução.»"
+            },
+            {
+              "type": "text",
+              "text": "Fonte conceptual: Aula 2 — Design Thinking (Silva, s.d.)."
+            },
+            {
+              "type": "text",
+              "text": "CICLO ITERATIVO DO DESIGN THINKING"
+            },
+            {
+              "type": "text",
+              "text": "01. EMPATIZAR"
+            },
+            {
+              "type": "text",
+              "text": "Compreender as experiências, necessidades, motivações e dificuldades dos utilizadores."
+            },
+            {
+              "type": "text",
+              "text": "02. DEFINIR"
+            },
+            {
+              "type": "text",
+              "text": "Organizar a informação recolhida e identificar o verdadeiro problema que necessita de ser resolvido."
+            },
+            {
+              "type": "text",
+              "text": "03. IDEALIZAR"
+            },
+            {
+              "type": "text",
+              "text": "Explorar diferentes soluções, questionar pressupostos e desenvolver alternativas."
+            },
+            {
+              "type": "text",
+              "text": "04. PROTOTIPAR"
+            },
+            {
+              "type": "text",
+              "text": "Transformar uma ideia numa representação reduzida ou experimental que possa ser analisada."
+            },
+            {
+              "type": "text",
+              "text": "05. TESTAR"
+            },
+            {
+              "type": "text",
+              "text": "Obter feedback e avaliar se a solução responde adequadamente ao problema identificado."
+            },
+            {
+              "type": "text",
+              "text": "↺  CICLO DE ITERAÇÃO: Testar → Regressar à Empatia, Redefinir ou Melhorar a Solução"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.30.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.30.jpeg",
+          "type": "image",
+          "caption": "Docente durante uma aula de Design Thinking",
+          "role": "feature",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-8.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (8).jpeg",
+          "type": "image",
+          "caption": "Sala de aula — IPAM",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Investigação e definição do problema",
+      "sourceSlides": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "sections": [
+        {
+          "sourceSlide": 11,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Empatia e investigação com utilizadores"
+            },
+            {
+              "type": "text",
+              "text": "A empatia é a primeira fase do Design Thinking e consiste em compreender o ponto de vista do consumidor.\nNo contexto da AlibiJá, tornou-se importante perceber como as pessoas reagiam à proposta da aplicação, em que situações a utilizariam e quais seriam as funcionalidades que consideravam relevantes.\nPara isso, realizámos entrevistas a alunas do IPAM. O objetivo foi explorar novas possibilidades para a aplicação e compreender se as potenciais utilizadoras estariam dispostas a pagar pelo serviço.\nO meu contributo individual foi assumir o papel de entrevistadora.\nEsta experiência permitiu-me sair da discussão de ideias dentro do grupo e entrar diretamente em contacto com potenciais utilizadoras.\nAprendi que ouvir pessoas reais pode ajudar-nos a identificar aspetos que não consideraríamos apenas através das nossas próprias opiniões."
+            },
+            {
+              "type": "text",
+              "text": "Fonte conceptual: Aula 4 — Design Thinking: Empatia (Silva, s.d.)."
+            },
+            {
+              "type": "text",
+              "text": "O QUE CORREU BEM"
+            },
+            {
+              "type": "text",
+              "text": "A realização das entrevistas e a colaboração com a Zânia."
+            },
+            {
+              "type": "text",
+              "text": "O QUE FARIA DIFERENTE"
+            },
+            {
+              "type": "text",
+              "text": "Organizaria as respostas de forma mais sistemática e procuraria entrevistar pessoas com perfis mais diversificados."
+            },
+            {
+              "type": "text",
+              "text": "FERRAMENTA UTILIZADA"
+            },
+            {
+              "type": "text",
+              "text": "Entrevista exploratória com guião de perguntas."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 12,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Experiência de trabalho de campo"
+            },
+            {
+              "type": "text",
+              "text": "Um dos momentos que mais me marcou durante o projeto foi a realização das entrevistas com a Zânia.\nPara além de ter sido uma experiência divertida, permitiu-me desenvolver competências de comunicação, escuta e interação com pessoas.\nPercebi que fazer uma entrevista não significa apenas colocar perguntas. Significa também saber ouvir, interpretar respostas e identificar informações que possam ajudar a melhorar uma ideia.\nAs entrevistas foram orientadas para compreender experiências anteriores, opiniões sobre a AlibiJá, funcionalidades desejadas e disponibilidade para pagar.\nA realização desta atividade ajudou-me a perceber a importância de colocar o consumidor no centro do processo de desenvolvimento."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 13,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Guião das entrevistas"
+            },
+            {
+              "type": "text",
+              "text": "GUIÃO ORIGINAL DAS ENTREVISTAS (19 de novembro de 2026, às 15h01)"
+            },
+            {
+              "type": "text",
+              "text": "1. Já estiveste num encontro ou jantar de onde querias sair, mas não sabias como?"
+            },
+            {
+              "type": "text",
+              "text": "2. O que costumas fazer nessas situações?"
+            },
+            {
+              "type": "text",
+              "text": "3. Utilizarias uma aplicação que simula chamadas de emergência para te ajudar a sair?"
+            },
+            {
+              "type": "text",
+              "text": "4. Achas que uma chamada com voz de IA seria convincente?"
+            },
+            {
+              "type": "text",
+              "text": "5. Em que situações utilizarias a AlibiJá?"
+            },
+            {
+              "type": "text",
+              "text": "6. Que funcionalidades gostarias que tivesse?"
+            },
+            {
+              "type": "text",
+              "text": "7. Pagarias por esta aplicação? Quanto?"
+            },
+            {
+              "type": "text",
+              "text": "8. Preferias pagar por chamada ou uma mensalidade?"
+            },
+            {
+              "type": "text",
+              "text": "9. Recomendarias esta aplicação a amigos?"
+            },
+            {
+              "type": "text",
+              "text": "10. O que melhorarias nesta ideia?"
+            },
+            {
+              "type": "text",
+              "text": "Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 14,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Análise crítica do instrumento de recolha"
+            },
+            {
+              "type": "text",
+              "text": "Estas perguntas permitiram explorar diferentes dimensões do problema, incluindo experiências pessoais, utilidade percebida, funcionalidades, confiança na tecnologia e disponibilidade para pagar.\nAo analisar retrospetivamente o guião, considero que algumas perguntas poderiam ser formuladas de maneira mais aberta, reduzindo a possibilidade de influenciar as respostas.\nPor exemplo, antes de apresentar diretamente a aplicação, seria interessante investigar com maior profundidade as estratégias que as pessoas já utilizam em situações desconfortáveis.\nIsso permitiria compreender melhor o problema antes de avaliar a solução."
+            },
+            {
+              "type": "text",
+              "text": "Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01 • Boas práticas de pesquisa qualitativa (Aula 4)."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 15,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Acessibilidade e disponibilidade para pagar"
+            },
+            {
+              "type": "text",
+              "text": "Um dos resultados que mais me chamou a atenção durante as entrevistas foi a preferência por uma aplicação gratuita, devido à sua finalidade de segurança.\nEsta informação levou-me a refletir sobre o facto de o preço não representar apenas uma decisão comercial. Numa aplicação relacionada com a segurança, pode também representar uma barreira de acesso.\nUma pessoa que necessite de utilizar uma funcionalidade de apoio não deveria encontrar um obstáculo financeiro precisamente no momento em que procura uma alternativa para sair de uma situação desconfortável.\nPor essa razão, a gratuitidade surgiu como uma orientação que considero coerente com a proposta de valor da AlibiJá.\nContudo, esta opção cria um novo desafio: garantir que a aplicação consegue financiar o seu desenvolvimento, manutenção e funcionamento.\nAs entrevistas ajudaram-me, assim, a compreender a relação entre as necessidades dos consumidores e as decisões sobre o modelo de negócio."
+            },
+            {
+              "type": "text",
+              "text": "OBSERVAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "Preferência por acesso gratuito."
+            },
+            {
+              "type": "text",
+              "text": "INSIGHT"
+            },
+            {
+              "type": "text",
+              "text": "O preço pode representar uma barreira de acessibilidade."
+            },
+            {
+              "type": "text",
+              "text": "IMPLICAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "Explorar modelos de financiamento que não dependam exclusivamente do pagamento dos utilizadores."
+            },
+            {
+              "type": "text",
+              "text": "LIMITAÇÃO METODOLÓGICA"
+            },
+            {
+              "type": "text",
+              "text": "As entrevistas foram exploratórias e não permitem generalizar as conclusões a toda a população ou a outros países."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 16,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Definição do problema"
+            },
+            {
+              "type": "text",
+              "text": "A fase de definição consiste em organizar a informação recolhida durante a empatia e identificar o problema que necessita efetivamente de ser resolvido.\nEsta etapa é importante porque existe uma diferença entre um problema e uma solução.\nNo caso da AlibiJá, o problema não é simplesmente a inexistência de uma aplicação que simule chamadas.\nO problema que procuramos explorar é a dificuldade que algumas pessoas podem sentir quando desejam abandonar situações sociais desconfortáveis de forma discreta.\nA aplicação constitui uma das possíveis respostas a essa dificuldade.\nCompreender esta distinção permite evitar que a equipa fique excessivamente presa a uma solução específica antes de avaliar outras possibilidades."
+            },
+            {
+              "type": "text",
+              "text": "FORMULAÇÃO DO PROBLEMA (HOW MIGHT WE)"
+            },
+            {
+              "type": "text",
+              "text": "«Como poderíamos ajudar uma pessoa a recuperar autonomia e encontrar uma forma discreta e acessível de abandonar uma situação desconfortável?»"
+            },
+            {
+              "type": "text",
+              "text": "O QUE APRENDI"
+            },
+            {
+              "type": "text",
+              "text": "Uma solução deve resultar da compreensão do problema e não apenas da criatividade de quem a desenvolve."
+            },
+            {
+              "type": "text",
+              "text": "O QUE FARIA DIFERENTE"
+            },
+            {
+              "type": "text",
+              "text": "Procuraria compreender melhor os diferentes contextos de utilização e distinguir situações de desconforto social de situações de perigo."
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.31.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.31.jpeg",
+          "type": "image",
+          "caption": "Registo informal de uma colega em aula — não identificado como entrevista.",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ideação e responsabilidade",
+      "sourceSlides": [
+        17,
+        18
+      ],
+      "sections": [
+        {
+          "sourceSlide": 17,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Ideação e desenvolvimento de alternativas"
+            },
+            {
+              "type": "text",
+              "text": "A fase de ideação consiste em explorar possíveis soluções para o problema identificado. Nesta etapa, a criatividade assume um papel importante, mas deve continuar relacionada com as necessidades dos utilizadores.\nDurante o desenvolvimento da AlibiJá, participei na exploração de funcionalidades adicionais que pudessem aumentar o valor da aplicação.\nA minha proposta individual foi a inclusão de um modo SOS.\nConsiderei que, para além de permitir simular chamadas e facilitar a saída de situações desconfortáveis, a aplicação poderia futuramente explorar funcionalidades complementares relacionadas com pedidos reais de ajuda.\nA ideia permitiria distinguir dois níveis de utilização: uma ferramenta de apoio em situações desconfortáveis e uma eventual funcionalidade de emergência."
+            },
+            {
+              "type": "text",
+              "text": "Fonte: proposta individual registada em 19 de novembro de 2026, às 16h05."
+            },
+            {
+              "type": "text",
+              "text": "CONDIÇÕES E RIGOR EXIGIDOS PELA PROPOSTA"
+            },
+            {
+              "type": "text",
+              "text": "Contudo, compreendo que uma proposta desta natureza envolve responsabilidades adicionais e não pode ser implementada apenas porque parece interessante.\nO desenvolvimento exigiria:\n• Validação técnica rigorosa.\n• Avaliação prévia de riscos operacionais.\n• Conformidade total com proteção de dados e privacidade.\n• Eventual articulação oficial com entidades competentes."
+            },
+            {
+              "type": "text",
+              "text": "«Idear é abrir possibilidades; avaliar criticamente é garantir que são responsáveis.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 18,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "A proposta de modo SOS e os limites éticos"
+            },
+            {
+              "type": "text",
+              "text": "Uma das ideias que apresentei ao grupo foi a criação de um botão SOS que pudesse ser utilizado em situações de maior gravidade.\nImaginei uma funcionalidade discreta que, mediante integração oficial e devidamente autorizada, pudesse facilitar um pedido real de ajuda ou a comunicação da localização da pessoa.\nO objetivo seria aproximar a aplicação da sua finalidade de segurança e responder a situações que vão para além do desconforto social.\nNo entanto, é fundamental reconhecer as limitações desta proposta.\nUma chamada simulada não constitui um pedido real de emergência. Uma ligação a serviços de emergência exige autorização, integração oficial, avaliação jurídica e testes rigorosos.\nAlém disso, a recolha de localização implica cuidados especiais com a privacidade e a proteção de dados. Não seria responsável anunciar uma funcionalidade SOS como operacional antes de confirmar que funciona adequadamente.\nEsta proposta foi uma forma de contribuir criativamente para o projeto, mas também me ajudou a compreender a distância que existe entre uma ideia e a sua implementação."
+            },
+            {
+              "type": "text",
+              "text": "ESQUEMA CONCEPTUAL: DOIS NÍVEIS DISTINTOS"
+            },
+            {
+              "type": "text",
+              "text": "NÍVEL 01 — CHAMADA SIMULADA (PROTÓTIPO)"
+            },
+            {
+              "type": "text",
+              "text": "Chamada simulada → saída discreta de uma situação desconfortável. Ferramenta complementar de autonomia pessoal."
+            },
+            {
+              "type": "text",
+              "text": "NÍVEL 02 — MODO SOS (HIPÓTESE FUTURA POR VALIDAR)"
+            },
+            {
+              "type": "text",
+              "text": "Modo SOS → hipótese de apoio real, sujeita a validação independente, integração oficial autorizada e conformidade jurídica."
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "06",
+      "title": "Prototipagem, teste e iteração",
+      "sourceSlides": [
+        19,
+        20,
+        21
+      ],
+      "sections": [
+        {
+          "sourceSlide": 19,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Prototipagem da AlibiJá"
+            },
+            {
+              "type": "text",
+              "text": "A prototipagem permite transformar uma ideia numa representação concreta que pode ser observada, discutida e testada.\nNo projeto AlibiJá, desenvolvemos em grupo um protótipo com recurso ao Gemini. Esta experiência demonstrou a utilidade de tornar uma ideia visível antes de investir no desenvolvimento de um produto completo.\nGostámos muito do resultado obtido enquanto grupo e recebemos feedback positivo da professora.\nNo entanto, considero importante reconhecer que um protótipo não é necessariamente um produto pronto para utilização. No caso de uma aplicação relacionada com a segurança, esta diferença torna-se particularmente importante.\nUma interface visualmente interessante não comprova a fiabilidade técnica do serviço. A prototipagem permite identificar questões de utilização, apresentar a proposta e recolher opiniões, mas necessita de ser acompanhada por testes adequados."
+            },
+            {
+              "type": "text",
+              "text": "• Ferramenta utilizada: Gemini  |  Resultado coletivo: Desenvolvimento do protótipo da AlibiJá.\n• O que faria diferente: Definiria previamente as principais hipóteses que pretendia testar através do protótipo.\n• Fonte conceptual: Aula 10 — Design Thinking: Prototipagem (Silva, s.d.)."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 20,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Demonstração do protótipo"
+            },
+            {
+              "type": "text",
+              "text": "O protótipo permitiu-nos visualizar a proposta de valor da AlibiJá e compreender como uma ideia pode ser comunicada através de uma interface.\nEste resultado representa uma etapa do processo de desenvolvimento, e não uma demonstração de que todas as funcionalidades se encontram tecnicamente implementadas."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 21,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Teste, feedback e iteração"
+            },
+            {
+              "type": "text",
+              "text": "A última fase do Design Thinking consiste em testar a solução desenvolvida e compreender se esta responde adequadamente ao problema identificado.\nO feedback positivo da professora sobre o protótipo da AlibiJá foi um momento importante para o grupo. Contudo, uma reação positiva não equivale necessariamente a uma validação completa do produto.\nPara avaliar uma aplicação desta natureza, seria necessário testar a clareza das funcionalidades, a facilidade de utilização, a compreensão dos seus limites e a fiabilidade técnica.\nA iteração consiste em utilizar as informações recolhidas para melhorar a solução. Não basta receber feedback. É necessário perceber o seu significado e transformar essa informação em alterações concretas, quando estas se justificam."
+            },
+            {
+              "type": "text",
+              "text": "PRÓXIMOS TESTES PRIORITÁRIOS PARA A ALIBIJÁ"
+            },
+            {
+              "type": "text",
+              "text": "1. Rapidez e discrição de ativação: compreender se a chamada simulada é facilmente ativada em contextos reais de pressão social.\n2. Clareza dos limites de segurança: verificar se a aplicação comunica de forma inequívoca a diferença entre uma simulação e um pedido real de ajuda.\n3. Interpretação da proposta de valor: avaliar como utilizadores de diferentes contextos culturais interpretam a finalidade da aplicação — aspeto que se tornou central na Internationalisation Curveball."
+            },
+            {
+              "type": "text",
+              "text": "«Testar não é provar que temos razão. É descobrir o que ainda podemos melhorar.»"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/WhatsApp-Video-2026-12-09-at-07.52.39.mp4",
+          "originalFile": "WhatsApp Video 2026-12-09 at 07.52.39.mp4",
+          "type": "video",
+          "caption": "Demonstração do protótipo AlibiJá — trabalho de grupo",
+          "role": "prototype",
+          "width": 480,
+          "height": 560
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Colaboração e contributo individual",
+      "sourceSlides": [
+        22,
+        23,
+        24
+      ],
+      "sections": [
+        {
+          "sourceSlide": 22,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Dinâmica e desafios do trabalho em equipa"
+            },
+            {
+              "type": "text",
+              "text": "Uma das maiores dificuldades que senti durante o projeto foi trabalhar com alguns colegas. Existiram discussões e diferentes opiniões relativamente à organização do trabalho e à distribuição de responsabilidades. Um dos colegas ficou responsável por trabalhar nas folhas e, apesar das dificuldades durante o processo, acabámos por chegar a um entendimento coletivo.\nEsta experiência permitiu-me compreender que trabalhar em equipa não significa que todas as pessoas tenham de pensar da mesma maneira. Significa encontrar formas de comunicar, ouvir opiniões diferentes e construir decisões comuns.\nConsidero que uma das aprendizagens profissionais mais importantes deste percurso foi perceber que as dificuldades de colaboração não devem ser ignoradas. Podem revelar problemas na distribuição de tarefas, na comunicação ou na definição de responsabilidades.\nSe voltasse a realizar este projeto, procuraria estabelecer desde o início uma organização mais clara, com tarefas atribuídas, objetivos comuns e registos das principais decisões. Isso permitiria reduzir alguns conflitos e melhorar o acompanhamento do trabalho."
+            },
+            {
+              "type": "text",
+              "text": "O QUE CORREU MENOS BEM"
+            },
+            {
+              "type": "text",
+              "text": "As dificuldades de comunicação e entendimento entre alguns colegas."
+            },
+            {
+              "type": "text",
+              "text": "O QUE CORREU BEM"
+            },
+            {
+              "type": "text",
+              "text": "A capacidade de alcançar um entendimento final."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 23,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "O meu contributo individual"
+            },
+            {
+              "type": "text",
+              "text": "Ao longo do desenvolvimento da AlibiJá, procurei contribuir através da criatividade, da participação nas entrevistas e da exploração de ideias adicionais.\nUm dos meus principais contributos foi assumir o papel de entrevistadora e participar diretamente na investigação junto de potenciais utilizadoras.\nA realização das entrevistas permitiu-me ajudar o grupo a compreender opiniões sobre a aplicação, possíveis funcionalidades e disponibilidade para pagar.\nOutro contributo individual foi a proposta de desenvolvimento de um modo SOS, que permitiria explorar uma dimensão adicional da segurança.\nConsidero que estas experiências demonstram duas características importantes do meu percurso: a capacidade de ouvir outras pessoas e a vontade de explorar novas possibilidades.\nTambém reconheço que os resultados do protótipo e as decisões coletivas não pertencem exclusivamente a mim. Foram construídos através do trabalho do grupo.\nO meu objetivo neste Diário de Bordo é identificar aquilo que fiz individualmente e compreender como esses contributos se relacionaram com o desenvolvimento coletivo."
+            },
+            {
+              "type": "text",
+              "text": "DISTINÇÃO ENTRE CONTRIBUTO INDIVIDUAL E COLETIVO"
+            },
+            {
+              "type": "text",
+              "text": "• Individual: Papel de entrevistadora, análise crítica do guião, proposta de modo SOS (19/11/2026), proposta individual de modelo de negócio e resolução individual da Curveball.\n• Coletivo: Conceção base da AlibiJá, desenvolvimento do protótipo no Gemini e decisões finais do plano de grupo."
+            },
+            {
+              "type": "text",
+              "text": "EVIDÊNCIAS EFETIVAMENTE DISPONÍVEIS NO DIÁRIO"
+            },
+            {
+              "type": "text",
+              "text": "✓  Guião original das entrevistas (19/11/2026, 15h01), transcrito integralmente no capítulo 04."
+            },
+            {
+              "type": "text",
+              "text": "✓  Proposta individual de modo SOS (19/11/2026, 16h05), descrita no capítulo 05."
+            },
+            {
+              "type": "text",
+              "text": "✓  Demonstração audiovisual e fotogramas do protótipo coletivo AlibiJá (capítulo 06)."
+            },
+            {
+              "type": "text",
+              "text": "✓  Registos fotográficos e audiovisuais de contexto académico e trabalho de grupo."
+            },
+            {
+              "type": "text",
+              "text": "✓  Enunciado e resposta individual à Internationalisation Curveball (08/12/2026, capítulos 10 e 11)."
+            },
+            {
+              "type": "text",
+              "text": "EVIDÊNCIAS MENCIONADAS, MAS NÃO ANEXADAS"
+            },
+            {
+              "type": "text",
+              "text": "○  Gravações áudio originais das entrevistas no IPAM — mencionadas no percurso, mas não anexadas."
+            },
+            {
+              "type": "text",
+              "text": "○  Fotografias específicas das sessões de entrevista — não disponibilizadas como evidência identificada."
+            },
+            {
+              "type": "text",
+              "text": "○  Apontamentos autónomos das aulas — não anexados como documentos independentes."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 24,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Ferramentas e competências metodológicas"
+            },
+            {
+              "type": "text",
+              "text": "Ao longo desta unidade curricular, contactei com diferentes metodologias e ferramentas relacionadas com o desenvolvimento de negócios.\nO Design Thinking ajudou-me a compreender a importância de desenvolver soluções centradas nas pessoas. As entrevistas permitiram explorar necessidades e opiniões de potenciais utilizadoras.\nA investigação e a revisão de literatura demonstraram a importância de procurar evidências antes de sustentar uma decisão.\nA prototipagem permitiu transformar a ideia da AlibiJá numa representação concreta, com o Gemini utilizado pelo grupo para apoiar o desenvolvimento do protótipo.\nO Business Model Canvas e o Lean Canvas permitem analisar a estrutura e as hipóteses de um modelo de negócio. A pesquisa de mercados ajuda a compreender o contexto de entrada, enquanto o feedback e a iteração permitem melhorar decisões e soluções."
+            },
+            {
+              "type": "text",
+              "text": "Nota de rigor: distingo as ferramentas efetivamente aplicadas no projeto daquelas estudadas em aula (como Miro ou Figma, não utilizadas neste projeto)."
+            },
+            {
+              "type": "text",
+              "text": "01. FERRAMENTAS EFETIVAMENTE UTILIZADAS NO PROJETO"
+            },
+            {
+              "type": "text",
+              "text": "• Design Thinking (ciclo centrado no utilizador aplicado à AlibiJá).\n• Entrevista exploratória qualitativa com guião estruturado.\n• Gemini (utilizado pelo grupo na prototipagem visual da aplicação).\n• Feedback e iteração em contexto de laboratório."
+            },
+            {
+              "type": "text",
+              "text": "02. FERRAMENTAS ESTUDADAS E APLICADAS NA ANÁLISE INDIVIDUAL"
+            },
+            {
+              "type": "text",
+              "text": "• Revisão de literatura e pesquisa em fontes oficiais (Aula 3).\n• Business Model Canvas e Lean Canvas (Aula 13 — aplicados como proposta individual).\n• Pesquisa de mercados internacionais, análise cultural e simulação de quotas."
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-5.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (5).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-6.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (6).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.36-7.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.36 (7).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.37-1.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.37 (1).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.37-2.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.37 (2).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.37-3.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.37 (3).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.22.37.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.22.37.jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.23.17-1.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.23.17 (1).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.23.17-2.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.23.17 (2).jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.23.17.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.23.17.jpeg",
+          "type": "image",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "media/WhatsApp-Video-2026-12-08-at-16.23.20.mp4",
+          "originalFile": "WhatsApp Video 2026-12-08 at 16.23.20.mp4",
+          "type": "video",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 1024,
+          "height": 576
+        },
+        {
+          "src": "media/WhatsApp-Video-2026-12-08-at-16.23.30.mp4",
+          "originalFile": "WhatsApp Video 2026-12-08 at 16.23.30.mp4",
+          "type": "video",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 576,
+          "height": 1024
+        },
+        {
+          "src": "media/WhatsApp-Video-2026-12-08-at-16.23.33.mp4",
+          "originalFile": "WhatsApp Video 2026-12-08 at 16.23.33.mp4",
+          "type": "video",
+          "caption": "Registo de colegas e trabalho em aula — arquivo académico",
+          "role": "gallery",
+          "width": 576,
+          "height": 1024
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Modelo de negócio e financiamento",
+      "sourceSlides": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "sections": [
+        {
+          "sourceSlide": 25,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Sustentabilidade do modelo de negócio"
+            },
+            {
+              "type": "text",
+              "text": "Uma das aprendizagens que considero mais importantes na gestão de negócios é compreender que criar uma solução interessante não significa automaticamente criar um negócio sustentável.\nUma aplicação pode responder a uma necessidade e despertar interesse, mas continuar a enfrentar dificuldades relacionadas com os custos, o financiamento e a manutenção.\nNo caso da AlibiJá, esta questão é particularmente relevante devido à preferência por acesso gratuito identificada nas entrevistas.\nSe pretendemos disponibilizar as funcionalidades essenciais gratuitamente, precisamos de compreender como financiar o funcionamento da aplicação.\nO Business Model Canvas e o Lean Canvas permitem analisar estas questões de forma estruturada.\nEnquanto o Business Model Canvas ajuda a compreender o funcionamento global do negócio, o Lean Canvas está especialmente orientado para a exploração do problema, da solução e das hipóteses que necessitam de validação.\nConsidero estas ferramentas úteis para evitar que uma ideia seja analisada apenas pelo seu potencial criativo."
+            },
+            {
+              "type": "text",
+              "text": "Fonte conceptual: Aula 13 — Business Model Canvas vs. Lean Canvas (Silva, s.d.)."
+            },
+            {
+              "type": "text",
+              "text": "BUSINESS MODEL CANVAS (VISÃO GLOBAL)"
+            },
+            {
+              "type": "text",
+              "text": "Mapeia a arquitetura operacional completa do negócio: parceiros-chave, atividades, recursos, proposta de valor, relação com clientes, canais, segmentos, estrutura de custos e fontes de receita."
+            },
+            {
+              "type": "text",
+              "text": "LEAN CANVAS (VALIDAÇÃO DE HIPÓTESES)"
+            },
+            {
+              "type": "text",
+              "text": "Foca-se no encaixe problema-solução, métricas-chave e vantagem competitiva difícil de copiar — essencial para testar pressupostos antes de comprometer recursos."
+            },
+            {
+              "type": "text",
+              "text": "«Criatividade abre a porta; um modelo de negócio sustentável mantém-na aberta.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 26,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Business Model Canvas: proposta individual"
+            },
+            {
+              "type": "text",
+              "text": "Proposta individual de modelo de negócio — todas as parcerias e receitas permanecem hipóteses por validar."
+            },
+            {
+              "type": "text",
+              "text": "1. PARCEIROS-CHAVE"
+            },
+            {
+              "type": "text",
+              "text": "Universidades, associações estudantis, organizações de prevenção da violência, fundações, empresas com programas de responsabilidade social, especialistas em segurança digital e potenciais entidades financiadoras. (Não existem parcerias confirmadas.)"
+            },
+            {
+              "type": "text",
+              "text": "2. ATIVIDADES-CHAVE"
+            },
+            {
+              "type": "text",
+              "text": "Desenvolvimento da aplicação, manutenção, testes, investigação das necessidades dos utilizadores, adaptação cultural, apoio técnico, proteção de dados e procura de financiamento."
+            },
+            {
+              "type": "text",
+              "text": "3. RECURSOS-CHAVE"
+            },
+            {
+              "type": "text",
+              "text": "Equipa técnica, competências de design e investigação, infraestrutura digital, orçamento de manutenção, apoio jurídico e conhecimentos de segurança digital."
+            },
+            {
+              "type": "text",
+              "text": "4. PROPOSTA DE VALOR"
+            },
+            {
+              "type": "text",
+              "text": "Facilitar uma saída discreta de situações desconfortáveis, apoiando a autonomia do utilizador através de chamadas simuladas e procurando assegurar acesso gratuito às funcionalidades essenciais."
+            },
+            {
+              "type": "text",
+              "text": "5. RELAÇÃO COM CLIENTES"
+            },
+            {
+              "type": "text",
+              "text": "Comunicação transparente, apoio ao utilizador, acessibilidade, recolha voluntária de feedback e informação clara sobre as limitações do serviço."
+            },
+            {
+              "type": "text",
+              "text": "6. CANAIS"
+            },
+            {
+              "type": "text",
+              "text": "Lojas de aplicações, redes sociais, instituições de ensino e eventuais organizações parceiras."
+            },
+            {
+              "type": "text",
+              "text": "7. SEGMENTOS DE CLIENTES"
+            },
+            {
+              "type": "text",
+              "text": "Utilizadores que possam desejar sair de situações sociais desconfortáveis e instituições potencialmente interessadas em financiar programas relacionados com a segurança e prevenção."
+            },
+            {
+              "type": "text",
+              "text": "8. ESTRUTURA DE CUSTOS"
+            },
+            {
+              "type": "text",
+              "text": "Desenvolvimento, alojamento, manutenção, proteção de dados, testes, acessibilidade, traduções, apoio técnico e divulgação."
+            },
+            {
+              "type": "text",
+              "text": "9. FONTES DE RECEITA"
+            },
+            {
+              "type": "text",
+              "text": "Contratos institucionais, programas de formação e prevenção, patrocínios responsáveis, donativos voluntários e possíveis apoios à inovação social. (Hipóteses por validar.)"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 27,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Lean Canvas: hipóteses a validar"
+            },
+            {
+              "type": "text",
+              "text": "1. PROBLEMA"
+            },
+            {
+              "type": "text",
+              "text": "Dificuldade de sair de encontros ou outras situações sociais desconfortáveis."
+            },
+            {
+              "type": "text",
+              "text": "2. SEGMENTOS DE CLIENTES"
+            },
+            {
+              "type": "text",
+              "text": "Pessoas que possam enfrentar essas situações. O primeiro contacto exploratório foi realizado com alunas do IPAM."
+            },
+            {
+              "type": "text",
+              "text": "3. PROPOSTA ÚNICA DE VALOR"
+            },
+            {
+              "type": "text",
+              "text": "Disponibilizar uma forma discreta e acessível de recuperar autonomia em situações desconfortáveis."
+            },
+            {
+              "type": "text",
+              "text": "4. SOLUÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "Aplicação de chamadas simuladas. A funcionalidade SOS constitui uma hipótese adicional, sujeita a validação independente."
+            },
+            {
+              "type": "text",
+              "text": "5. CANAIS"
+            },
+            {
+              "type": "text",
+              "text": "Distribuição digital, redes sociais, universidades e potenciais organizações parceiras."
+            },
+            {
+              "type": "text",
+              "text": "6. FONTES DE RECEITA"
+            },
+            {
+              "type": "text",
+              "text": "Financiamento institucional, programas de prevenção, patrocínios responsáveis, donativos e eventuais apoios."
+            },
+            {
+              "type": "text",
+              "text": "7. ESTRUTURA DE CUSTOS"
+            },
+            {
+              "type": "text",
+              "text": "Desenvolvimento, infraestrutura, manutenção, segurança digital, testes e adaptação linguística."
+            },
+            {
+              "type": "text",
+              "text": "8. MÉTRICAS-CHAVE"
+            },
+            {
+              "type": "text",
+              "text": "Facilidade de utilização, taxa de conclusão de tarefas em testes, falhas técnicas, compreensão da proposta de valor, satisfação voluntária, custos operacionais e cobertura financeira."
+            },
+            {
+              "type": "text",
+              "text": "9. VANTAGEM DIFÍCIL DE COPIAR"
+            },
+            {
+              "type": "text",
+              "text": "Ainda não existe uma vantagem comprovada. A confiança dos utilizadores, a qualidade da experiência e uma futura rede institucional validada poderiam tornar-se vantagens competitivas."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 28,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Acesso gratuito e financiamento"
+            },
+            {
+              "type": "text",
+              "text": "O feedback das entrevistas levou-me a considerar que as funcionalidades essenciais da AlibiJá deveriam ser disponibilizadas gratuitamente.\nContudo, gratuito para o consumidor não significa que o serviço não tenha custos. O desenvolvimento, a manutenção, a infraestrutura digital, os testes e a proteção de dados exigem recursos.\nPor essa razão, proponho explorar um modelo que combine acesso gratuito para utilizadores individuais com financiamento institucional.\nUniversidades, organizações de prevenção, empresas e fundações poderiam, hipoteticamente, contribuir através de contratos, programas de formação, financiamento ou patrocínios responsáveis.\nOs donativos voluntários e os apoios à inovação social constituem outras possibilidades, embora não garantam estabilidade financeira."
+            },
+            {
+              "type": "text",
+              "text": "PRINCÍPIOS DE ALINHAMENTO ÉTICO"
+            },
+            {
+              "type": "text",
+              "text": "Considero que seria importante evitar um modelo dependente da venda de dados pessoais ou da cobrança em situações de emergência.\nA sustentabilidade deveria resultar de um modelo alinhado com os valores da aplicação."
+            },
+            {
+              "type": "text",
+              "text": "PASSOS DE VALIDAÇÃO ANTES DE AVANÇAR"
+            },
+            {
+              "type": "text",
+              "text": "1. Entrevistar potenciais financiadores (universidades, fundações e organizações de prevenção).\n2. Estimar os custos recorrentes de infraestrutura, manutenção e proteção de dados.\n3. Compreender se existe disponibilidade institucional real para financiar o serviço.\nNota de transparência: esta é uma proposta individual, não um modelo financeiro aprovado pelo grupo."
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "09",
+      "title": "Internacionalização e viabilidade",
+      "sourceSlides": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "sections": [
+        {
+          "sourceSlide": 29,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Disponibilidade global e preparação de mercado"
+            },
+            {
+              "type": "text",
+              "text": "A ambição associada à AlibiJá é que a aplicação possa estar disponível internacionalmente, em vez de se limitar a um único país.\nNo entanto, esta intenção levou-me a refletir sobre a diferença entre estar disponível digitalmente e estar verdadeiramente preparado para operar em diferentes mercados.\nUma aplicação pode ser disponibilizada através da internet, mas isso não significa que tenha sido adaptada às necessidades, à cultura e às condições de utilização de todos os países.\nUma ferramenta relacionada com a segurança exige especial atenção à língua, à privacidade, à confiança dos consumidores e à forma como as funcionalidades são compreendidas.\nUma eventual integração com serviços reais de emergência também não pode ser considerada universal. Cada mercado possui condições específicas que necessitam de ser investigadas.\nPor essa razão, considero mais responsável estudar uma estratégia de internacionalização progressiva, em vez de assumir que a mesma solução poderá ser imediatamente lançada em todos os países.\nA ambição pode ser global, mas a implementação deve ser fundamentada."
+            },
+            {
+              "type": "text",
+              "text": "Reflexão estratégica sobre a disponibilidade internacional do serviço."
+            },
+            {
+              "type": "text",
+              "text": "DISPONIBILIDADE DIGITAL  ≠  PREPARAÇÃO DE MERCADO"
+            },
+            {
+              "type": "text",
+              "text": "• Quatro dimensões críticas de preparação: língua e localização, enquadramento legal de privacidade, confiança cultural do consumidor e compatibilidade institucional.\n• Nota de rigor: esta análise constitui uma reflexão estratégica sobre a ambição internacional, sem assumir um país-alvo selecionado pelo grupo."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 30,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Pesquisa e seleção de mercados"
+            },
+            {
+              "type": "text",
+              "text": "A pesquisa de mercados permite compreender as condições em que uma empresa pretende introduzir um produto ou serviço.\nNo caso da AlibiJá, consideraria importante investigar a dimensão da necessidade, o acesso a smartphones, a maturidade digital, os comportamentos sociais, a concorrência e a disponibilidade de potenciais parceiros.\nTambém seria necessário analisar as condições de proteção de dados, as características linguísticas e os requisitos específicos de cada mercado.\nA investigação permitiria comparar alternativas e identificar mercados que apresentassem condições adequadas para uma primeira fase de lançamento.\nConsidero que uma decisão de internacionalização não deve basear-se apenas na dimensão de um país ou no número potencial de consumidores. Deve também considerar a capacidade da empresa para adaptar, financiar e manter o serviço.\nUtilizaria fontes oficiais, estudos de mercado, dados estatísticos e entrevistas locais para fundamentar a decisão."
+            },
+            {
+              "type": "text",
+              "text": "SEQUÊNCIA DE INTERNACIONALIZAÇÃO FUNDAMENTADA"
+            },
+            {
+              "type": "text",
+              "text": "01. INVESTIGAR"
+            },
+            {
+              "type": "text",
+              "text": "Recolher dados oficiais, estatísticos e qualitativos locais."
+            },
+            {
+              "type": "text",
+              "text": "02. COMPARAR"
+            },
+            {
+              "type": "text",
+              "text": "Avaliar maturidade digital, privacidade, língua e parceiros."
+            },
+            {
+              "type": "text",
+              "text": "03. SELECIONAR"
+            },
+            {
+              "type": "text",
+              "text": "Escolher mercados prioritários alinhados com a capacidade da empresa."
+            },
+            {
+              "type": "text",
+              "text": "04. ADAPTAR"
+            },
+            {
+              "type": "text",
+              "text": "Ajustar comunicação, linguagem e proposta de valor ao contexto."
+            },
+            {
+              "type": "text",
+              "text": "05. TESTAR"
+            },
+            {
+              "type": "text",
+              "text": "Validar compreensão e confiança junto de utilizadores locais."
+            },
+            {
+              "type": "text",
+              "text": "06. LANÇAR"
+            },
+            {
+              "type": "text",
+              "text": "Implementar a entrada de forma progressiva e monitorizada."
+            },
+            {
+              "type": "text",
+              "text": "07. AVALIAR"
+            },
+            {
+              "type": "text",
+              "text": "Medir métricas de adoção, sustentabilidade e impacto."
+            },
+            {
+              "type": "text",
+              "text": "O QUE FARIA DIFERENTE"
+            },
+            {
+              "type": "text",
+              "text": "Antes de avançar para uma estratégia global, procuraria criar uma comparação estruturada de mercados e identificar os critérios prioritários para a AlibiJá."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 31,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Diferenças culturais e proposta de valor"
+            },
+            {
+              "type": "text",
+              "text": "Uma das aprendizagens mais relevantes sobre internacionalização é compreender que o comportamento dos consumidores pode variar entre contextos culturais.\nUma proposta de valor que seja bem recebida num mercado pode ser interpretada de forma diferente noutro.\nNo caso da AlibiJá, existem diferentes formas possíveis de interpretar a utilização de uma chamada simulada. Algumas pessoas podem compreendê-la como uma ferramenta de autonomia e segurança. Outras podem associá-la à desonestidade ou à falta de transparência nas relações interpessoais.\nEstas diferenças não devem ser ignoradas quando se pretende internacionalizar uma solução. Considero necessário adaptar a comunicação, os exemplos de utilização e a forma como a proposta de valor é apresentada.\nNo entanto, adaptar uma solução não significa abandonar completamente a sua identidade. A finalidade central deve permanecer reconhecível, enquanto os elementos de comunicação e implementação podem ser ajustados ao mercado.\nEsta aprendizagem tornou-se particularmente importante na resolução da Internationalisation Curveball."
+            },
+            {
+              "type": "text",
+              "text": "LEITURA A — AUTONOMIA E SEGURANÇA PESSOAL"
+            },
+            {
+              "type": "text",
+              "text": "A chamada simulada é percecionada como um recurso discreto de proteção e autodefesa social que devolve controlo ao utilizador em situações desconfortáveis."
+            },
+            {
+              "type": "text",
+              "text": "LEITURA B — DESONESTIDADE E FALTA DE TRANSPARÊNCIA"
+            },
+            {
+              "type": "text",
+              "text": "Noutros contextos culturais ou enquadramentos comunicacionais, o mesmo mecanismo pode ser associado a manipulação ou falta de frontalidade nas relações interpessoais."
+            },
+            {
+              "type": "text",
+              "text": "«Internacionalizar não é apenas traduzir palavras. É compreender significados.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 32,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Estratégias B2B e B2C"
+            },
+            {
+              "type": "text",
+              "text": "O B2C, Business to Consumer, corresponde à relação entre uma empresa e os consumidores individuais. O B2B, Business to Business, corresponde à relação comercial entre organizações.\nNo caso da AlibiJá, a disponibilização da aplicação aos utilizadores individuais aproxima-se de uma estratégia B2C, mesmo que o acesso às funcionalidades essenciais seja gratuito.\nNo entanto, a sustentabilidade do projeto poderia também ser estudada através de uma estratégia B2B. Universidades, empresas ou organizações poderiam contratar programas de formação, prevenção ou implementação institucional relacionados com a finalidade da aplicação.\nEsta abordagem permitiria distinguir o utilizador do serviço da entidade que o financia.\nConsidero que combinar uma distribuição B2C com um possível financiamento B2B poderia ser coerente com a proposta de valor da AlibiJá. Contudo, seria necessário validar a existência de organizações interessadas em financiar esses serviços e compreender se as receitas conseguiriam cobrir os custos.\nNão existem contratos ou financiamentos confirmados."
+            },
+            {
+              "type": "text",
+              "text": "B2C — BUSINESS TO CONSUMER (UTILIZAÇÃO)"
+            },
+            {
+              "type": "text",
+              "text": "• Utilizador individual.\n• Acesso direto à aplicação.\n• Foco na segurança e autonomia pessoal.\n• Possibilidade de acesso gratuito às funcionalidades essenciais."
+            },
+            {
+              "type": "text",
+              "text": "B2B — BUSINESS TO BUSINESS (FINANCIAMENTO)"
+            },
+            {
+              "type": "text",
+              "text": "• Organização financiadora ou cliente institucional (universidades, empresas, organizações).\n• Contratos institucionais e programas.\n• Prevenção e responsabilidade social.\n• Potencial financiamento do funcionamento da plataforma."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 33,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Investimento, custos e viabilidade económica"
+            },
+            {
+              "type": "text",
+              "text": "Uma ideia de negócio necessita de ser analisada não apenas pela sua proposta de valor, mas também pela sua viabilidade financeira.\nUma das atividades trabalhadas na aula relacionou-se com a identificação dos custos fixos, investimento, previsão de vendas, concorrência, dimensão do mercado e quotas de mercado.\nAprendi que uma previsão financeira deve resultar de pressupostos identificados e de dados que possam ser fundamentados.\nNo caso da AlibiJá, começaria por distinguir os custos necessários à criação inicial da aplicação dos custos associados ao seu funcionamento.\nA análise da concorrência deveria identificar soluções que respondem à mesma necessidade, mesmo que utilizem tecnologias diferentes."
+            },
+            {
+              "type": "text",
+              "text": "RIGOR FINANCEIRO & TRANSPARÊNCIA"
+            },
+            {
+              "type": "text",
+              "text": "Não são apresentadas estimativas monetárias como valores confirmados, porque ainda não foram recolhidos orçamentos técnicos nem dados financeiros suficientes para sustentar valores exatos."
+            },
+            {
+              "type": "text",
+              "text": "01. INVESTIMENTO INICIAL"
+            },
+            {
+              "type": "text",
+              "text": "• Desenvolvimento do produto, design e programação.\n• Testes funcionais e de usabilidade.\n• Preparação jurídica e técnica (privacidade e termos).\n• Criação dos materiais de lançamento."
+            },
+            {
+              "type": "text",
+              "text": "02. CUSTOS FIXOS RECORRENTES"
+            },
+            {
+              "type": "text",
+              "text": "• Alojamento e serviços de infraestrutura contratados.\n• Manutenção base e licenças de software.\n• Equipa permanente e apoio administrativo e técnico."
+            },
+            {
+              "type": "text",
+              "text": "03. CUSTOS VARIÁVEIS"
+            },
+            {
+              "type": "text",
+              "text": "• Utilização adicional de serviços tecnológicos.\n• Processamento de chamadas simuladas.\n• Recursos relacionados com o volume de utilizadores e apoio/distribuição."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 34,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Projeções financeiras e métricas"
+            },
+            {
+              "type": "text",
+              "text": "Para desenvolver uma previsão de vendas, seria necessário identificar o mercado relevante, selecionar um concorrente comparável e conhecer a sua quota de mercado. Uma das hipóteses trabalhadas na aula consiste em assumir, para efeitos de simulação, uma quota equivalente à de um concorrente — utilizada como pressuposto de cenário e não como garantia.\nNo caso da AlibiJá, é essencial distinguir utilizadores gratuitos de clientes efetivamente pagantes."
+            },
+            {
+              "type": "text",
+              "text": "FÓRMULAS DE SIMULAÇÃO FINANCEIRA"
+            },
+            {
+              "type": "text",
+              "text": "• Quota de mercado = vendas da empresa ÷ vendas totais do mercado × 100\n• Utilizadores estimados = dimensão do mercado relevante × quota de utilização assumida\n• Receitas B2B = número de contratos × valor médio por contrato\n• Receitas B2C = número de utilizadores pagantes × preço médio (se existirem serviços pagos)\n• Receita total = receitas B2B + receitas B2C + outras receitas reconhecidas\n• Resultado operacional = receita total − custos operacionais\n• Ponto de equilíbrio (modelo B2B) = custos fixos ÷ margem de contribuição média por contrato"
+            },
+            {
+              "type": "text",
+              "text": "«Uma previsão é uma ferramenta de apoio à decisão, não uma promessa sobre o futuro.»"
+            },
+            {
+              "type": "text",
+              "text": "PRESSUPOSTOS E PROJEÇÃO (CENÁRIO BASE)"
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Campo de Análise",
+                  "Valor / Estado Atual"
+                ],
+                [
+                  "Mercado internacional analisado",
+                  "Por validar"
+                ],
+                [
+                  "Concorrente comparável",
+                  "Por validar"
+                ],
+                [
+                  "Dimensão do mercado",
+                  "Por validar"
+                ],
+                [
+                  "Quota do concorrente",
+                  "Por validar"
+                ],
+                [
+                  "Quota assumida",
+                  "Por validar"
+                ],
+                [
+                  "Investimento inicial",
+                  "Por validar"
+                ],
+                [
+                  "Custos fixos",
+                  "Por validar"
+                ],
+                [
+                  "Custos variáveis",
+                  "Por validar"
+                ],
+                [
+                  "Receitas previstas",
+                  "Por validar"
+                ],
+                [
+                  "Resultado estimado",
+                  "Por validar"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "10",
+      "title": "Curveball: diagnóstico e alternativas",
+      "sourceSlides": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "sections": [
+        {
+          "sourceSlide": 35,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Enquadramento do desafio individual"
+            },
+            {
+              "type": "text",
+              "text": "Ao longo de um projeto de internacionalização, podem surgir acontecimentos inesperados que obrigam uma empresa a rever decisões anteriormente tomadas.\nO desafio Internationalisation Curveball procura simular uma alteração às condições do projeto e avaliar a capacidade de adaptação estratégica.\nNeste exercício, não pretendo alterar o projeto real do grupo, mas analisar individualmente a forma como responderia ao cenário atribuído.\nA situação apresentada obriga-me a questionar a comunicação, o posicionamento e a interpretação da proposta de valor da AlibiJá."
+            },
+            {
+              "type": "text",
+              "text": "COMUNICAÇÃO CONFIDENCIAL ATRIBUÍDA EM AULA"
+            },
+            {
+              "type": "text",
+              "text": "Data de atribuição: 8 de dezembro de 2026\nCenário hipotético individual — A análise seguinte não altera o plano coletivo do grupo."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 36,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Enunciado da Internationalisation Curveball"
+            },
+            {
+              "type": "text",
+              "text": "CENÁRIO HIPOTÉTICO ATRIBUÍDO (08 DE DEZEMBRO DE 2026)"
+            },
+            {
+              "type": "text",
+              "text": "«Duas semanas antes do lançamento no mercado internacional escolhido, um vídeo sobre o vosso serviço torna-se viral. No entanto, ao contrário do esperado, uma parte significativa do público considera que o serviço promove a desonestidade nas relações pessoais. A marca começa a receber críticas e um potencial parceiro local suspende a colaboração. Como deverá adaptar a proposta de valor, o posicionamento e a estratégia sem perder a identidade do negócio?»"
+            },
+            {
+              "type": "text",
+              "text": "GUIÃO ESTRUTURADO DE RESOLUÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "01. IMPACTO"
+            },
+            {
+              "type": "text",
+              "text": "Qual foi o impacto do acontecimento na reputação, procura, parceiros e recursos?"
+            },
+            {
+              "type": "text",
+              "text": "02. ALTERNATIVAS"
+            },
+            {
+              "type": "text",
+              "text": "Que caminhos estratégicos existem e quais os seus trade-offs?"
+            },
+            {
+              "type": "text",
+              "text": "03. DECISÃO"
+            },
+            {
+              "type": "text",
+              "text": "Que decisões tomaria perante a crise e que limites éticos preservaria?"
+            },
+            {
+              "type": "text",
+              "text": "04. ADAPTAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "Como adaptaria a proposta de valor, a comunicação, o calendário e o parceiro?"
+            },
+            {
+              "type": "text",
+              "text": "05. FUNDAMENTAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "Como justificaria essas decisões com base nas ferramentas e aprendizagens da UC?"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 37,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Impacto reputacional, comercial e financeiro"
+            },
+            {
+              "type": "text",
+              "text": "Perante este cenário, a minha primeira preocupação seria perceber que existe uma diferença entre a finalidade com que desenvolvemos a AlibiJá e a forma como parte do público interpreta a aplicação.\nO facto de um vídeo se tornar viral não representa necessariamente uma oportunidade positiva. Neste caso, o aumento da visibilidade é acompanhado por críticas que podem comprometer a confiança na marca precisamente antes do lançamento internacional.\nO principal problema é uma possível associação entre a utilização de chamadas simuladas e a promoção da desonestidade nas relações pessoais. Esta interpretação ameaça a proposta de valor da AlibiJá, porque desvia a atenção da sua finalidade de segurança e autonomia.\nA suspensão da colaboração por parte de um potencial parceiro local agrava o problema, reduzindo a credibilidade e podendo dificultar o acesso ao novo mercado.\nA existência destes riscos não significa que a procura tenha desaparecido. Significa que é necessário investigar e adaptar a estratégia."
+            },
+            {
+              "type": "text",
+              "text": "1. REPUTAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "A marca pode passar a ser associada a comportamentos considerados desonestos."
+            },
+            {
+              "type": "text",
+              "text": "2. COMERCIAL"
+            },
+            {
+              "type": "text",
+              "text": "A confiança dos consumidores e a adesão inicial podem diminuir."
+            },
+            {
+              "type": "text",
+              "text": "3. PARCERIAS"
+            },
+            {
+              "type": "text",
+              "text": "A suspensão da colaboração reduz a capacidade de entrada no mercado."
+            },
+            {
+              "type": "text",
+              "text": "4. FINANCEIRO"
+            },
+            {
+              "type": "text",
+              "text": "Podem surgir custos adicionais de comunicação, investigação e reformulação dos materiais."
+            },
+            {
+              "type": "text",
+              "text": "5. ESTRATÉGICO"
+            },
+            {
+              "type": "text",
+              "text": "A empresa necessita de reconsiderar o posicionamento e a preparação do lançamento."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 38,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Aplicação do Design Thinking à crise"
+            },
+            {
+              "type": "text",
+              "text": "Considero que a melhor forma de compreender este problema seria voltar a aplicar o Design Thinking antes de tomar decisões precipitadas.\nResponder à crise sem compreender primeiro as preocupações reais do público e do parceiro poderia agravar o problema.\nA iteração permitiria modificar novamente a comunicação caso os testes demonstrassem que a interpretação negativa permanecia."
+            },
+            {
+              "type": "text",
+              "text": "Perante a crise, considero prioritário compreender as preocupações do público antes de tomar decisões."
+            },
+            {
+              "type": "text",
+              "text": "EMPATIZAR"
+            },
+            {
+              "type": "text",
+              "text": "Ouvir as pessoas que criticaram a aplicação, entrevistar potenciais utilizadores locais e conversar com o parceiro sobre os motivos da suspensão."
+            },
+            {
+              "type": "text",
+              "text": "DEFINIR"
+            },
+            {
+              "type": "text",
+              "text": "Analisar se a reação negativa resulta da mensagem publicitária, do nome da aplicação, das funcionalidades, dos exemplos de utilização ou da sua combinação."
+            },
+            {
+              "type": "text",
+              "text": "IDEALIZAR"
+            },
+            {
+              "type": "text",
+              "text": "Explorar alternativas de posicionamento, comunicação e apresentação da aplicação, mantendo o objetivo de segurança e autonomia."
+            },
+            {
+              "type": "text",
+              "text": "PROTOTIPAR"
+            },
+            {
+              "type": "text",
+              "text": "Criar novas versões dos materiais de lançamento, exemplos de utilização e propostas de comunicação."
+            },
+            {
+              "type": "text",
+              "text": "TESTAR"
+            },
+            {
+              "type": "text",
+              "text": "Apresentar as alternativas a potenciais utilizadores e avaliar a compreensão da proposta de valor, a confiança e a adequação cultural."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 39,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Avaliação de alternativas estratégicas"
+            },
+            {
+              "type": "text",
+              "text": "ALTERNATIVA A — Manter o lançamento sem alterações."
+            },
+            {
+              "type": "text",
+              "text": "Vantagens: Preserva o calendário, evita custos imediatos de reformulação e mantém a estratégia inicialmente planeada.\nDesvantagens: Ignora as críticas, pode agravar a crise de reputação e dificultar a recuperação da relação com o parceiro."
+            },
+            {
+              "type": "text",
+              "text": "ALTERNATIVA B — Reposicionar a aplicação."
+            },
+            {
+              "type": "text",
+              "text": "Vantagens: Permite preservar a funcionalidade central e clarificar a finalidade de segurança. Pode melhorar a compreensão da proposta de valor.\nDesvantagens: Exige reformulação dos materiais, novos testes e investimento em comunicação."
+            },
+            {
+              "type": "text",
+              "text": "ALTERNATIVA C — Alterar profundamente o serviço."
+            },
+            {
+              "type": "text",
+              "text": "Vantagens: Poderia reduzir a associação entre chamadas simuladas e desonestidade.\nDesvantagens: Poderia eliminar uma funcionalidade central e afastar a aplicação da necessidade originalmente explorada."
+            },
+            {
+              "type": "text",
+              "text": "ALTERNATIVA D — Adiar temporariamente o lançamento."
+            },
+            {
+              "type": "text",
+              "text": "Vantagens: Permite investigar a crise, validar alternativas e recuperar confiança.\nDesvantagens: Atrasa a entrada no mercado e pode aumentar os custos."
+            },
+            {
+              "type": "text",
+              "text": "A MINHA AVALIAÇÃO ESTRATÉGICA"
+            },
+            {
+              "type": "text",
+              "text": "A alternativa B, combinada com um eventual adiamento limitado da alternativa D, oferece uma possibilidade de adaptação sem abandonar a identidade central da AlibiJá. Não criaria uma nova aplicação apenas para responder às críticas, mas também não ignoraria um problema de interpretação que pode comprometer o lançamento."
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "11",
+      "title": "Curveball: decisão e adaptação",
+      "sourceSlides": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "sections": [
+        {
+          "sourceSlide": 40,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Decisão e preservação da identidade da marca"
+            },
+            {
+              "type": "text",
+              "text": "A decisão que tomaria seria reposicionar a AlibiJá como uma ferramenta de autonomia, segurança e saída discreta de situações desconfortáveis.\nManteria a funcionalidade central das chamadas simuladas, mas alteraria a forma como esta é apresentada ao público.\nA comunicação não deveria incentivar a utilização da aplicação para manipular relações pessoais, inventar desculpas por conveniência ou promover comportamentos desonestos. Deveria apresentar situações em que uma pessoa pode necessitar de uma alternativa discreta para abandonar um contexto desconfortável.\nConsidero que esta reformulação permite preservar a identidade do negócio, enquanto responde às preocupações manifestadas pelo público."
+            },
+            {
+              "type": "text",
+              "text": "SÍNTESE DA DECISÃO"
+            },
+            {
+              "type": "text",
+              "text": "Reposicionar, testar e lançar apenas quando existirem condições adequadas."
+            },
+            {
+              "type": "text",
+              "text": "SALVAGUARDAS E RIGOR NA EXECUÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "• Flexibilidade de calendário: estaria disponível para adiar temporariamente o lançamento caso os testes demonstrassem que a nova comunicação ainda não era suficientemente clara.\n• Prioridade à confiança: avançar apenas para cumprir uma data poderia comprometer a confiança necessária ao desenvolvimento do projeto.\n• Responsabilidade tecnológica: não anunciaria a funcionalidade SOS como resposta imediata à crise, uma vez que a sua implementação continua sujeita a validação.\n• Coerência: o objetivo seria corrigir a interpretação da proposta de valor sem fazer promessas que a aplicação ainda não consegue cumprir."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 41,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Reposicionamento e comunicação"
+            },
+            {
+              "type": "text",
+              "text": "NOVA MENSAGEM DE POSICIONAMENTO PROPOSTA"
+            },
+            {
+              "type": "text",
+              "text": "«A AlibiJá ajuda pessoas a recuperar autonomia e encontrar uma forma discreta de sair de situações em que não se sintam confortáveis ou seguras.»"
+            },
+            {
+              "type": "text",
+              "text": "O novo posicionamento procuraria distinguir a finalidade do serviço de uma interpretação associada à promoção de comportamentos desonestos.\nA comunicação deveria utilizar uma linguagem responsável e exemplos centrados na autonomia pessoal.\nA identidade que pretendo preservar consiste em disponibilizar uma ferramenta acessível que permita ao utilizador recuperar algum controlo sobre uma situação desconfortável.\nNão preservaria mensagens ou materiais promocionais que incentivassem interpretações incompatíveis com a finalidade do projeto. Esta alteração representa uma adaptação estratégica, e não uma substituição da identidade do negócio."
+            },
+            {
+              "type": "text",
+              "text": "O QUE PRESERVARIA (NÚCLEO DA IDENTIDADE)"
+            },
+            {
+              "type": "text",
+              "text": "• A finalidade de segurança.\n• A autonomia pessoal.\n• A funcionalidade de chamadas simuladas.\n• A discrição.\n• A intenção de acesso gratuito."
+            },
+            {
+              "type": "text",
+              "text": "O QUE ADAPTARIA (EXPRESSÃO NO MERCADO)"
+            },
+            {
+              "type": "text",
+              "text": "• A mensagem publicitária e os exemplos apresentados.\n• A comunicação nas redes sociais.\n• A explicação das funcionalidades e dos seus limites.\n• A estratégia de lançamento e a comunicação com parceiros locais."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 42,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Plano operacional de 14 dias"
+            },
+            {
+              "type": "text",
+              "text": "DIAS 1–2 — COMPREENDER E RESPONDER"
+            },
+            {
+              "type": "text",
+              "text": "Analisar os principais comentários e críticas, suspender os materiais promocionais potencialmente problemáticos, reconhecer as preocupações do público e contactar o potencial parceiro local."
+            },
+            {
+              "type": "text",
+              "text": "DIAS 3–5 — INVESTIGAR"
+            },
+            {
+              "type": "text",
+              "text": "Realizar entrevistas exploratórias com pessoas do mercado internacional, identificar as principais razões da interpretação negativa e compreender as diferenças culturais relevantes."
+            },
+            {
+              "type": "text",
+              "text": "DIAS 6–8 — REFORMULAR"
+            },
+            {
+              "type": "text",
+              "text": "Desenvolver uma nova proposta de comunicação, criar materiais promocionais alternativos e melhorar a explicação da finalidade e dos limites da aplicação."
+            },
+            {
+              "type": "text",
+              "text": "DIAS 9–12 — TESTAR"
+            },
+            {
+              "type": "text",
+              "text": "Apresentar a comunicação reformulada a potenciais utilizadores locais. Avaliar se compreendem a finalidade de segurança, autonomia e discrição. Partilhar a estratégia revista com o potencial parceiro."
+            },
+            {
+              "type": "text",
+              "text": "DIAS 13–14 — DECIDIR"
+            },
+            {
+              "type": "text",
+              "text": "Avaliar os resultados dos testes, a preparação operacional e a possibilidade de retomar a colaboração. Se a nova proposta for compreendida e os requisitos essenciais estiverem assegurados, ponderar avançar. Caso contrário, adiar o lançamento."
+            },
+            {
+              "type": "text",
+              "text": "«O cumprimento do calendário não deve ser mais importante do que a confiança e a responsabilidade perante os utilizadores.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 43,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Proposta hipotética de comunicado público"
+            },
+            {
+              "type": "text",
+              "text": "PROPOSTA HIPOTÉTICA DE COMUNICADO PÚBLICO"
+            },
+            {
+              "type": "text",
+              "text": "«A AlibiJá nasceu com o objetivo de apoiar a autonomia das pessoas em situações desconfortáveis.\nReconhecemos que a nossa comunicação pode ter gerado uma interpretação diferente da finalidade do serviço.\nEstamos a ouvir as preocupações manifestadas e a rever a forma como apresentamos a solução, de modo a tornar a nossa proposta de valor mais clara e responsável.\nO nosso compromisso é desenvolver uma ferramenta acessível que respeite a autonomia, a segurança e a privacidade dos utilizadores.»"
+            },
+            {
+              "type": "text",
+              "text": "REFLEXÃO SOBRE A POSTURA DE COMUNICAÇÃO"
+            },
+            {
+              "type": "text",
+              "text": "• Reconhecimento sem defensividade: considero que a resposta pública deveria reconhecer as preocupações manifestadas sem atacar os consumidores nem tentar desvalorizar as críticas.\n• Escuta ativa: a empresa deveria demonstrar disponibilidade para ouvir, compreender e melhorar.\n• Prudência nas promessas: também procuraria evitar promessas exageradas ou mensagens defensivas.\n• Coerência entre palavras e ações: a comunicação de crise deveria ser acompanhada por ações concretas de investigação, reformulação e teste.\nUma declaração pública, por si só, não resolve um problema de confiança."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 44,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Gestão da relação com o parceiro local"
+            },
+            {
+              "type": "text",
+              "text": "A suspensão da colaboração por parte de um potencial parceiro local representa um sinal importante de que a proposta de valor pode não estar a ser compreendida da forma pretendida.\nA minha primeira decisão seria contactar o parceiro para compreender as suas preocupações. Não assumiria automaticamente que a colaboração estava definitivamente perdida.\nApresentaria a finalidade original da AlibiJá, reconheceria os problemas de interpretação e explicaria as alterações que pretendemos realizar.\nPartilharia também os resultados dos novos testes, caso fossem positivos, demonstrando que a reformulação foi fundamentada na investigação.\nO objetivo seria reconstruir a confiança através de transparência, e não exercer pressão para recuperar imediatamente a parceria."
+            },
+            {
+              "type": "text",
+              "text": "CENÁRIO ALTERNATIVO & RIGOR DOCUMENTAL"
+            },
+            {
+              "type": "text",
+              "text": "Caso o parceiro decidisse manter a suspensão, procuraria compreender essa decisão e estudar outras possibilidades de colaboração.\nNo entanto, não apresentaria um novo parceiro como confirmado sem existir um acordo efetivo."
+            },
+            {
+              "type": "text",
+              "text": "POR QUE IMPORTAM OS PARCEIROS LOCAIS?"
+            },
+            {
+              "type": "text",
+              "text": "A existência de parceiros locais pode ser especialmente importante na internacionalização, porque permite compreender melhor o mercado, as diferenças culturais e as expectativas dos consumidores."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 45,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Recursos, fundamentação e indicadores"
+            },
+            {
+              "type": "text",
+              "text": "Uma crise de reputação pode obrigar uma empresa a rever o seu investimento inicial, os custos de comunicação e as previsões de adesão.\nNo caso da AlibiJá, a necessidade de desenvolver novos materiais, realizar entrevistas adicionais e testar o posicionamento poderia aumentar os custos de preparação do lançamento.\nPor essa razão, procuraria identificar as despesas essenciais e suspender temporariamente aquelas que poderiam ampliar a divulgação de uma mensagem ainda não validada.\nTambém reveria as previsões de utilização e eventuais receitas institucionais, considerando que o parceiro local suspendeu a colaboração. Não assumiria que o contrato ou financiamento potencial se encontra garantido.\nA minha decisão fundamenta-se na abordagem centrada no utilizador do Design Thinking, na necessidade de adaptação cultural, na importância da confiança e na distinção entre proposta de valor e comunicação, considerando também o princípio da sustentabilidade financeira (Business Model Canvas e Lean Canvas)."
+            },
+            {
+              "type": "text",
+              "text": "INDICADORES DE DECISÃO PARA A RETOMA"
+            },
+            {
+              "type": "text",
+              "text": "01. Compreensão da proposta de valor pelos utilizadores locais."
+            },
+            {
+              "type": "text",
+              "text": "02. Confiança manifestada nos testes da nova comunicação."
+            },
+            {
+              "type": "text",
+              "text": "03. Persistência ou redução da interpretação negativa."
+            },
+            {
+              "type": "text",
+              "text": "04. Custos adicionais de reformulação e testes."
+            },
+            {
+              "type": "text",
+              "text": "05. Preparação técnica do serviço."
+            },
+            {
+              "type": "text",
+              "text": "06. Interesse efetivo de potenciais parceiros."
+            },
+            {
+              "type": "text",
+              "text": "07. Cobertura financeira do funcionamento."
+            },
+            {
+              "type": "text",
+              "text": "Nota de rigor: não são atribuídos valores numéricos ou percentagens sem dados recolhidos."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 46,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Síntese da resposta individual"
+            },
+            {
+              "type": "text",
+              "text": "Este cenário permitiu-me compreender que internacionalizar uma solução não significa apenas conseguir introduzi-la num novo mercado. Significa também possuir capacidade de resposta perante mudanças, interpretações inesperadas e dificuldades que podem afetar a estratégia inicialmente definida.\nA Curveball levou-me a relacionar várias aprendizagens da unidade curricular: empatia para compreender as críticas, definição do verdadeiro problema, ideação de alternativas, prototipagem e teste de nova comunicação, análise cultural e avaliação de recursos no modelo de negócio.\nA minha proposta final não consiste em abandonar a AlibiJá, mas em preservar a sua finalidade de segurança e adaptar a forma como é apresentada e introduzida no mercado.\nConsidero que a capacidade de reconhecer um problema e mudar de direção constitui uma competência fundamental nos negócios internacionais."
+            },
+            {
+              "type": "text",
+              "text": "«Adaptar não significa desistir da identidade. Significa encontrar uma nova forma de a preservar.»"
+            },
+            {
+              "type": "text",
+              "text": "Depois da tempestade — Clareza renovada sobre a proposta de valor e o mercado."
+            },
+            {
+              "type": "text",
+              "text": "ARTICULAÇÃO DE CONCEITOS DA UC NA CURVEBALL"
+            },
+            {
+              "type": "text",
+              "text": "• Empatia & Definição: ouvir críticas antes de reagir e isolar a causa da má interpretação.\n• Ideação, Prototipagem & Teste: reformular mensagens e validá-las localmente.\n• Cultura & Modelo de Negócio: alinhar posicionamento, parcerias e sustentabilidade."
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "12",
+      "title": "Reflexão e evolução pessoal",
+      "sourceSlides": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "sections": [
+        {
+          "sourceSlide": 47,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Crescimento pessoal e profissional"
+            },
+            {
+              "type": "text",
+              "text": "Ao refletir sobre o meu percurso nesta unidade curricular, reconheço que uma das aprendizagens mais importantes foi compreender a relação entre criatividade e responsabilidade.\nSempre me identifiquei com a possibilidade de pensar de forma diferente e desenvolver ideias originais. Contudo, o projeto AlibiJá permitiu-me perceber que uma boa ideia necessita de investigação, capacidade de execução e validação.\nO meu papel como entrevistadora ajudou-me a compreender a importância de ouvir pessoas reais e de não assumir que conheço todas as suas necessidades.\nA proposta do modo SOS permitiu-me explorar a criatividade, mas também perceber que uma funcionalidade relacionada com a segurança exige uma avaliação responsável.\nAs dificuldades de colaboração mostraram-me a necessidade de desenvolver competências de comunicação, gestão de conflitos e organização.\nO feedback sobre o protótipo reforçou a importância de tornar ideias concretas e aceitar opiniões externas. Finalmente, a Curveball permitiu-me compreender como as diferenças culturais e as alterações inesperadas podem obrigar uma empresa a rever as suas decisões.\nConsidero que estas aprendizagens são relevantes não apenas para este projeto, mas também para a minha evolução profissional."
+            },
+            {
+              "type": "text",
+              "text": "CRIATIVIDADE COM RIGOR"
+            },
+            {
+              "type": "text",
+              "text": "Unir pensamento original a evidências, validação e responsabilidade ética."
+            },
+            {
+              "type": "text",
+              "text": "ESCUTA ATIVA DO UTILIZADOR"
+            },
+            {
+              "type": "text",
+              "text": "Substituir suposições internas por contacto direto com potenciais utilizadoras."
+            },
+            {
+              "type": "text",
+              "text": "COLABORAÇÃO E GESTÃO"
+            },
+            {
+              "type": "text",
+              "text": "Comunicar, gerir divergências e estruturar responsabilidades em equipa."
+            },
+            {
+              "type": "text",
+              "text": "ADAPTABILIDADE INTERNACIONAL"
+            },
+            {
+              "type": "text",
+              "text": "Rever posicionamento e estratégia perante choques culturais ou reputacionais."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 48,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Análise retrospetiva: o que faria diferente"
+            },
+            {
+              "type": "text",
+              "text": "Se voltasse a desenvolver este projeto, procuraria melhorar alguns aspetos do meu percurso.\nEm primeiro lugar, organizaria de forma mais clara as responsabilidades dentro do grupo. Criaria um registo das tarefas, dos responsáveis e das principais decisões, permitindo acompanhar melhor a evolução do trabalho.\nEm segundo lugar, procuraria estruturar melhor a investigação através das entrevistas. Utilizaria perguntas mais abertas, registaria as respostas de forma sistemática e procuraria incluir pessoas com perfis mais diversificados.\nTambém distinguiria desde o início as hipóteses das funcionalidades efetivamente validadas. No caso do modo SOS, procuraria compreender antecipadamente as condições técnicas, jurídicas e operacionais necessárias.\nRelativamente à internacionalização, desenvolveria uma comparação estruturada de mercados antes de assumir uma estratégia de disponibilidade mundial. Por fim, procuraria validar o modelo de financiamento em paralelo com o desenvolvimento da aplicação.\nAcredito que estas alterações permitiriam tomar decisões mais fundamentadas e melhorar a organização do projeto."
+            },
+            {
+              "type": "text",
+              "text": "1. Governação do grupo"
+            },
+            {
+              "type": "text",
+              "text": "Registo claro de tarefas, responsáveis e decisões desde o início."
+            },
+            {
+              "type": "text",
+              "text": "2. Rigor nas entrevistas"
+            },
+            {
+              "type": "text",
+              "text": "Perguntas mais abertas, registo sistemático e perfis mais diversificados."
+            },
+            {
+              "type": "text",
+              "text": "3. Separação hipótese vs. validação"
+            },
+            {
+              "type": "text",
+              "text": "Avaliar antecipadamente viabilidade técnica e jurídica (ex.: modo SOS)."
+            },
+            {
+              "type": "text",
+              "text": "4. Seleção estruturada de mercados"
+            },
+            {
+              "type": "text",
+              "text": "Comparar critérios objetivos antes de assumir presença global."
+            },
+            {
+              "type": "text",
+              "text": "5. Financiamento em paralelo"
+            },
+            {
+              "type": "text",
+              "text": "Testar a viabilidade institucional enquanto o produto evolui."
+            },
+            {
+              "type": "text",
+              "text": "«Reconhecer aquilo que faria diferente não desvaloriza o trabalho — comprova que aprendi.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 49,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Memórias das entrevistas"
+            },
+            {
+              "type": "text",
+              "text": "Um dos momentos que mais me marcou durante o percurso foi a realização das entrevistas com a Zânia, sobretudo o episódio de que me recordo como o das senhoras dos iPhones.\nFoi um momento muito engraçado e acabou por ficar na minha memória.\nConsidero importante incluir esta experiência porque um percurso académico não é constituído apenas por avaliações e resultados. Também é feito de pessoas, momentos inesperados, conversas e experiências partilhadas.\nA realização das entrevistas permitiu-me desenvolver competências e, ao mesmo tempo, viver alguns dos momentos mais divertidos deste projeto.\nPor isso, esta memória representa uma dimensão pessoal do meu Diário de Bordo. Não é apenas uma evidência de trabalho académico, mas também uma recordação de uma experiência que gostei de viver."
+            },
+            {
+              "type": "text",
+              "text": "«Algumas aprendizagens ficam nos apontamentos. Outras ficam simplesmente na memória.»"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 50,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Competências e objetivos futuros"
+            },
+            {
+              "type": "text",
+              "text": "Esta unidade curricular permitiu-me desenvolver competências que considero importantes para futuros projetos académicos e profissionais.\nAprendi a fazer entrevistas, a valorizar as opiniões dos consumidores e a compreender a importância de relacionar uma solução com uma necessidade concreta.\nDesenvolvi também a minha capacidade de contribuir criativamente para um projeto coletivo. A experiência de trabalho em equipa mostrou-me a necessidade de melhorar a organização e a gestão de conflitos.\nA análise dos modelos de negócio permitiu-me compreender que uma ideia necessita de sustentabilidade financeira. A internacionalização demonstrou-me a importância de compreender diferenças culturais e condições específicas de cada mercado. A Curveball reforçou a necessidade de saber adaptar decisões perante acontecimentos inesperados.\nNo futuro, quero continuar a desenvolver competências de investigação, comunicação, pensamento crítico, gestão de projetos e análise de mercados. Considero que criatividade e pensamento crítico se complementam: quero continuar a ter ideias diferentes, mas também aprender a questioná-las, fundamentá-las e reconhecer quando precisam de mudar."
+            },
+            {
+              "type": "heading",
+              "text": "Síntese de competências desenvolvidas"
+            },
+            {
+              "type": "text",
+              "text": "Investigação e análise de evidências; empatia e comunicação; criatividade aplicada; trabalho em equipa; gestão de projetos e do tempo; análise de mercados; sustentabilidade financeira; adaptação estratégica."
+            }
+          ]
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "13",
+      "title": "Arquivo, referências e conclusão",
+      "sourceSlides": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "sections": [
+        {
+          "sourceSlide": 51,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Memórias em imagem"
+            },
+            {
+              "type": "text",
+              "text": "Estas fotografias representam diferentes momentos do meu percurso académico. Cada uma contribui para recordar uma experiência, uma aprendizagem ou uma etapa do desenvolvimento do projeto."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 52,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Registos complementares"
+            },
+            {
+              "type": "text",
+              "text": "O arquivo reúne registos pessoais e de aula distribuídos pelos capítulos anteriores. As legendas identificam apenas o contexto confirmado."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 53,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Arquivo de evidências"
+            },
+            {
+              "type": "text",
+              "text": "Arquivo de evidências primárias e registos académicos, sujeito à autorização dos intervenientes identificáveis."
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 01"
+            },
+            {
+              "type": "text",
+              "text": "Guião das entrevistas • Data de registo: 19/11/2026, 15h01"
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 02"
+            },
+            {
+              "type": "text",
+              "text": "Proposta individual de modo SOS • Data de registo: 19/11/2026, 16h05"
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 03"
+            },
+            {
+              "type": "text",
+              "text": "Registos fotográficos das entrevistas — não disponibilizados como evidência identificada."
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 04"
+            },
+            {
+              "type": "text",
+              "text": "Áudios originais das entrevistas — mencionados no diário, mas não anexados."
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 05"
+            },
+            {
+              "type": "text",
+              "text": "Demonstração em vídeo do protótipo da AlibiJá — trabalho de grupo, capítulo 06."
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 06"
+            },
+            {
+              "type": "text",
+              "text": "Registos fotográficos do trabalho de grupo • Sessões em aula"
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 07"
+            },
+            {
+              "type": "text",
+              "text": "Apontamentos das aulas — não anexados como documentos autónomos."
+            },
+            {
+              "type": "text",
+              "text": "DOCUMENTO 08"
+            },
+            {
+              "type": "text",
+              "text": "Cenário Internationalisation Curveball • Data de atribuição: 08/12/2026"
+            },
+            {
+              "type": "text",
+              "text": "Nota de ética e privacidade: os registos são identificados segundo a sua origem. A sua disponibilização a terceiros depende da autorização dos intervenientes identificáveis."
+            },
+            {
+              "type": "text",
+              "text": "O guião de dez perguntas encontra-se transcrito no capítulo 04; a proposta individual de modo SOS é descrita no capítulo 05; o vídeo do protótipo está no capítulo 06; os registos de aula estão no capítulo 07; o cenário individual da Curveball está no capítulo 10. As gravações originais das entrevistas e os documentos autónomos não disponibilizados não são apresentados como anexos existentes."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 54,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Referências bibliográficas e fontes primárias"
+            },
+            {
+              "type": "text",
+              "text": "REFERÊNCIAS DA UNIDADE CURRICULAR (FORMATO APA 7)"
+            },
+            {
+              "type": "text",
+              "text": "Silva, M. (2026). Laboratório de Internacionalização: Aula 1 — Introdução à unidade curricular [Diapositivos]. IPAM.\nSilva, M. (s.d.). Design Thinking [Diapositivos, Aula 2]. IPAM.\nSilva, M. (s.d.). Relatório: Revisão de literatura [Diapositivos, Aula 3]. IPAM.\nSilva, M. (s.d.). Design Thinking: Empatia [Diapositivos, Aula 4]. IPAM.\nSilva, M. (s.d.). Design Thinking: Prototipagem [Diapositivos, Aula 10]. IPAM.\nSilva, M. (s.d.). Business Model Canvas vs. Lean Canvas [Diapositivos, Aula 13]. IPAM.\nIPAM. (2026). Diário de Bordo 2026/2027: Laboratório de Internacionalização [Guião de trabalho individual].\nIPAM. (2026). Internationalisation Curveball [Desafio académico atribuído em aula]."
+            },
+            {
+              "type": "text",
+              "text": "FONTES PRIMÁRIAS E EVIDÊNCIAS DO PERCURSO"
+            },
+            {
+              "type": "text",
+              "text": "• Guião de entrevista da AlibiJá, registado em 19 de novembro de 2026.\n• Proposta individual de modo SOS, registada em 19 de novembro de 2026.\n• Registos pessoais da estudante ao longo do semestre.\n• Entrevistas exploratórias realizadas a alunas do IPAM.\n• Protótipo da AlibiJá desenvolvido pelo grupo.\n• Fotografias do arquivo pessoal e académico."
+            },
+            {
+              "type": "text",
+              "text": "Nota metodológica: as referências identificam os materiais da unidade curricular e as fontes primárias utilizadas; não foram acrescentadas fontes que não constem do trabalho ou dos materiais disponibilizados."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 55,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Créditos e integridade académica"
+            },
+            {
+              "type": "text",
+              "text": "O Gemini foi utilizado pelo grupo para apoiar o desenvolvimento do protótipo da aplicação AlibiJá.\nNota de integridade académica: ferramentas de inteligência artificial não são apresentadas como fontes de dados científicos ou estatísticos."
+            },
+            {
+              "type": "text",
+              "text": "Direção editorial: Paloma Alexandra Jones Manuel. Referência visual do website: HOLMCHROME, https://holmchrome.byholm.co/. Fotografias e vídeos: arquivo pessoal e académico, conforme as legendas. Desenvolvimento do website com apoio do Google AI Studio."
+            }
+          ]
+        },
+        {
+          "sourceSlide": 56,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Conclusão"
+            },
+            {
+              "type": "text",
+              "text": "O encerramento da unidade curricular não representa o fim da minha aprendizagem. As ideias desenvolvidas, as dificuldades enfrentadas e as experiências do semestre permitiram-me compreender melhor o contexto dos negócios internacionais.\nAprendi que criar uma solução exige mais do que criatividade. Exige investigação, empatia, capacidade de comunicação, responsabilidade e disponibilidade para aceitar que nem sempre teremos razão.\nCompreendi também que os imprevistos não representam necessariamente o fim de um projeto. Podem constituir oportunidades para questionar decisões, compreender novas perspetivas e encontrar melhores caminhos.\nO meu objetivo é continuar a desenvolver estas competências e aplicá-las em futuros projetos académicos e profissionais. Este percurso permitiu-me compreender que a capacidade de rever uma decisão perante novas evidências é tão importante como a própria definição da estratégia inicial."
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel\nIPAM — dezembro de 2026"
+            }
+          ]
+        },
+        {
+          "sourceSlide": 57,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "EM PROCESSO"
+            },
+            {
+              "type": "text",
+              "text": "Paloma Alexandra Jones Manuel · N.º 2251145 · D02 · IPAM · 2026/2027"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.21.56.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.21.56.jpeg",
+          "type": "image",
+          "caption": "Momentos informais com colegas na aula",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Image-2026-12-08-at-16.21.57.jpeg",
+          "originalFile": "WhatsApp Image 2026-12-08 at 16.21.57.jpeg",
+          "type": "image",
+          "caption": "Momentos informais com colegas na aula",
+          "role": "gallery",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "media/WhatsApp-Video-2026-12-08-at-16.21.55.mp4",
+          "originalFile": "WhatsApp Video 2026-12-08 at 16.21.55.mp4",
+          "type": "video",
+          "caption": "Momentos informais com colegas na aula",
+          "role": "gallery",
+          "width": 576,
+          "height": 1024
+        }
+      ]
+    }
+  ],
+  "language": "pt-PT"
+}

@@ -1,0 +1,4 @@
+﻿Cenário;Contratos;Receitas (€);Custos operacionais (€);Resultado operacional (€);Investimento inicial (€);Saldo após investimento (€)
+Prudente;8;20000;27654;-7654;12000;-19654
+Base;12;30000;27654;2346;12000;-9654
+Favorável;16;40000;27654;12346;12000;346

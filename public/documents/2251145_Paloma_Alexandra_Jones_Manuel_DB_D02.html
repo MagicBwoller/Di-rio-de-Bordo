@@ -1,0 +1,2806 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EM PROCESSO. — Diário de Bordo · Paloma Alexandra Jones Manuel (2251145)</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 20mm 17mm 20mm 17mm;
+      @top-left {
+        content: "EM PROCESSO / DIÁRIO DE BORDO";
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 7.2pt;
+        letter-spacing: 0.14em;
+        color: #6B6B6B;
+      }
+      @top-right {
+        content: "IPAM · 2026/2027";
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 7.2pt;
+        letter-spacing: 0.12em;
+        color: #6B6B6B;
+      }
+      @bottom-left {
+        content: "Paloma Alexandra Jones Manuel · 2251145";
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 7.2pt;
+        color: #6B6B6B;
+      }
+      @bottom-center {
+        content: counter(page);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 8.2pt;
+        color: #222222;
+      }
+      @bottom-right {
+        content: "Turma D02";
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 7.2pt;
+        color: #6B6B6B;
+      }
+    }
+
+    @page :first {
+      margin: 0;
+      @top-left { content: none; }
+      @top-right { content: none; }
+      @bottom-left { content: none; }
+      @bottom-center { content: none; }
+      @bottom-right { content: none; }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #FFFFFF;
+      color: #151515;
+      font-family: "Helvetica Neue", Helvetica, "Liberation Sans", Arial, sans-serif;
+      font-size: 9.7pt;
+      line-height: 1.58;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    
+    body {
+      background: #F4F3F0;
+      padding: 28px 16px 64px;
+    }
+    .doc-shell {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      box-shadow: 0 10px 42px rgba(0, 0, 0, 0.08);
+      border: 1px solid #E5E3DE;
+    }
+    .html-edition-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 24px;
+      background: #141414;
+      color: #F2F2F2;
+      font-size: 8.5pt;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .html-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .motion-toggle-btn {
+      background: transparent;
+      color: #F2F2F2;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 4px 10px;
+      font-size: 8pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .motion-toggle-btn[aria-pressed="true"] {
+      border-color: #D9C6A0;
+      color: #D9C6A0;
+    }
+    .html-edition-bar a {
+      color: #D9C6A0;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(217, 198, 160, 0.45);
+      padding-bottom: 1px;
+    }
+    .cover-page {
+      min-height: 760px;
+      padding: 64px 56px !important;
+      border-bottom: 1px solid #262626;
+    }
+    .toc-page, .chapter {
+      padding: 40px 56px;
+      border-bottom: 1px solid #ECECEC;
+    }
+    
+
+    /* ===== DARK MATTE EDITORIAL COVER PAGE (#29) ===== */
+    .cover-page {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #0E0E0E;
+      color: #F3F3F3;
+    }
+
+    .cover-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #2A2A2A;
+      padding-bottom: 12px;
+      font-size: 8.2pt;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #9A9A9A;
+    }
+
+    .cover-center {
+      margin: auto 0;
+      padding: 20px 0;
+    }
+
+    .film-swatches {
+      display: grid;
+      grid-template-columns: repeat(13, 1fr);
+      gap: 4px;
+      margin-bottom: 30px;
+      max-width: 410px;
+    }
+
+    .film-swatches .swatch {
+      display: block;
+      height: 10px;
+    }
+
+    .cover-title {
+      margin: 0;
+      font-size: 40pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      color: #F7F7F7;
+    }
+
+    .cover-subtitle {
+      margin: 14px 0 0;
+      max-width: 38ch;
+      font-size: 13.5pt;
+      font-weight: 400;
+      line-height: 1.48;
+      color: #C9C9C9;
+    }
+
+    .cover-edition-note {
+      margin-top: 22px;
+      font-size: 8.2pt;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8E8E8E;
+    }
+
+    .cover-meta {
+      border-top: 1px solid #303030;
+      padding-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      font-size: 9pt;
+      line-height: 1.65;
+      color: #B8B8B8;
+    }
+
+    .cover-meta strong {
+      display: block;
+      font-size: 10.5pt;
+      color: #F5F5F5;
+      margin-bottom: 2px;
+    }
+
+    .cover-meta-right {
+      text-align: right;
+    }
+
+    /* ===== TABLE OF CONTENTS ===== */
+    .toc-header {
+      border-bottom: 1px solid #D8D8D8;
+      padding-bottom: 11px;
+      margin-bottom: 18px;
+    }
+
+    .toc-header .eyebrow {
+      font-size: 7.8pt;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #6E6E6E;
+      margin: 0 0 6px;
+    }
+
+    .toc-header h1 {
+      margin: 0;
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #111111;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+    }
+
+    .toc-table td {
+      padding: 7px 4px;
+      border-bottom: 1px solid #ECECEC;
+      vertical-align: middle;
+      font-size: 9.6pt;
+    }
+
+    .toc-swatch-cell {
+      width: 18px;
+      padding-left: 0 !important;
+    }
+
+    .toc-swatch {
+      width: 9px;
+      height: 9px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .toc-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #555555;
+      width: 28px;
+    }
+
+    .toc-title {
+      font-weight: 500;
+      color: #161616;
+    }
+
+    .toc-link {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .toc-link:hover {
+      text-decoration: underline;
+    }
+
+    .toc-pnum {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.8pt;
+      color: #333333;
+      width: 34px;
+      text-align: right;
+      padding-right: 0 !important;
+    }
+
+    .toc-note {
+      margin-top: 20px;
+      padding: 12px 15px;
+      border-left: 2.5px solid #8099B2;
+      background: #F8F8F7;
+      font-size: 8.4pt;
+      line-height: 1.56;
+      color: #444444;
+    }
+
+    /* ===== CHAPTER HEADERS & TYPOGRAPHY ===== */
+    .chapter-header {
+      border-bottom: 1.5px solid var(--accent, #8099B2);
+      padding-bottom: 9px;
+      margin-bottom: 15px;
+    }
+
+    .chapter-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 7.5pt;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #666666;
+      margin-bottom: 5px;
+    }
+
+    .chapter-swatch {
+      width: 9px;
+      height: 9px;
+      display: inline-block;
+    }
+
+    .chapter-header h2 {
+      margin: 0;
+      font-size: 17pt;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.18;
+      color: #0E0E0E;
+    }
+
+    .doc-section {
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      margin: 12px 0 5px;
+      font-size: 11.4pt;
+      font-weight: 700;
+      color: #161616;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    h4.sub-label {
+      margin: 9px 0 3.5px;
+      font-size: 8.1pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 6px;
+      text-align: left;
+      color: #1C1C1C;
+      orphans: 3;
+      widows: 3;
+    }
+
+    p.bullet {
+      padding-left: 11px;
+      margin-bottom: 4px;
+    }
+
+    .method-note {
+      font-size: 8.4pt;
+      font-style: italic;
+      color: #525252;
+      margin-bottom: 9px;
+    }
+
+    .acad-quote {
+      margin: 10px 0;
+      padding: 7px 13px;
+      border-left: 2.5px solid #888888;
+      background: #FAFAFA;
+      font-style: italic;
+      color: #242424;
+      break-inside: avoid;
+    }
+
+    .ref-hanging {
+      padding-left: 20px;
+      text-indent: -20px;
+      font-size: 8.8pt;
+      line-height: 1.5;
+      margin-bottom: 6px;
+      word-break: break-word;
+    }
+
+    .ref-note {
+      font-size: 8pt;
+      color: #5B5B5B;
+    }
+
+    /* ===== TABLES (REPEATING HEADERS ACROSS PAGE BREAKS) ===== */
+    .acad-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 13px;
+      font-size: 8.5pt;
+      line-height: 1.44;
+    }
+
+    .acad-table thead {
+      display: table-header-group;
+    }
+
+    .acad-table tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .acad-table thead th {
+      text-align: left;
+      padding: 6px 8px;
+      background: #F4F4F2;
+      border-top: 1.5px solid var(--accent, #222222);
+      border-bottom: 1px solid #C8C8C8;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .acad-table tbody td {
+      padding: 5.5px 8px;
+      border-bottom: 1px solid #E5E5E5;
+      vertical-align: top;
+      color: #1F1F1F;
+    }
+
+    .acad-table .num-col {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .acad-table tbody tr.row-emphasis td {
+      font-weight: 700;
+      background: #F8F8F6;
+      border-top: 1px solid #C8C8C8;
+    }
+
+    .two-col-tables {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+      margin: 8px 0;
+    }
+
+    /* ===== DESIGN THINKING EDITORIAL DIAGRAM (CHAPTER 03) ===== */
+    .dt-diagram {
+      margin: 12px 0 14px;
+      padding: 11px 12px;
+      border: 1px solid #DCDCD7;
+      background: #FAF9F7;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .dt-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 9px;
+      border-bottom: 1px solid #E6E5E0;
+      padding-bottom: 6px;
+    }
+
+    .dt-kicker {
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .dt-legend {
+      font-size: 7pt;
+      color: #5B5B5B;
+    }
+
+    .dot-done, .dot-next {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      vertical-align: middle;
+      margin-right: 3px;
+    }
+
+    .dot-done { background: #8D9F83; }
+    .dot-next { background: #A48CB2; }
+
+    .dt-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+    }
+
+    .dt-card {
+      border: 1px solid #E4E3DF;
+      border-top: 2.5px solid #8099B2;
+      background: #FFFFFF;
+      padding: 7px 7px 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .dt-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+    }
+
+    .dt-title {
+      font-size: 7.6pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #141414;
+      margin: 2px 0 4px;
+    }
+
+    .dt-desc {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin: 0 0 5px;
+      color: #2B2B2B;
+    }
+
+    .dt-app {
+      font-size: 7pt;
+      line-height: 1.38;
+      margin: 0 0 5px;
+      padding-top: 4px;
+      border-top: 1px solid #EFEFED;
+      color: #555555;
+    }
+
+    .dt-status {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 6.4pt;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .dt-status.realizado { color: #566E4C; }
+    .dt-status.proposto { color: #755887; }
+
+    .dt-loop-box {
+      margin-top: 8px;
+      padding: 7px 9px 6px;
+      border: 1px solid #E4E3DF;
+      background: #FFFFFF;
+    }
+
+    .dt-loop-text {
+      margin: 3px 0 0;
+      font-size: 7.8pt;
+      line-height: 1.45;
+      color: #363636;
+    }
+
+    /* ===== BUSINESS MODEL & LEAN CANVAS 9-BLOCK GRID (CHAPTER 08) ===== */
+    .canvas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin: 8px 0 12px;
+    }
+
+    .canvas-cell {
+      border: 1px solid #DFDFDB;
+      border-top: 2px solid var(--accent, #C39CA7);
+      background: #FCFCFB;
+      padding: 7px 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .canvas-label {
+      font-size: 7.2pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .canvas-cell p {
+      margin: 0;
+      font-size: 8pt;
+      line-height: 1.42;
+      color: #222222;
+    }
+
+    /* ===== EQUATION BOXES & CURVEBALL EVOLUTION (CHAPTERS 09 & 11) ===== */
+    .eq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 9px 0 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .eq-box {
+      border: 1px solid #E0DFDB;
+      border-top: 2px solid #9DA782;
+      background: #FAF9F7;
+      padding: 8px 10px;
+    }
+
+    .eq-label {
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .eq-formula {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #141414;
+      margin: 0 0 4px;
+    }
+
+    .eq-note {
+      font-size: 7.6pt;
+      line-height: 1.42;
+      color: #4E4E4E;
+      margin: 0;
+    }
+
+    .evo-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin: 9px 0 10px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .evo-step {
+      border: 1px solid #E2E1DD;
+      border-top: 2px solid var(--accent, #BE8D7D);
+      background: #FAF9F7;
+      padding: 7px 7px 6px;
+    }
+
+    .evo-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 8pt;
+      font-weight: 700;
+    }
+
+    .evo-stage {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #141414;
+      margin: 2px 0 4px;
+    }
+
+    .evo-step p {
+      margin: 0;
+      font-size: 7.3pt;
+      line-height: 1.4;
+      color: #303030;
+    }
+
+    /* ===== ANALYTICAL VISUAL BOARDS (COMPLEMENTARY _DOCUMENTO PNGs) ===== */
+    .board-fig {
+      margin: 11px auto 13px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .board-frame {
+      border: 1px solid #DCDCD8;
+      border-top: 2px solid var(--accent, #8099B2);
+      background: #FAF9F7;
+      padding: 4px;
+      line-height: 0;
+      text-align: center;
+    }
+
+    .board-frame img {
+      display: block;
+      width: 100%;
+      max-height: 92mm;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    /* ===== PHOTOGRAPHS (BALANCED, ZERO SPARSE PAGES, ORIGINAL ASPECT RATIOS) ===== */
+    .photo-fig {
+      margin: 10px auto 12px;
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .fig-frame {
+      display: inline-block;
+      border: 1px solid #DCDCDC;
+      background: #FFFFFF;
+      padding: 3px;
+      line-height: 0;
+    }
+
+    .photo-fig img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .fig-compact img {
+      max-height: 58mm;
+      max-width: 105mm;
+    }
+
+    .fig-medium img {
+      max-height: 66mm;
+      max-width: 112mm;
+    }
+
+    .fig-wide img {
+      max-height: 70mm;
+      max-width: 156mm;
+    }
+
+    .fig-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: end;
+      margin: 10px 0 12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .fig-pair .fig-cell {
+      margin: 0;
+      text-align: center;
+    }
+
+    .fig-pair .fig-cell img {
+      max-height: 54mm;
+      max-width: 100%;
+    }
+
+    figcaption {
+      margin-top: 5px;
+      font-size: 7.9pt;
+      line-height: 1.44;
+      color: #4A4A4A;
+      text-align: left;
+    }
+
+    .fig-num {
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+
+    /* ===== PROPORTIONAL AUDIOVISUAL EVIDENCE PLATES ===== */
+    .sequence-kicker {
+      margin: 11px 0 5px;
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-align: center;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .gif-plate {
+      margin: 10px auto 13px;
+      padding: 9px 11px 8px;
+      border: 1px solid #E2E1DD;
+      border-top: 2px solid var(--accent, #8099B2);
+      background: #FAF9F7;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .gif-plate.standard { max-width: 128mm; }
+    .gif-plate.featured { max-width: 146mm; }
+    .gif-plate.wide { max-width: 156mm; }
+    .gif-plate.compact {
+      margin: 0;
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .gif-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 7px;
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #454545;
+    }
+
+    .gif-dot {
+      width: 6.5px;
+      height: 6.5px;
+      border-radius: 50%;
+      background: var(--accent, #8099B2);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .gif-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .gif-main-frame {
+      display: inline-block;
+      margin: 0 auto;
+      border: 1px solid #D5D5D2;
+      background: #121212;
+      padding: 2px;
+      line-height: 0;
+      text-align: center;
+    }
+
+    .gif-plate.gif-portrait .gif-main-frame img,
+    .gif-plate.gif-landscape .gif-main-frame img {
+      display: block;
+      max-height: 44mm;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .gif-plate.compact .gif-main-frame { align-self: center; }
+    .gif-plate.compact .gif-main-frame img { max-height: 44mm; }
+
+    .gif-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    .strip-cell {
+      position: relative;
+      border: 1px solid #DFDFDC;
+      background: #141414;
+      overflow: hidden;
+      line-height: 0;
+      text-align: center;
+    }
+
+    .gif-portrait .strip-cell img,
+    .gif-landscape .strip-cell img {
+      width: 100%;
+      height: 15mm;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+    }
+
+    .strip-idx {
+      position: absolute;
+      right: 3px;
+      bottom: 3px;
+      padding: 1px 4px;
+      background: rgba(15, 15, 15, 0.78);
+      color: #F5F5F5;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 6.2pt;
+      line-height: 1.2;
+      letter-spacing: 0.08em;
+    }
+
+    .gif-compat-note {
+      display: block;
+      margin-top: 2px;
+      font-size: 7.2pt;
+      color: #666666;
+    }
+
+    .gif-pair, .media-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+      margin: 10px 0 13px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .media-duo .fig-cell {
+      margin: 0;
+      text-align: center;
+    }
+
+    .media-duo .fig-cell img {
+      max-height: 68mm;
+      max-width: 100%;
+    }
+
+    /* ===== CREDITS & COLOPHON ===== */
+    .credits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .credit-box {
+      padding: 9px 12px;
+      border: 1px solid #E3E3E0;
+      background: #FAFAFA;
+      break-inside: avoid;
+    }
+
+    .credit-box p {
+      margin: 0;
+      font-size: 8.7pt;
+    }
+
+    .acad-colophon {
+      margin-top: 20px;
+      padding-top: 12px;
+      border-top: 1.5px solid #1C1C1C;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      break-inside: avoid;
+    }
+
+    .colophon-brand {
+      font-size: 12.5pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #0E0E0E;
+    }
+
+    .colophon-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 8pt;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+  <div class="doc-shell">
+    
+    <div class="html-edition-bar">
+      <span>EM PROCESSO. · EDIÇÃO DIGITAL DE REFERÊNCIA</span>
+      <span class="html-bar-actions">
+        <button type="button" id="toggle-motion-btn" class="motion-toggle-btn" aria-pressed="false">Pausar animações</button>
+        <a href="./2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf" download="2251145_Paloma_Alexandra_Jones_Manuel_DB_D02.pdf">PDF Académico</a>
+      </span>
+    </div>
+
+    <!-- CAPA EDITORIAL ESCURA MATTE -->
+    <section class="cover-page">
+      <div class="cover-top">
+        <span>IPAM / 2026–2027</span>
+        <span>LABORATÓRIO DE INTERNACIONALIZAÇÃO</span>
+      </div>
+
+      <div class="cover-center">
+        <div class="film-swatches" aria-hidden="true"><span class="swatch" style="background:#BC8275" title="Capítulo 01"></span><span class="swatch" style="background:#8D9F83" title="Capítulo 02"></span><span class="swatch" style="background:#8099B2" title="Capítulo 03"></span><span class="swatch" style="background:#C7B177" title="Capítulo 04"></span><span class="swatch" style="background:#A48CB2" title="Capítulo 05"></span><span class="swatch" style="background:#B78A73" title="Capítulo 06"></span><span class="swatch" style="background:#789E98" title="Capítulo 07"></span><span class="swatch" style="background:#C39CA7" title="Capítulo 08"></span><span class="swatch" style="background:#9DA782" title="Capítulo 09"></span><span class="swatch" style="background:#8B94B3" title="Capítulo 10"></span><span class="swatch" style="background:#BE8D7D" title="Capítulo 11"></span><span class="swatch" style="background:#AD9F8B" title="Capítulo 12"></span><span class="swatch" style="background:#B5A5C2" title="Capítulo 13"></span></div>
+        <h1 class="cover-title">EM PROCESSO.</h1>
+        <p class="cover-subtitle">Diário de bordo de uma aprendizagem em internacionalização.</p>
+        <p class="cover-edition-note">Documento académico integral · 13 capítulos · 18 fotografias · 4 quadros visuais · evidências audiovisuais</p>
+      </div>
+
+      <div class="cover-meta">
+        <div>
+          <strong>Paloma Alexandra Jones Manuel</strong>
+          N.º de estudante: 2251145 · Turma D02<br />
+          CTeSP de Gestão de Negócios Internacionais
+        </div>
+        <div class="cover-meta-right">
+          <strong>IPAM — Instituto Português de Administração de Marketing</strong>
+          Docente: Mafalda Silva<br />
+          Ano letivo 2026/2027 · Dezembro de 2026
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍNDICE -->
+    <section class="toc-page">
+      <div class="toc-header">
+        <p class="eyebrow">ESTRUTURA INTEGRAL · 13 CAPÍTULOS</p>
+        <h1>Índice</h1>
+      </div>
+      <table class="toc-table">
+        <tbody>
+          
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#BC8275"></span></td>
+          <td class="toc-id">01</td>
+          <td class="toc-title"><a href="#cap-01" class="toc-link">Apresentação</a></td>
+          <td class="toc-pnum">3</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8D9F83"></span></td>
+          <td class="toc-id">02</td>
+          <td class="toc-title"><a href="#cap-02" class="toc-link">Identidade e expectativas</a></td>
+          <td class="toc-pnum">5</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8099B2"></span></td>
+          <td class="toc-id">03</td>
+          <td class="toc-title"><a href="#cap-03" class="toc-link">A AlibiJá e o Design Thinking</a></td>
+          <td class="toc-pnum">9</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#C7B177"></span></td>
+          <td class="toc-id">04</td>
+          <td class="toc-title"><a href="#cap-04" class="toc-link">Investigação e definição do problema</a></td>
+          <td class="toc-pnum">12</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#A48CB2"></span></td>
+          <td class="toc-id">05</td>
+          <td class="toc-title"><a href="#cap-05" class="toc-link">Ideação e responsabilidade</a></td>
+          <td class="toc-pnum">16</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#B78A73"></span></td>
+          <td class="toc-id">06</td>
+          <td class="toc-title"><a href="#cap-06" class="toc-link">Prototipagem, teste e iteração</a></td>
+          <td class="toc-pnum">18</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#789E98"></span></td>
+          <td class="toc-id">07</td>
+          <td class="toc-title"><a href="#cap-07" class="toc-link">Colaboração e contributo individual</a></td>
+          <td class="toc-pnum">20</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#C39CA7"></span></td>
+          <td class="toc-id">08</td>
+          <td class="toc-title"><a href="#cap-08" class="toc-link">Modelo de negócio e financiamento</a></td>
+          <td class="toc-pnum">23</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#9DA782"></span></td>
+          <td class="toc-id">09</td>
+          <td class="toc-title"><a href="#cap-09" class="toc-link">Internacionalização e viabilidade</a></td>
+          <td class="toc-pnum">25</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#8B94B3"></span></td>
+          <td class="toc-id">10</td>
+          <td class="toc-title"><a href="#cap-10" class="toc-link">Curveball: diagnóstico e alternativas</a></td>
+          <td class="toc-pnum">34</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#BE8D7D"></span></td>
+          <td class="toc-id">11</td>
+          <td class="toc-title"><a href="#cap-11" class="toc-link">Curveball: decisão e adaptação</a></td>
+          <td class="toc-pnum">37</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#AD9F8B"></span></td>
+          <td class="toc-id">12</td>
+          <td class="toc-title"><a href="#cap-12" class="toc-link">Reflexão e evolução pessoal</a></td>
+          <td class="toc-pnum">42</td>
+        </tr>
+      
+
+        <tr>
+          <td class="toc-swatch-cell"><span class="toc-swatch" style="background:#B5A5C2"></span></td>
+          <td class="toc-id">13</td>
+          <td class="toc-title"><a href="#cap-13" class="toc-link">Arquivo, referências e conclusão</a></td>
+          <td class="toc-pnum">45</td>
+        </tr>
+      
+        </tbody>
+      </table>
+      <div class="toc-note">
+        <strong>Nota editorial e metodológica:</strong> este documento PDF reúne o conteúdo académico integral do Diário de Bordo <em>EM PROCESSO.</em>, sincronizado com a versão digital interativa do website. Os registos em vídeo do website são aqui representados de forma estável e proporcional através do fotograma representativo principal e de uma tira sequencial de três fotogramas (assegurando leitura universal em qualquer leitor de PDF), enquanto o protótipo da AlibiJá, a equivalência competitiva, os cenários financeiros e o plano operacional de 14 dias integram quadros visuais de elevada legibilidade. Exclusivamente as fotografias e o registo em vídeo de infância (Capítulos 01 e 02) retratam a autora; os restantes registos documentam colegas, a docente e o contexto letivo.
+      </div>
+    </section>
+
+    <!-- CAPÍTULOS 01 A 13 -->
+    
+        <article id="cap-01" class="chapter" data-chapter-id="01">
+          <header class="chapter-header" style="--accent:#BC8275">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#BC8275"></span>
+              <span>CAPÍTULO 01 DE 13</span>
+            </div>
+            <h2>01 — Apresentação</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Enquadramento do diário</h3>
+<p>No início do semestre, ainda não conhecia o resultado que o projeto viria a assumir. Entre aulas, ideias, entrevistas, discussões e o ritmo quotidiano do semestre, fui descobrindo que aprender não é apenas chegar a uma resposta. É compreender o percurso que nos levou até ela.</p>
+<p>O Laboratório de Internacionalização proporcionou-me a oportunidade de participar no desenvolvimento de um projeto de negócio e de compreender que transformar uma ideia numa solução exige muito mais do que criatividade.</p>
+<p>É necessário investigar, ouvir pessoas, compreender problemas, experimentar soluções, trabalhar em equipa e estar disponível para mudar de direção quando surgem novas informações.</p>
+<p>Neste diário, apresento o meu percurso individual, os meus contributos para a AlibiJá, as dificuldades que enfrentei, os momentos que mais me marcaram e as aprendizagens que pretendo levar para futuros projetos.</p>
+<p>Mais do que apresentar um resultado, quero mostrar o caminho que percorri.</p>
+<blockquote class="acad-quote" style="border-left-color:#BC8275"><p>«O resultado é importante, mas o processo de aprendizagem também.»</p></blockquote>
+<p>Paloma Alexandra Jones Manuel — CTeSP GNI, IPAM (2026/2027)</p></section>
+
+    <figure class="photo-fig fig-compact" style="--accent:#BC8275">
+      <div class="fig-frame">
+        <img src="../assets/aistudio/P3140490_8b0687dc.jpg" alt="Arquivo pessoal da autora — infância em contexto escolar." />
+      </div>
+      <figcaption><span class="fig-num">Figura 1</span> — Arquivo pessoal da autora — infância em contexto escolar.</figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Identificação académica</h3>
+<p>Paloma Alexandra Jones Manuel</p>
+<p>N.º 2251145</p>
+<p>Turma D02</p>
+<p>CTeSP de Gestão de Negócios Internacionais</p>
+<p>IPAM</p>
+<p>Unidade curricular: Laboratório de Internacionalização</p>
+<p>Docente: Mafalda Silva</p>
+<p>Ano letivo: 2026/2027</p>
+<p>Início do semestre: 7 de setembro de 2026</p>
+<p>Projeto de grupo: AlibiJá</p></section>
+<section class="doc-section"><h3>Índice de capítulos</h3>
+<p>Este diário encontra-se organizado em treze capítulos que apresentam o meu percurso individual, o desenvolvimento do projeto AlibiJá, as aprendizagens sobre internacionalização e a reflexão crítica sobre o semestre.</p>
+<p>01 — Apresentação</p>
+<p>02 — Identidade e expectativas</p>
+<p>03 — A AlibiJá e o Design Thinking</p>
+<p>04 — Investigação e definição do problema</p>
+<p>05 — Ideação e responsabilidade</p>
+<p>06 — Prototipagem, teste e iteração</p>
+<p>07 — Colaboração e contributo individual</p>
+<p>08 — Modelo de negócio e financiamento</p>
+<p>09 — Internacionalização e viabilidade</p>
+<p>10 — Curveball: diagnóstico e alternativas</p>
+<p>11 — Curveball: decisão e adaptação</p>
+<p>12 — Reflexão e evolução pessoal</p>
+<p>13 — Arquivo, referências e conclusão</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-02" class="chapter" data-chapter-id="02">
+          <header class="chapter-header" style="--accent:#8D9F83">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#8D9F83"></span>
+              <span>CAPÍTULO 02 DE 13</span>
+            </div>
+            <h2>02 — Identidade e expectativas</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Identidade e percurso pessoal</h3>
+<p>Sou a Paloma Alexandra Jones Manuel, estudante do CTeSP de Gestão de Negócios Internacionais no IPAM.</p>
+<p>Uma das características com que mais me identifico enquanto estudante é a criatividade. Gosto de pensar por mim própria, explorar possibilidades diferentes e encontrar formas menos convencionais de apresentar ideias.</p>
+<p>Acredito que a criatividade não deve limitar-se à aparência de um trabalho. Deve também estar presente na forma como identificamos problemas, questionamos aquilo que já existe e procuramos novas soluções.</p>
+<p>Uma das características que mais gostei de encontrar nesta unidade curricular foi precisamente a liberdade para pensar, criar e desenvolver ideias.</p>
+<p>O projeto AlibiJá permitiu-me explorar essa liberdade e perceber que a criatividade pode ter uma aplicação concreta na resolução de problemas sociais.</p>
+<p>Ao longo deste percurso, fui também confrontada com a necessidade de ouvir opiniões diferentes das minhas e de reconhecer que uma ideia interessante precisa de ser fundamentada, testada e melhorada.</p>
+<blockquote class="acad-quote" style="border-left-color:#8D9F83"><p>«Criativa por natureza. Curiosa por escolha.»</p></blockquote>
+<p>Paloma Alexandra Jones Manuel • IPAM Lisboa</p></section>
+
+    <div class="fig-pair" style="--accent:#8D9F83">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/P3130392.JPG_30fd16b9.jpg" alt="Arquivo pessoal da autora — primeiros registos de infância em jardim de infância." />
+        </div>
+        <figcaption><span class="fig-num">Figura 2</span> — Arquivo pessoal da autora — primeiros registos de infância em jardim de infância.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/P3130432.JPG_0e156dab.jpg" alt="Arquivo pessoal da autora — momento quotidiano no refeitório durante a infância." />
+        </div>
+        <figcaption><span class="fig-num">Figura 3</span> — Arquivo pessoal da autora — momento quotidiano no refeitório durante a infância.</figcaption>
+      </figure>
+    </div>
+  
+
+    <div class="fig-pair" style="--accent:#8D9F83">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/014.JPG_c043842f.jpg" alt="Arquivo pessoal da autora — memória familiar em casa durante a infância." />
+        </div>
+        <figcaption><span class="fig-num">Figura 4</span> — Arquivo pessoal da autora — memória familiar em casa durante a infância.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/034.JPG_84245fef.jpg" alt="Arquivo pessoal da autora — curiosidade infantil diante do computador portátil." />
+        </div>
+        <figcaption><span class="fig-num">Figura 5</span> — Arquivo pessoal da autora — curiosidade infantil diante do computador portátil.</figcaption>
+      </figure>
+    </div>
+  
+
+    <div class="fig-pair" style="--accent:#8D9F83">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/DSCN0085.JPG_fb43e5d8.jpg" alt="Arquivo pessoal da autora — retrato espontâneo em casa na infância." />
+        </div>
+        <figcaption><span class="fig-num">Figura 6</span> — Arquivo pessoal da autora — retrato espontâneo em casa na infância.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/SAM_0125_345a1134.jpg" alt="Arquivo pessoal da autora — retrato numa etapa seguinte da infância." />
+        </div>
+        <figcaption><span class="fig-num">Figura 7</span> — Arquivo pessoal da autora — retrato numa etapa seguinte da infância.</figcaption>
+      </figure>
+    </div>
+  
+
+    <figure class="gif-plate standard gif-landscape" style="--accent:#8D9F83">
+      <div class="gif-header">
+        <span class="gif-dot"></span>
+        <span class="gif-tag">REGISTO AUDIOVISUAL 01 · SEQUÊNCIA ANIMADA (320×240)</span>
+      </div>
+      <div class="gif-stage">
+        <div class="gif-main-frame">
+          <img src="./gifs/ch02-infancia.gif" class="animatable-gif" data-gif-src="./gifs/ch02-infancia.gif" data-static-src="./frames/ch02-infancia-key.jpg" alt="Arquivo pessoal da autora — registo em vídeo da infância (sequência animada GIF e fotogramas representativos de compatibilidade)." />
+        </div>
+        <div class="gif-strip" aria-label="Progressão temporal da sequência">
+          
+      <div class="strip-cell">
+        <img src="./frames/ch02-infancia-f1.jpg" alt="Fotograma 1 da sequência 1" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch02-infancia-f2.jpg" alt="Fotograma 2 da sequência 1" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch02-infancia-f3.jpg" alt="Fotograma 3 da sequência 1" />
+        <span class="strip-idx">03</span>
+      </div>
+        </div>
+      </div>
+      <figcaption>
+        <span class="fig-num">Sequência 01</span> — Arquivo pessoal da autora — registo em vídeo da infância (sequência animada GIF e fotogramas representativos de compatibilidade).
+        <span class="gif-compat-note">Duração original do registo no website: 5,5 s (reprodução contínua integrada no capítulo 02 do website <em>EM PROCESSO.</em>).</span>
+      </figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Expectativas e objetivos de aprendizagem</h3>
+<p>O Laboratório de Internacionalização despertou o meu interesse pela possibilidade de desenvolver um projeto de forma prática e criativa.</p>
+<p>Uma das dimensões que considero mais interessantes na Gestão de Negócios Internacionais é a necessidade de compreender que uma solução não existe isoladamente. Está inserida num contexto económico, cultural e social.</p>
+<p>A possibilidade de transformar uma ideia num projeto e estudar a sua aplicação em diferentes mercados permite compreender de forma mais concreta aquilo que significa internacionalizar um negócio.</p>
+<p>Ao refletir sobre a unidade curricular, identifico várias competências que considero importantes para o meu futuro profissional: investigação, criatividade, comunicação, resolução de problemas, trabalho em equipa e capacidade de adaptação.</p>
+<p>O meu objetivo não é apenas aprender conceitos, mas compreender como os posso aplicar em situações reais.</p>
+<p>A liberdade criativa desta cadeira permitiu-me perceber que desenvolver uma solução significa também estar disposto a questionar as próprias ideias.</p>
+<h4 class="sub-label" style="color:#8D9F83">COMPETÊNCIAS-CHAVE PROCURADAS NA UC</h4>
+<h4 class="sub-label" style="color:#8D9F83">01. Investigação</h4>
+<p>Procurar evidências antes de assumir conclusões.</p>
+<h4 class="sub-label" style="color:#8D9F83">02. Criatividade Aplicada</h4>
+<p>Questionar o existente e propor alternativas úteis.</p>
+<h4 class="sub-label" style="color:#8D9F83">03. Comunicação &amp; Empatia</h4>
+<p>Ouvir utilizadores reais e colaborar em grupo.</p>
+<h4 class="sub-label" style="color:#8D9F83">04. Resolução de Problemas</h4>
+<p>Ligar necessidades humanas a soluções viáveis.</p>
+<h4 class="sub-label" style="color:#8D9F83">05. Adaptação Cultural</h4>
+<p>Ajustar propostas de valor a novos mercados.</p></section>
+<section class="doc-section"><h3>O quotidiano académico</h3>
+<p>Para além das atividades diretamente relacionadas com o desenvolvimento do projeto, o ambiente académico foi marcado por momentos de convivência, descontração e partilha entre colegas. Os registos audiovisuais incluídos neste Diário de Bordo documentam essa dimensão humana do semestre, complementando a reflexão sobre as aprendizagens desenvolvidas no contexto da unidade curricular.</p>
+<p>Estas experiências ajudaram-me a perceber que a vida académica não acontece exclusivamente dentro da sala de aula e que o trabalho colaborativo também se constrói na proximidade quotidiana com colegas.</p>
+<blockquote class="acad-quote" style="border-left-color:#8D9F83"><p>«O percurso académico constrói-se tanto no rigor das aulas e do projeto como na convivência quotidiana entre colegas.»</p></blockquote></section>
+
+    <div class="fig-pair" style="--accent:#8D9F83">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-2_10801a59.jpeg" alt="Registo informal de uma colega durante uma deslocação académica em transportes públicos." />
+        </div>
+        <figcaption><span class="fig-num">Figura 8</span> — Registo informal de uma colega durante uma deslocação académica em transportes públicos.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-4_ccb18fa4.jpeg" alt="Momento de descontração entre colegas — retrato informal de uma colega fora da sala de aula." />
+        </div>
+        <figcaption><span class="fig-num">Figura 9</span> — Momento de descontração entre colegas — retrato informal de uma colega fora da sala de aula.</figcaption>
+      </figure>
+    </div>
+  
+<p class="sequence-kicker" style="color:#8D9F83">SEQUÊNCIA AUDIOVISUAL DO QUOTIDIANO ACADÉMICO (COLEGAS) · 01 / 02 → 02 / 02</p>
+
+    <div class="gif-pair" style="--accent:#8D9F83">
+      
+      <figure class="gif-plate compact gif-portrait" style="--accent:#8D9F83">
+        <div class="gif-header">
+          <span class="gif-dot"></span>
+          <span class="gif-tag">SEQUÊNCIA 02 · GIF ANIMADO</span>
+        </div>
+        <div class="gif-main-frame">
+          <img src="./gifs/ch02-quotidiano-noite.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-noite.gif" data-static-src="./frames/ch02-quotidiano-noite-key.jpg" alt="Registo noturno no exterior com colegas após as aulas — memórias do quotidiano académico (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip">
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-noite-f1.jpg" alt="Fotograma 1" />
+          <span class="strip-idx">01</span>
+        </div>
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-noite-f2.jpg" alt="Fotograma 2" />
+          <span class="strip-idx">02</span>
+        </div>
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-noite-f3.jpg" alt="Fotograma 3" />
+          <span class="strip-idx">03</span>
+        </div></div>
+        <figcaption>
+          <span class="fig-num">Sequência 02</span> — Registo noturno no exterior com colegas após as aulas — memórias do quotidiano académico (sequência animada GIF e fotogramas de compatibilidade).
+        </figcaption>
+      </figure>
+    
+      
+      <figure class="gif-plate compact gif-portrait" style="--accent:#8D9F83">
+        <div class="gif-header">
+          <span class="gif-dot"></span>
+          <span class="gif-tag">SEQUÊNCIA 03 · GIF ANIMADO</span>
+        </div>
+        <div class="gif-main-frame">
+          <img src="./gifs/ch02-quotidiano-autocarro.gif" class="animatable-gif" data-gif-src="./gifs/ch02-quotidiano-autocarro.gif" data-static-src="./frames/ch02-quotidiano-autocarro-key.jpg" alt="Sequência audiovisual de uma colega a correr para apanhar o autocarro — registo do quotidiano académico fora da sala de aula (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip">
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-autocarro-f1.jpg" alt="Fotograma 1" />
+          <span class="strip-idx">01</span>
+        </div>
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-autocarro-f2.jpg" alt="Fotograma 2" />
+          <span class="strip-idx">02</span>
+        </div>
+        <div class="strip-cell">
+          <img src="./frames/ch02-quotidiano-autocarro-f3.jpg" alt="Fotograma 3" />
+          <span class="strip-idx">03</span>
+        </div></div>
+        <figcaption>
+          <span class="fig-num">Sequência 03</span> — Sequência audiovisual de uma colega a correr para apanhar o autocarro — registo do quotidiano académico fora da sala de aula (sequência animada GIF e fotogramas de compatibilidade).
+        </figcaption>
+      </figure>
+    
+    </div>
+  
+          </div>
+        </article>
+      
+
+        <article id="cap-03" class="chapter" data-chapter-id="03">
+          <header class="chapter-header" style="--accent:#8099B2">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#8099B2"></span>
+              <span>CAPÍTULO 03 DE 13</span>
+            </div>
+            <h2>03 — A AlibiJá e o Design Thinking</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Da teoria à aplicação prática</h3>
+<p>A unidade curricular permitiu-me compreender que desenvolver um projeto de internacionalização não consiste apenas em escolher um produto e tentar comercializá-lo noutro país.</p>
+<p>É necessário começar por compreender o problema, identificar necessidades, investigar o mercado e desenvolver uma solução que tenha valor para as pessoas.</p>
+<p>A metodologia do Design Thinking foi particularmente importante neste processo, porque apresenta uma abordagem centrada no utilizador.</p>
+<p>Ao longo do projeto, percebi a importância de relacionar os conceitos estudados nas aulas com situações práticas.</p>
+<p>Uma aprendizagem importante é que uma ideia não deve ser considerada correta apenas porque parece interessante para quem a criou.</p>
+<p>É necessário ouvir outras pessoas, analisar evidências e utilizar o feedback para tomar decisões.</p>
+<p>Considero que este processo aproxima a teoria da realidade dos negócios.</p>
+<p>Fonte conceptual: materiais da Aula 1 de Laboratório de Internacionalização e Aula 2 sobre Design Thinking (Silva, 2026).</p>
+<p>O laboratório em ação: da teoria à prática nas sessões de trabalho.</p></section>
+
+    <div class="fig-pair" style="--accent:#8099B2">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.30_52843766.jpeg" alt="Sessão letiva de Design Thinking conduzida pela docente Mafalda Silva no IPAM." />
+        </div>
+        <figcaption><span class="fig-num">Figura 10</span> — Sessão letiva de Design Thinking conduzida pela docente Mafalda Silva no IPAM.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-8_caa81f85.jpeg" alt="Ambiente de trabalho em sala de aula no IPAM durante o primeiro semestre." />
+        </div>
+        <figcaption><span class="fig-num">Figura 11</span> — Ambiente de trabalho em sala de aula no IPAM durante o primeiro semestre.</figcaption>
+      </figure>
+    </div>
+  
+<section class="doc-section"><h3>A AlibiJá: problema e proposta de valor</h3>
+<p>O projeto desenvolvido pelo meu grupo chama-se AlibiJá.</p>
+<p>A ideia consiste numa aplicação que permite simular chamadas para ajudar pessoas a abandonar encontros, jantares ou outras situações sociais desconfortáveis.</p>
+<p>A proposta surgiu da exploração de um problema relacionado com a dificuldade que algumas pessoas podem sentir quando desejam sair de uma situação sem saber como o fazer.</p>
+<p>A aplicação procura oferecer uma alternativa discreta e acessível, contribuindo para a autonomia do utilizador.</p>
+<p>Uma das hipóteses exploradas foi a utilização de uma voz gerada por inteligência artificial para tornar a chamada simulada mais convincente.</p>
+<p>No entanto, a finalidade que considero mais importante na AlibiJá é a segurança e a possibilidade de devolver à pessoa algum controlo sobre a situação em que se encontra.</p>
+<p>É importante distinguir esta finalidade da garantia de proteção. Uma chamada simulada pode constituir uma ferramenta complementar, mas não garante que uma situação de perigo seja resolvida.</p>
+<p>A aplicação encontra-se numa fase de desenvolvimento académico e prototipagem.</p>
+<h4 class="sub-label" style="color:#8099B2">PROBLEMA EXPLORADO</h4>
+<p>Dificuldade de abandonar situações sociais desconfortáveis.</p>
+<h4 class="sub-label" style="color:#8099B2">SOLUÇÃO PROPOSTA</h4>
+<p>Simulação de chamadas.</p>
+<h4 class="sub-label" style="color:#8099B2">VALOR PRETENDIDO</h4>
+<p>Autonomia, discrição e acessibilidade.</p></section>
+<section class="doc-section"><h3>O processo de Design Thinking</h3>
+<p>O Design Thinking é uma abordagem de resolução de problemas centrada nas necessidades das pessoas.</p>
+<p>Em vez de começar diretamente pela criação de uma solução, procura compreender primeiro o contexto e as dificuldades enfrentadas pelo consumidor.</p>
+<p>O processo inclui cinco fases fundamentais (Empatizar, Definir, Idealizar, Prototipar e Testar).</p>
+<p>O processo não é necessariamente linear. A fase de teste pode revelar a necessidade de regressar à empatia, redefinir o problema ou modificar a solução.</p>
+<p>Essa repetição e melhoria do processo constitui a iteração.</p>
+<blockquote class="acad-quote" style="border-left-color:#8099B2"><p>«Compreender o problema antes de me comprometer com a solução.»</p></blockquote>
+<p>Fonte conceptual: Aula 2 — Design Thinking (Silva, s.d.).</p>
+<h4 class="sub-label" style="color:#8099B2">CICLO ITERATIVO DO DESIGN THINKING</h4>
+<h4 class="sub-label" style="color:#8099B2">01. EMPATIZAR</h4>
+<p>Compreender as experiências, necessidades, motivações e dificuldades dos utilizadores.</p>
+<h4 class="sub-label" style="color:#8099B2">02. DEFINIR</h4>
+<p>Organizar a informação recolhida e identificar o verdadeiro problema que necessita de ser resolvido.</p>
+<h4 class="sub-label" style="color:#8099B2">03. IDEALIZAR</h4>
+<p>Explorar diferentes soluções, questionar pressupostos e desenvolver alternativas.</p>
+<h4 class="sub-label" style="color:#8099B2">04. PROTOTIPAR</h4>
+<p>Transformar uma ideia numa representação reduzida ou experimental que possa ser analisada.</p>
+<h4 class="sub-label" style="color:#8099B2">05. TESTAR</h4>
+<p>Obter feedback e avaliar se a solução responde adequadamente ao problema identificado.</p>
+<p>↺  CICLO DE ITERAÇÃO: Testar → Regressar à Empatia, Redefinir ou Melhorar a Solução</p></section>
+
+    <div class="dt-diagram" style="--accent:#8099B2">
+      <div class="dt-head">
+        <span class="dt-kicker" style="color:#8099B2">DIAGRAMA EDITORIAL · 5 FASES DO DESIGN THINKING E CICLO DE ITERAÇÃO</span>
+        <span class="dt-legend">
+          <span class="dot-done"></span> Realizado no semestre (01–04) &nbsp;&nbsp;
+          <span class="dot-next"></span> Feedback inicial + testes futuros propostos (05)
+        </span>
+      </div>
+      <div class="dt-grid">
+      <div class="dt-card" style="border-top-color:#BC8275">
+        <div class="dt-num" style="color:#BC8275">01</div>
+        <div class="dt-title">EMPATIZAR</div>
+        <p class="dt-desc">Compreender o consumidor, as suas necessidades, dificuldades, motivações e experiências.</p>
+        <p class="dt-app">Entrevistas exploratórias qualitativas no IPAM com guião estruturado de 10 perguntas (Cap. 04).</p>
+        <div class="dt-status realizado">Realizado no semestre</div>
+      </div>
+    
+      <div class="dt-card" style="border-top-color:#8D9F83">
+        <div class="dt-num" style="color:#8D9F83">02</div>
+        <div class="dt-title">DEFINIR</div>
+        <p class="dt-desc">Organizar as dores identificadas durante a empatia e formular o problema que necessita efetivamente de ser resolvido.</p>
+        <p class="dt-app">Enquadramento da necessidade de uma saída discreta e segura de situações sociais desconfortáveis (Cap. 04).</p>
+        <div class="dt-status realizado">Realizado no semestre</div>
+      </div>
+    
+      <div class="dt-card" style="border-top-color:#8099B2">
+        <div class="dt-num" style="color:#8099B2">03</div>
+        <div class="dt-title">IDEALIZAR</div>
+        <p class="dt-desc">Explorar alternativas e desenvolver possíveis soluções para o problema identificado.</p>
+        <p class="dt-app">Conceção coletiva da AlibiJá e proposta individual do modo SOS em dois níveis (Cap. 05).</p>
+        <div class="dt-status realizado">Realizado no semestre</div>
+      </div>
+    
+      <div class="dt-card" style="border-top-color:#C7B177">
+        <div class="dt-num" style="color:#C7B177">04</div>
+        <div class="dt-title">PROTOTIPAR</div>
+        <p class="dt-desc">Criar uma versão experimental ou reduzida da solução que permita visualizar, discutir e avaliar a ideia.</p>
+        <p class="dt-app">Protótipo visual desenvolvido em grupo com apoio do Gemini para discussão em aula (Cap. 06).</p>
+        <div class="dt-status realizado">Realizado no semestre</div>
+      </div>
+    
+      <div class="dt-card" style="border-top-color:#A48CB2">
+        <div class="dt-num" style="color:#A48CB2">05</div>
+        <div class="dt-title">TESTAR</div>
+        <p class="dt-desc">Recolher feedback e compreender se a solução responde adequadamente ao problema.</p>
+        <p class="dt-app">Feedback qualitativo da docente obtido; testes de usabilidade, fiabilidade e perceção cultural propostos para fases futuras (Caps. 06 e 11).</p>
+        <div class="dt-status proposto">Feedback inicial em aula + testes futuros propostos</div>
+      </div>
+    </div>
+      <div class="dt-loop-box">
+        <svg viewBox="0 0 860 52" width="100%" height="42" role="img" aria-label="Ciclo de iteração de regresso da fase 05 Testar às fases 01 a 04">
+          <line x1="72" y1="11" x2="788" y2="11" stroke="#D2D2CE" stroke-width="1.2" />
+          <path d="M 788 11 C 788 30, 72 30, 72 16" fill="none" stroke="#8099B2" stroke-width="1.5" stroke-dasharray="5 3" />
+          <polygon points="72,10 67,18 77,18" fill="#8099B2" />
+          <circle cx="72" cy="11" r="4" fill="#BC8275" />
+          <circle cx="251" cy="11" r="4" fill="#8D9F83" />
+          <circle cx="430" cy="11" r="4" fill="#8099B2" />
+          <circle cx="609" cy="11" r="4" fill="#C7B177" />
+          <circle cx="788" cy="11" r="4" fill="#A48CB2" />
+          <text x="430" y="46" text-anchor="middle" fill="#444444" font-size="8.2" font-family="monospace" letter-spacing="1.1">
+            ↺ REGRESSO ITERATIVO — O FEEDBACK DO TESTE ALIMENTA EMPATIA, DEFINIÇÃO, IDEAÇÃO E PROTOTIPAGEM
+          </text>
+        </svg>
+        <p class="dt-loop-text">O Design Thinking não constitui um processo estritamente linear. O feedback obtido na fase de teste — ou perante novos sinais de mercado, como na Internationalisation Curveball — pode justificar o regresso à empatia, à redefinição do problema, à exploração de novas ideias ou ao aperfeiçoamento do protótipo.</p>
+      </div>
+    </div>
+  
+          </div>
+        </article>
+      
+
+        <article id="cap-04" class="chapter" data-chapter-id="04">
+          <header class="chapter-header" style="--accent:#C7B177">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#C7B177"></span>
+              <span>CAPÍTULO 04 DE 13</span>
+            </div>
+            <h2>04 — Investigação e definição do problema</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Empatia e investigação com utilizadores</h3>
+<p>A empatia é a primeira fase do Design Thinking e consiste em compreender o ponto de vista do consumidor.</p>
+<p>No contexto da AlibiJá, tornou-se importante perceber como as pessoas reagiam à proposta da aplicação, em que situações a utilizariam e quais seriam as funcionalidades que consideravam relevantes.</p>
+<p>Para isso, realizámos entrevistas a alunas do IPAM. O objetivo foi explorar novas possibilidades para a aplicação e compreender se as potenciais utilizadoras estariam dispostas a pagar pelo serviço.</p>
+<p>O meu contributo individual foi assumir o papel de entrevistadora.</p>
+<p>Esta experiência permitiu-me sair da discussão de ideias dentro do grupo e entrar diretamente em contacto com potenciais utilizadoras.</p>
+<p>Aprendi que ouvir pessoas reais pode ajudar-nos a identificar aspetos que não consideraríamos apenas através das nossas próprias opiniões.</p>
+<p>Fonte conceptual: Aula 4 — Design Thinking: Empatia (Silva, s.d.).</p>
+<h4 class="sub-label" style="color:#C7B177">O QUE CORREU BEM</h4>
+<p>A realização das entrevistas e a colaboração com a Zânia.</p>
+<h4 class="sub-label" style="color:#C7B177">O QUE FARIA DIFERENTE</h4>
+<p>Organizaria as respostas de forma mais sistemática e procuraria entrevistar pessoas com perfis mais diversificados.</p>
+<h4 class="sub-label" style="color:#C7B177">FERRAMENTA UTILIZADA</h4>
+<p>Entrevista exploratória com guião de perguntas.</p></section>
+<section class="doc-section"><h3>Experiência de trabalho de campo</h3>
+<p>Um dos momentos que mais me marcou durante o projeto foi a realização das entrevistas com a Zânia.</p>
+<p>Para além de ter sido uma experiência divertida, permitiu-me desenvolver competências de comunicação, escuta e interação com pessoas.</p>
+<p>Percebi que fazer uma entrevista não significa apenas colocar perguntas. Significa também saber ouvir, interpretar respostas e identificar informações que possam ajudar a melhorar uma ideia.</p>
+<p>As entrevistas foram orientadas para compreender experiências anteriores, opiniões sobre a AlibiJá, funcionalidades desejadas e disponibilidade para pagar.</p>
+<p>A realização desta atividade ajudou-me a perceber a importância de colocar o consumidor no centro do processo de desenvolvimento.</p></section>
+
+    <div class="media-duo" style="--accent:#C7B177">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.31_c6c136c0.jpeg" alt="Colegas em sala de aula no IPAM — registo informal de contexto académico, não correspondente às entrevistas exploratórias." />
+        </div>
+        <figcaption><span class="fig-num">Figura 12</span> — Colegas em sala de aula no IPAM — registo informal de contexto académico, não correspondente às entrevistas exploratórias.</figcaption>
+      </figure>
+      <figure class="gif-plate compact gif-portrait" style="--accent:#C7B177">
+        <div class="gif-header">
+          <span class="gif-dot"></span>
+          <span class="gif-tag">SEQUÊNCIA 04 · GIF ANIMADO</span>
+        </div>
+        <div class="gif-main-frame">
+          <img src="./gifs/ch04-sala-aula.gif" class="animatable-gif" data-gif-src="./gifs/ch04-sala-aula.gif" data-static-src="./frames/ch04-sala-aula-key.jpg" alt="Discussão coletiva com colegas em sala de aula durante as sessões da unidade curricular (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip">
+      <div class="strip-cell">
+        <img src="./frames/ch04-sala-aula-f1.jpg" alt="Fotograma 1" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch04-sala-aula-f2.jpg" alt="Fotograma 2" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch04-sala-aula-f3.jpg" alt="Fotograma 3" />
+        <span class="strip-idx">03</span>
+      </div></div>
+        <figcaption>
+          <span class="fig-num">Sequência 04</span> — Discussão coletiva com colegas em sala de aula durante as sessões da unidade curricular (sequência animada GIF e fotogramas de compatibilidade).
+        </figcaption>
+      </figure>
+    </div>
+  
+<section class="doc-section"><h3>Guião das entrevistas</h3>
+<p>GUIÃO ORIGINAL DAS ENTREVISTAS (19 de novembro de 2026, às 15h01)</p>
+<p>1. Já estiveste num encontro ou jantar de onde querias sair, mas não sabias como?</p>
+<h4 class="sub-label" style="color:#C7B177">2. O que costumas fazer nessas situações?</h4>
+<p>3. Utilizarias uma aplicação que simula chamadas de emergência para te ajudar a sair?</p>
+<h4 class="sub-label" style="color:#C7B177">4. Achas que uma chamada com voz de IA seria convincente?</h4>
+<h4 class="sub-label" style="color:#C7B177">5. Em que situações utilizarias a AlibiJá?</h4>
+<h4 class="sub-label" style="color:#C7B177">6. Que funcionalidades gostarias que tivesse?</h4>
+<h4 class="sub-label" style="color:#C7B177">7. Pagarias por esta aplicação? Quanto?</h4>
+<h4 class="sub-label" style="color:#C7B177">8. Preferias pagar por chamada ou uma mensalidade?</h4>
+<h4 class="sub-label" style="color:#C7B177">9. Recomendarias esta aplicação a amigos?</h4>
+<h4 class="sub-label" style="color:#C7B177">10. O que melhorarias nesta ideia?</h4>
+<p>Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01.</p></section>
+<section class="doc-section"><h3>Análise crítica do instrumento de recolha</h3>
+<p>Estas perguntas permitiram explorar diferentes dimensões do problema, incluindo experiências pessoais, utilidade percebida, funcionalidades, confiança na tecnologia e disponibilidade para pagar.</p>
+<p>Ao analisar retrospetivamente o guião, considero que algumas perguntas poderiam ser formuladas de maneira mais aberta, reduzindo a possibilidade de influenciar as respostas.</p>
+<p>Por exemplo, antes de apresentar diretamente a aplicação, seria interessante investigar com maior profundidade as estratégias que as pessoas já utilizam em situações desconfortáveis.</p>
+<p>Isso permitiria compreender melhor o problema antes de avaliar a solução.</p>
+<p>Fonte: guião de entrevista registado em 19 de novembro de 2026, às 15h01 • Boas práticas de pesquisa qualitativa (Aula 4).</p></section>
+<section class="doc-section"><h3>Acessibilidade e disponibilidade para pagar</h3>
+<p>Um dos resultados que mais me chamou a atenção durante as entrevistas foi a preferência por uma aplicação gratuita, devido à sua finalidade de segurança.</p>
+<p>Esta informação levou-me a refletir sobre o facto de o preço não representar apenas uma decisão comercial. Numa aplicação relacionada com a segurança, pode também representar uma barreira de acesso.</p>
+<p>Uma pessoa que necessite de utilizar uma funcionalidade de apoio não deveria encontrar um obstáculo financeiro precisamente no momento em que procura uma alternativa para sair de uma situação desconfortável.</p>
+<p>Por essa razão, a gratuitidade surgiu como uma orientação que considero coerente com a proposta de valor da AlibiJá.</p>
+<p>Contudo, esta opção cria um novo desafio: garantir que a aplicação consegue financiar o seu desenvolvimento, manutenção e funcionamento.</p>
+<p>As entrevistas ajudaram-me, assim, a compreender a relação entre as necessidades dos consumidores e as decisões sobre o modelo de negócio.</p>
+<h4 class="sub-label" style="color:#C7B177">OBSERVAÇÃO</h4>
+<p>Preferência por acesso gratuito.</p>
+<h4 class="sub-label" style="color:#C7B177">INSIGHT</h4>
+<p>O preço pode representar uma barreira de acessibilidade.</p>
+<h4 class="sub-label" style="color:#C7B177">IMPLICAÇÃO</h4>
+<p>Explorar modelos de financiamento que não dependam exclusivamente do pagamento dos utilizadores.</p>
+<h4 class="sub-label" style="color:#C7B177">LIMITAÇÃO METODOLÓGICA</h4>
+<p>As entrevistas foram exploratórias e não permitem generalizar as conclusões a toda a população ou a outros países.</p></section>
+<section class="doc-section"><h3>Definição do problema</h3>
+<p>A fase de definição consiste em organizar a informação recolhida durante a empatia e identificar o problema que necessita efetivamente de ser resolvido.</p>
+<p>Esta etapa é importante porque existe uma diferença entre um problema e uma solução.</p>
+<p>No caso da AlibiJá, o problema não é simplesmente a inexistência de uma aplicação que simule chamadas.</p>
+<p>O problema que procuramos explorar é a dificuldade que algumas pessoas podem sentir quando desejam abandonar situações sociais desconfortáveis de forma discreta.</p>
+<p>A aplicação constitui uma das possíveis respostas a essa dificuldade.</p>
+<p>Compreender esta distinção permite evitar que a equipa fique excessivamente presa a uma solução específica antes de avaliar outras possibilidades.</p>
+<h4 class="sub-label" style="color:#C7B177">FORMULAÇÃO DO PROBLEMA (HOW MIGHT WE)</h4>
+<blockquote class="acad-quote" style="border-left-color:#C7B177"><p>«Como poderíamos ajudar uma pessoa a recuperar autonomia e encontrar uma forma discreta e acessível de abandonar uma situação desconfortável?»</p></blockquote>
+<h4 class="sub-label" style="color:#C7B177">O QUE APRENDI</h4>
+<p>Uma solução deve resultar da compreensão do problema e não apenas da criatividade de quem a desenvolve.</p>
+<h4 class="sub-label" style="color:#C7B177">O QUE FARIA DIFERENTE</h4>
+<p>Procuraria compreender melhor os diferentes contextos de utilização e distinguir situações de desconforto social de situações de perigo.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-05" class="chapter" data-chapter-id="05">
+          <header class="chapter-header" style="--accent:#A48CB2">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#A48CB2"></span>
+              <span>CAPÍTULO 05 DE 13</span>
+            </div>
+            <h2>05 — Ideação e responsabilidade</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Ideação e desenvolvimento de alternativas</h3>
+<p>A fase de ideação consiste em explorar possíveis soluções para o problema identificado. Nesta etapa, a criatividade assume um papel importante, mas deve continuar relacionada com as necessidades dos utilizadores.</p>
+<p>Durante o desenvolvimento da AlibiJá, participei na exploração de funcionalidades adicionais que pudessem aumentar o valor da aplicação.</p>
+<p>A minha proposta individual foi a inclusão de um modo SOS.</p>
+<p>Considerei que, para além de permitir simular chamadas e facilitar a saída de situações desconfortáveis, a aplicação poderia futuramente explorar funcionalidades complementares relacionadas com pedidos reais de ajuda.</p>
+<p>A ideia permitiria distinguir dois níveis de utilização: uma ferramenta de apoio em situações desconfortáveis e uma eventual funcionalidade de emergência.</p>
+<p>Fonte: proposta individual registada em 19 de novembro de 2026, às 16h05.</p>
+<h4 class="sub-label" style="color:#A48CB2">CONDIÇÕES E RIGOR EXIGIDOS PELA PROPOSTA</h4>
+<p>Contudo, compreendo que uma proposta desta natureza envolve responsabilidades adicionais e não pode ser implementada apenas porque parece interessante.</p>
+<p>O desenvolvimento exigiria:</p>
+<p class="bullet">• Validação técnica rigorosa.</p>
+<p class="bullet">• Avaliação prévia de riscos operacionais.</p>
+<p class="bullet">• Conformidade total com proteção de dados e privacidade.</p>
+<p class="bullet">• Eventual articulação oficial com entidades competentes.</p>
+<blockquote class="acad-quote" style="border-left-color:#A48CB2"><p>«Idear é abrir possibilidades; avaliar criticamente é garantir que são responsáveis.»</p></blockquote></section>
+<section class="doc-section"><h3>A proposta de modo SOS e os limites éticos</h3>
+<p>Uma das ideias que apresentei ao grupo foi a criação de um botão SOS que pudesse ser utilizado em situações de maior gravidade.</p>
+<p>Imaginei uma funcionalidade discreta que, mediante integração oficial e devidamente autorizada, pudesse facilitar um pedido real de ajuda ou a comunicação da localização da pessoa.</p>
+<p>O objetivo seria aproximar a aplicação da sua finalidade de segurança e responder a situações que vão para além do desconforto social.</p>
+<p>No entanto, é fundamental reconhecer as limitações desta proposta.</p>
+<p>Uma chamada simulada não constitui um pedido real de emergência. Uma ligação a serviços de emergência exige autorização, integração oficial, avaliação jurídica e testes rigorosos.</p>
+<p>Além disso, a recolha de localização implica cuidados especiais com a privacidade e a proteção de dados. Não seria responsável anunciar uma funcionalidade SOS como operacional antes de confirmar que funciona adequadamente.</p>
+<p>Esta proposta foi uma forma de contribuir criativamente para o projeto, mas também me ajudou a compreender a distância que existe entre uma ideia e a sua implementação.</p>
+<h4 class="sub-label" style="color:#A48CB2">ESQUEMA CONCEPTUAL: DOIS NÍVEIS DISTINTOS</h4>
+<h4 class="sub-label" style="color:#A48CB2">NÍVEL 01 — CHAMADA SIMULADA (PROTÓTIPO)</h4>
+<p>Chamada simulada → saída discreta de uma situação desconfortável. Ferramenta complementar de autonomia pessoal.</p>
+<h4 class="sub-label" style="color:#A48CB2">NÍVEL 02 — MODO SOS (HIPÓTESE FUTURA POR VALIDAR)</h4>
+<p>Modo SOS → hipótese de apoio real, sujeita a validação independente, integração oficial autorizada e conformidade jurídica.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-06" class="chapter" data-chapter-id="06">
+          <header class="chapter-header" style="--accent:#B78A73">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#B78A73"></span>
+              <span>CAPÍTULO 06 DE 13</span>
+            </div>
+            <h2>06 — Prototipagem, teste e iteração</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Prototipagem da AlibiJá</h3>
+<p>A prototipagem permite transformar uma ideia numa representação concreta que pode ser observada, discutida e testada.</p>
+<p>No projeto AlibiJá, desenvolvemos em grupo um protótipo com recurso ao Gemini. Esta experiência demonstrou a utilidade de tornar uma ideia visível antes de investir no desenvolvimento de um produto completo.</p>
+<p>Gostámos muito do resultado obtido enquanto grupo e recebemos feedback positivo da professora.</p>
+<p>No entanto, considero importante reconhecer que um protótipo não é necessariamente um produto pronto para utilização. No caso de uma aplicação relacionada com a segurança, esta diferença torna-se particularmente importante.</p>
+<p>Uma interface visualmente interessante não comprova a fiabilidade técnica do serviço. A prototipagem permite identificar questões de utilização, apresentar a proposta e recolher opiniões, mas necessita de ser acompanhada por testes adequados.</p>
+<p class="bullet">• Ferramenta utilizada: Gemini  |  Resultado coletivo: Desenvolvimento do protótipo da AlibiJá.</p>
+<p class="bullet">• O que faria diferente: Definiria previamente as principais hipóteses que pretendia testar através do protótipo.</p>
+<p class="bullet">• Fonte conceptual: Aula 10 — Design Thinking: Prototipagem (Silva, s.d.).</p></section>
+<section class="doc-section"><h3>Demonstração do protótipo</h3>
+<p>O protótipo permitiu-nos visualizar a proposta de valor da AlibiJá e compreender como uma ideia pode ser comunicada através de uma interface.</p>
+<p>Este resultado representa uma etapa do processo de desenvolvimento, e não uma demonstração de que todas as funcionalidades se encontram tecnicamente implementadas.</p></section>
+
+    <figure class="board-fig" style="--accent:#B78A73">
+      <div class="board-frame">
+        <img src="../assets/aistudio/04_registo_prototipo_documento_a329a777.png" alt="Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape." />
+      </div>
+      <figcaption><span class="fig-num">Quadro Visual 01 (Protótipo)</span> — Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape.</figcaption>
+    </figure>
+  
+
+    <figure class="gif-plate featured gif-portrait" style="--accent:#B78A73">
+      <div class="gif-header">
+        <span class="gif-dot"></span>
+        <span class="gif-tag">REGISTO AUDIOVISUAL 05 · SEQUÊNCIA ANIMADA (280×326)</span>
+      </div>
+      <div class="gif-stage">
+        <div class="gif-main-frame">
+          <img src="./gifs/ch06-prototipo-alibija.gif" class="animatable-gif" data-gif-src="./gifs/ch06-prototipo-alibija.gif" data-static-src="./frames/ch06-prototipo-alibija-key.jpg" alt="Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip" aria-label="Progressão temporal da sequência">
+          
+      <div class="strip-cell">
+        <img src="./frames/ch06-prototipo-alibija-f1.jpg" alt="Fotograma 1 da sequência 5" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch06-prototipo-alibija-f2.jpg" alt="Fotograma 2 da sequência 5" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch06-prototipo-alibija-f3.jpg" alt="Fotograma 3 da sequência 5" />
+        <span class="strip-idx">03</span>
+      </div>
+        </div>
+      </div>
+      <figcaption>
+        <span class="fig-num">Sequência 05</span> — Registo visual do protótipo apresentado no âmbito do projeto AlibiJá. A interface demonstrada apresenta a designação DiscreetEscape (sequência animada GIF e fotogramas de compatibilidade).
+        <span class="gif-compat-note">Duração original do registo no website: 8,0 s (reprodução contínua integrada no capítulo 06 do website <em>EM PROCESSO.</em>).</span>
+      </figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Teste, feedback e iteração</h3>
+<p>A última fase do Design Thinking consiste em testar a solução desenvolvida e compreender se esta responde adequadamente ao problema identificado.</p>
+<p>O feedback positivo da professora sobre o protótipo da AlibiJá foi um momento importante para o grupo. Contudo, uma reação positiva não equivale necessariamente a uma validação completa do produto.</p>
+<p>Para avaliar uma aplicação desta natureza, seria necessário testar a clareza das funcionalidades, a facilidade de utilização, a compreensão dos seus limites e a fiabilidade técnica.</p>
+<p>A iteração consiste em utilizar as informações recolhidas para melhorar a solução. Não basta receber feedback. É necessário perceber o seu significado e transformar essa informação em alterações concretas, quando estas se justificam.</p>
+<h4 class="sub-label" style="color:#B78A73">PRÓXIMOS TESTES PRIORITÁRIOS PARA A ALIBIJÁ</h4>
+<p>1. Rapidez e discrição de ativação: compreender se a chamada simulada é facilmente ativada em contextos reais de pressão social.</p>
+<p>2. Clareza dos limites de segurança: verificar se a aplicação comunica de forma inequívoca a diferença entre uma simulação e um pedido real de ajuda.</p>
+<p>3. Interpretação da proposta de valor: avaliar como utilizadores de diferentes contextos culturais interpretam a finalidade da aplicação — aspeto que se tornou central na Internationalisation Curveball.</p>
+<blockquote class="acad-quote" style="border-left-color:#B78A73"><p>«Testar não é provar que temos razão. É descobrir o que ainda podemos melhorar.»</p></blockquote></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-07" class="chapter" data-chapter-id="07">
+          <header class="chapter-header" style="--accent:#789E98">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#789E98"></span>
+              <span>CAPÍTULO 07 DE 13</span>
+            </div>
+            <h2>07 — Colaboração e contributo individual</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Dinâmica e desafios do trabalho em equipa</h3>
+<p>Uma das maiores dificuldades que senti durante o projeto foi trabalhar com alguns colegas. Existiram discussões e diferentes opiniões relativamente à organização do trabalho e à distribuição de responsabilidades. Um dos colegas ficou responsável por trabalhar nas folhas e, apesar das dificuldades durante o processo, acabámos por chegar a um entendimento coletivo.</p>
+<p>Esta experiência permitiu-me compreender que trabalhar em equipa não significa que todas as pessoas tenham de pensar da mesma maneira. Significa encontrar formas de comunicar, ouvir opiniões diferentes e construir decisões comuns.</p>
+<p>Considero que uma das aprendizagens profissionais mais importantes deste percurso foi perceber que as dificuldades de colaboração não devem ser ignoradas. Podem revelar problemas na distribuição de tarefas, na comunicação ou na definição de responsabilidades.</p>
+<p>Se voltasse a realizar este projeto, procuraria estabelecer desde o início uma organização mais clara, com tarefas atribuídas, objetivos comuns e registos das principais decisões. Isso permitiria reduzir alguns conflitos e melhorar o acompanhamento do trabalho.</p>
+<h4 class="sub-label" style="color:#789E98">O QUE CORREU MENOS BEM</h4>
+<p>As dificuldades de comunicação e entendimento entre alguns colegas.</p>
+<h4 class="sub-label" style="color:#789E98">O QUE CORREU BEM</h4>
+<p>A capacidade de alcançar um entendimento final.</p></section>
+
+    <figure class="photo-fig fig-wide" style="--accent:#789E98">
+      <div class="fig-frame">
+        <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.37_c9232b2b.jpeg" alt="Sessão de trabalho em grupo no IPAM durante o desenvolvimento do projeto AlibiJá." />
+      </div>
+      <figcaption><span class="fig-num">Figura 13</span> — Sessão de trabalho em grupo no IPAM durante o desenvolvimento do projeto AlibiJá.</figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>O meu contributo individual</h3>
+<p>Ao longo do desenvolvimento da AlibiJá, procurei contribuir através da criatividade, da participação nas entrevistas e da exploração de ideias adicionais.</p>
+<p>Um dos meus principais contributos foi assumir o papel de entrevistadora e participar diretamente na investigação junto de potenciais utilizadoras.</p>
+<p>A realização das entrevistas permitiu-me ajudar o grupo a compreender opiniões sobre a aplicação, possíveis funcionalidades e disponibilidade para pagar.</p>
+<p>Outro contributo individual foi a proposta de desenvolvimento de um modo SOS, que permitiria explorar uma dimensão adicional da segurança.</p>
+<p>Considero que estas experiências demonstram duas características importantes do meu percurso: a capacidade de ouvir outras pessoas e a vontade de explorar novas possibilidades.</p>
+<p>Também reconheço que os resultados do protótipo e as decisões coletivas não pertencem exclusivamente a mim. Foram construídos através do trabalho do grupo.</p>
+<p>O meu objetivo neste Diário de Bordo é identificar aquilo que fiz individualmente e compreender como esses contributos se relacionaram com o desenvolvimento coletivo.</p>
+<h4 class="sub-label" style="color:#789E98">DISTINÇÃO ENTRE CONTRIBUTO INDIVIDUAL E COLETIVO</h4>
+<p class="bullet">• Individual: Papel de entrevistadora, análise crítica do guião, proposta de modo SOS (19/11/2026), proposta individual de modelo de negócio e resolução individual da Curveball.</p>
+<p class="bullet">• Coletivo: Conceção base da AlibiJá, desenvolvimento do protótipo no Gemini e decisões finais do plano de grupo.</p>
+<h4 class="sub-label" style="color:#789E98">EVIDÊNCIAS EFETIVAMENTE DISPONÍVEIS NO DIÁRIO</h4>
+<p class="bullet">✓  Guião original das entrevistas (19/11/2026, 15h01), transcrito integralmente no capítulo 04.</p>
+<p class="bullet">✓  Proposta individual de modo SOS (19/11/2026, 16h05), descrita no capítulo 05.</p>
+<p class="bullet">✓  Demonstração audiovisual e fotogramas do protótipo coletivo AlibiJá (capítulo 06).</p>
+<p class="bullet">✓  Registos fotográficos e audiovisuais de contexto académico e trabalho de grupo.</p>
+<p class="bullet">✓  Enunciado e resposta individual à Internationalisation Curveball (08/12/2026, capítulos 10 e 11).</p>
+<h4 class="sub-label" style="color:#789E98">EVIDÊNCIAS MENCIONADAS, MAS NÃO ANEXADAS</h4>
+<p class="bullet">○  Gravações áudio originais das entrevistas no IPAM — mencionadas no percurso, mas não anexadas.</p>
+<p class="bullet">○  Fotografias específicas das sessões de entrevista — não disponibilizadas como evidência identificada.</p>
+<p class="bullet">○  Apontamentos autónomos das aulas — não anexados como documentos independentes.</p></section>
+
+    <div class="fig-pair" style="--accent:#789E98">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.22.36-7_3085759c.jpeg" alt="Colegas em discussão colaborativa sobre as fichas metodológicas do projeto." />
+        </div>
+        <figcaption><span class="fig-num">Figura 14</span> — Colegas em discussão colaborativa sobre as fichas metodológicas do projeto.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-2_7afba34f.jpeg" alt="Colegas em sessão de desenvolvimento ao final da tarde no IPAM." />
+        </div>
+        <figcaption><span class="fig-num">Figura 15</span> — Colegas em sessão de desenvolvimento ao final da tarde no IPAM.</figcaption>
+      </figure>
+    </div>
+  
+
+    <figure class="gif-plate wide gif-landscape" style="--accent:#789E98">
+      <div class="gif-header">
+        <span class="gif-dot"></span>
+        <span class="gif-tag">REGISTO AUDIOVISUAL 06 · SEQUÊNCIA ANIMADA (360×202)</span>
+      </div>
+      <div class="gif-stage">
+        <div class="gif-main-frame">
+          <img src="./gifs/ch07-trabalho-grupo.gif" class="animatable-gif" data-gif-src="./gifs/ch07-trabalho-grupo.gif" data-static-src="./frames/ch07-trabalho-grupo-key.jpg" alt="Sessão de trabalho em grupo em sala de aula no IPAM durante o desenvolvimento do projeto (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip" aria-label="Progressão temporal da sequência">
+          
+      <div class="strip-cell">
+        <img src="./frames/ch07-trabalho-grupo-f1.jpg" alt="Fotograma 1 da sequência 6" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch07-trabalho-grupo-f2.jpg" alt="Fotograma 2 da sequência 6" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch07-trabalho-grupo-f3.jpg" alt="Fotograma 3 da sequência 6" />
+        <span class="strip-idx">03</span>
+      </div>
+        </div>
+      </div>
+      <figcaption>
+        <span class="fig-num">Sequência 06</span> — Sessão de trabalho em grupo em sala de aula no IPAM durante o desenvolvimento do projeto (sequência animada GIF e fotogramas de compatibilidade).
+        <span class="gif-compat-note">Duração original do registo no website: 2,9 s (reprodução contínua integrada no capítulo 07 do website <em>EM PROCESSO.</em>).</span>
+      </figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Ferramentas e competências metodológicas</h3>
+<p>Ao longo desta unidade curricular, contactei com diferentes metodologias e ferramentas relacionadas com o desenvolvimento de negócios.</p>
+<p>O Design Thinking ajudou-me a compreender a importância de desenvolver soluções centradas nas pessoas. As entrevistas permitiram explorar necessidades e opiniões de potenciais utilizadoras.</p>
+<p>A investigação e a revisão de literatura demonstraram a importância de procurar evidências antes de sustentar uma decisão.</p>
+<p>A prototipagem permitiu transformar a ideia da AlibiJá numa representação concreta, com o Gemini utilizado pelo grupo para apoiar o desenvolvimento do protótipo.</p>
+<p>O Business Model Canvas e o Lean Canvas permitem analisar a estrutura e as hipóteses de um modelo de negócio. A pesquisa de mercados ajuda a compreender o contexto de entrada, enquanto o feedback e a iteração permitem melhorar decisões e soluções.</p>
+<p>Nota de rigor: distingo as ferramentas efetivamente aplicadas no projeto daquelas estudadas em aula (como Miro ou Figma, não utilizadas neste projeto).</p>
+<h4 class="sub-label" style="color:#789E98">01. FERRAMENTAS EFETIVAMENTE UTILIZADAS NO PROJETO</h4>
+<p class="bullet">• Design Thinking (ciclo centrado no utilizador aplicado à AlibiJá).</p>
+<p class="bullet">• Entrevista exploratória qualitativa com guião estruturado.</p>
+<p class="bullet">• Gemini (utilizado pelo grupo na prototipagem visual da aplicação).</p>
+<p class="bullet">• Feedback e iteração em contexto de laboratório.</p>
+<h4 class="sub-label" style="color:#789E98">02. FERRAMENTAS ESTUDADAS E APLICADAS NA ANÁLISE INDIVIDUAL</h4>
+<p class="bullet">• Revisão de literatura e pesquisa em fontes oficiais (Aula 3).</p>
+<p class="bullet">• Business Model Canvas e Lean Canvas (Aula 13 — aplicados como proposta individual).</p>
+<p class="bullet">• Pesquisa de mercados internacionais, análise cultural e simulação de quotas.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-08" class="chapter" data-chapter-id="08">
+          <header class="chapter-header" style="--accent:#C39CA7">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#C39CA7"></span>
+              <span>CAPÍTULO 08 DE 13</span>
+            </div>
+            <h2>08 — Modelo de negócio e financiamento</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Sustentabilidade do modelo de negócio</h3>
+<p>Uma das aprendizagens que considero mais importantes na gestão de negócios é compreender que criar uma solução interessante não significa automaticamente criar um negócio sustentável.</p>
+<p>Uma aplicação pode responder a uma necessidade e despertar interesse, mas continuar a enfrentar dificuldades relacionadas com os custos, o financiamento e a manutenção.</p>
+<p>No caso da AlibiJá, esta questão é particularmente relevante devido à preferência por acesso gratuito identificada nas entrevistas.</p>
+<p>Se pretendemos disponibilizar as funcionalidades essenciais gratuitamente, precisamos de compreender como financiar o funcionamento da aplicação.</p>
+<p>O Business Model Canvas e o Lean Canvas permitem analisar estas questões de forma estruturada.</p>
+<p>Enquanto o Business Model Canvas ajuda a compreender o funcionamento global do negócio, o Lean Canvas está especialmente orientado para a exploração do problema, da solução e das hipóteses que necessitam de validação.</p>
+<p>Considero estas ferramentas úteis para evitar que uma ideia seja analisada apenas pelo seu potencial criativo.</p>
+<p>Fonte conceptual: Aula 13 — Business Model Canvas vs. Lean Canvas (Silva, s.d.).</p>
+<h4 class="sub-label" style="color:#C39CA7">BUSINESS MODEL CANVAS (VISÃO GLOBAL)</h4>
+<p>Mapeia a arquitetura operacional completa do negócio: parceiros-chave, atividades, recursos, proposta de valor, relação com clientes, canais, segmentos, estrutura de custos e fontes de receita.</p>
+<h4 class="sub-label" style="color:#C39CA7">LEAN CANVAS (VALIDAÇÃO DE HIPÓTESES)</h4>
+<p>Foca-se no encaixe problema-solução, métricas-chave e vantagem competitiva difícil de copiar — essencial para testar pressupostos antes de comprometer recursos.</p>
+<blockquote class="acad-quote" style="border-left-color:#C39CA7"><p>«Criatividade abre a porta; um modelo de negócio sustentável mantém-na aberta.»</p></blockquote></section>
+
+    <section class="doc-section">
+      <h3>Business Model Canvas: proposta individual</h3>
+      <p class="method-note">Proposta individual de modelo de negócio — todas as parcerias e receitas permanecem hipóteses por validar.</p>
+      <div class="canvas-grid" style="--accent:#C39CA7">
+        
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">1. PARCEIROS-CHAVE</div>
+        <p>Universidades, associações estudantis, organizações de prevenção da violência, fundações, empresas com programas de responsabilidade social, especialistas em segurança digital e potenciais entidades financiadoras. (Não existem parcerias confirmadas.)</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">2. ATIVIDADES-CHAVE</div>
+        <p>Desenvolvimento da aplicação, manutenção, testes, investigação das necessidades dos utilizadores, adaptação cultural, apoio técnico, proteção de dados e procura de financiamento.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">3. RECURSOS-CHAVE</div>
+        <p>Equipa técnica, competências de design e investigação, infraestrutura digital, orçamento de manutenção, apoio jurídico e conhecimentos de segurança digital.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">4. PROPOSTA DE VALOR</div>
+        <p>Facilitar uma saída discreta de situações desconfortáveis, apoiando a autonomia do utilizador através de chamadas simuladas e procurando assegurar acesso gratuito às funcionalidades essenciais.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">5. RELAÇÃO COM CLIENTES</div>
+        <p>Comunicação transparente, apoio ao utilizador, acessibilidade, recolha voluntária de feedback e informação clara sobre as limitações do serviço.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">6. CANAIS</div>
+        <p>Lojas de aplicações, redes sociais, instituições de ensino e eventuais organizações parceiras.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">7. SEGMENTOS DE CLIENTES</div>
+        <p>Utilizadores que possam desejar sair de situações sociais desconfortáveis e instituições potencialmente interessadas em financiar programas relacionados com a segurança e prevenção.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">8. ESTRUTURA DE CUSTOS</div>
+        <p>Desenvolvimento, alojamento, manutenção, proteção de dados, testes, acessibilidade, traduções, apoio técnico e divulgação.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">9. FONTES DE RECEITA</div>
+        <p>Contratos institucionais, programas de formação e prevenção, patrocínios responsáveis, donativos voluntários e possíveis apoios à inovação social. (Hipóteses por validar.)</p>
+      </div>
+    
+      </div>
+    </section>
+  
+
+    <section class="doc-section">
+      <h3>Lean Canvas: hipóteses a validar</h3>
+      
+      <div class="canvas-grid" style="--accent:#C39CA7">
+        
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">1. PROBLEMA</div>
+        <p>Dificuldade de sair de encontros ou outras situações sociais desconfortáveis.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">2. SEGMENTOS DE CLIENTES</div>
+        <p>Pessoas que possam enfrentar essas situações. O primeiro contacto exploratório foi realizado com alunas do IPAM.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">3. PROPOSTA ÚNICA DE VALOR</div>
+        <p>Disponibilizar uma forma discreta e acessível de recuperar autonomia em situações desconfortáveis.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">4. SOLUÇÃO</div>
+        <p>Aplicação de chamadas simuladas. A funcionalidade SOS constitui uma hipótese adicional, sujeita a validação independente.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">5. CANAIS</div>
+        <p>Distribuição digital, redes sociais, universidades e potenciais organizações parceiras.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">6. FONTES DE RECEITA</div>
+        <p>Financiamento institucional, programas de prevenção, patrocínios responsáveis, donativos e eventuais apoios.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">7. ESTRUTURA DE CUSTOS</div>
+        <p>Desenvolvimento, infraestrutura, manutenção, segurança digital, testes e adaptação linguística.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">8. MÉTRICAS-CHAVE</div>
+        <p>Facilidade de utilização, taxa de conclusão de tarefas em testes, falhas técnicas, compreensão da proposta de valor, satisfação voluntária, custos operacionais e cobertura financeira.</p>
+      </div>
+    
+
+      <div class="canvas-cell">
+        <div class="canvas-label" style="color:#C39CA7">9. VANTAGEM DIFÍCIL DE COPIAR</div>
+        <p>Ainda não existe uma vantagem comprovada. A confiança dos utilizadores, a qualidade da experiência e uma futura rede institucional validada poderiam tornar-se vantagens competitivas.</p>
+      </div>
+    
+      </div>
+    </section>
+  
+<section class="doc-section"><h3>Acesso gratuito e financiamento</h3>
+<p>O feedback das entrevistas levou-me a considerar que as funcionalidades essenciais da AlibiJá deveriam ser disponibilizadas gratuitamente.</p>
+<p>Contudo, gratuito para o consumidor não significa que o serviço não tenha custos. O desenvolvimento, a manutenção, a infraestrutura digital, os testes e a proteção de dados exigem recursos.</p>
+<p>Por essa razão, proponho explorar um modelo que combine acesso gratuito para utilizadores individuais com financiamento institucional.</p>
+<p>Universidades, organizações de prevenção, empresas e fundações poderiam, hipoteticamente, contribuir através de contratos, programas de formação, financiamento ou patrocínios responsáveis.</p>
+<p>Os donativos voluntários e os apoios à inovação social constituem outras possibilidades, embora não garantam estabilidade financeira.</p>
+<h4 class="sub-label" style="color:#C39CA7">PRINCÍPIOS DE ALINHAMENTO ÉTICO</h4>
+<p>Considero que seria importante evitar um modelo dependente da venda de dados pessoais ou da cobrança em situações de emergência.</p>
+<p>A sustentabilidade deveria resultar de um modelo alinhado com os valores da aplicação.</p>
+<h4 class="sub-label" style="color:#C39CA7">PASSOS DE VALIDAÇÃO ANTES DE AVANÇAR</h4>
+<p>1. Entrevistar potenciais financiadores (universidades, fundações e organizações de prevenção).</p>
+<p>2. Estimar os custos recorrentes de infraestrutura, manutenção e proteção de dados.</p>
+<p>3. Compreender se existe disponibilidade institucional real para financiar o serviço.</p>
+<p>Nota de transparência: esta é uma proposta individual, não um modelo financeiro aprovado pelo grupo.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-09" class="chapter" data-chapter-id="09">
+          <header class="chapter-header" style="--accent:#9DA782">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#9DA782"></span>
+              <span>CAPÍTULO 09 DE 13</span>
+            </div>
+            <h2>09 — Internacionalização e viabilidade</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Disponibilidade global e preparação de mercado</h3>
+<p>A ambição associada à AlibiJá é que a aplicação possa estar disponível internacionalmente, em vez de se limitar a um único país.</p>
+<p>No entanto, esta intenção levou-me a refletir sobre a diferença entre estar disponível digitalmente e estar verdadeiramente preparado para operar em diferentes mercados.</p>
+<p>Uma aplicação pode ser disponibilizada através da internet, mas isso não significa que tenha sido adaptada às necessidades, à cultura e às condições de utilização de todos os países.</p>
+<p>Uma ferramenta relacionada com a segurança exige especial atenção à língua, à privacidade, à confiança dos consumidores e à forma como as funcionalidades são compreendidas.</p>
+<p>Uma eventual integração com serviços reais de emergência também não pode ser considerada universal. Cada mercado possui condições específicas que necessitam de ser investigadas.</p>
+<p>Por essa razão, considero mais responsável estudar uma estratégia de internacionalização progressiva, em vez de assumir que a mesma solução poderá ser imediatamente lançada em todos os países.</p>
+<p>A ambição pode ser global, mas a implementação deve ser fundamentada.</p>
+<p>Reflexão estratégica sobre a disponibilidade internacional do serviço.</p>
+<h4 class="sub-label" style="color:#9DA782">DISPONIBILIDADE DIGITAL  ≠  PREPARAÇÃO DE MERCADO</h4>
+<p class="bullet">• Quatro dimensões críticas de preparação: língua e localização, enquadramento legal de privacidade, confiança cultural do consumidor e compatibilidade institucional.</p>
+<p class="bullet">• Nota de rigor: esta análise constitui uma reflexão estratégica sobre a ambição internacional, sem assumir um país-alvo selecionado pelo grupo.</p></section>
+<section class="doc-section"><h3>Pesquisa e seleção de mercados</h3>
+<p>A pesquisa de mercados permite compreender as condições em que uma empresa pretende introduzir um produto ou serviço.</p>
+<p>No caso da AlibiJá, consideraria importante investigar a dimensão da necessidade, o acesso a smartphones, a maturidade digital, os comportamentos sociais, a concorrência e a disponibilidade de potenciais parceiros.</p>
+<p>Também seria necessário analisar as condições de proteção de dados, as características linguísticas e os requisitos específicos de cada mercado.</p>
+<p>A investigação permitiria comparar alternativas e identificar mercados que apresentassem condições adequadas para uma primeira fase de lançamento.</p>
+<p>Considero que uma decisão de internacionalização não deve basear-se apenas na dimensão de um país ou no número potencial de consumidores. Deve também considerar a capacidade da empresa para adaptar, financiar e manter o serviço.</p>
+<p>Utilizaria fontes oficiais, estudos de mercado, dados estatísticos e entrevistas locais para fundamentar a decisão.</p>
+<h4 class="sub-label" style="color:#9DA782">SEQUÊNCIA DE INTERNACIONALIZAÇÃO FUNDAMENTADA</h4>
+<h4 class="sub-label" style="color:#9DA782">01. INVESTIGAR</h4>
+<p>Recolher dados oficiais, estatísticos e qualitativos locais.</p>
+<h4 class="sub-label" style="color:#9DA782">02. COMPARAR</h4>
+<p>Avaliar maturidade digital, privacidade, língua e parceiros.</p>
+<h4 class="sub-label" style="color:#9DA782">03. SELECIONAR</h4>
+<p>Escolher mercados prioritários alinhados com a capacidade da empresa.</p>
+<h4 class="sub-label" style="color:#9DA782">04. ADAPTAR</h4>
+<p>Ajustar comunicação, linguagem e proposta de valor ao contexto.</p>
+<h4 class="sub-label" style="color:#9DA782">05. TESTAR</h4>
+<p>Validar compreensão e confiança junto de utilizadores locais.</p>
+<h4 class="sub-label" style="color:#9DA782">06. LANÇAR</h4>
+<p>Implementar a entrada de forma progressiva e monitorizada.</p>
+<h4 class="sub-label" style="color:#9DA782">07. AVALIAR</h4>
+<p>Medir métricas de adoção, sustentabilidade e impacto.</p>
+<h4 class="sub-label" style="color:#9DA782">O QUE FARIA DIFERENTE</h4>
+<p>Antes de avançar para uma estratégia global, procuraria criar uma comparação estruturada de mercados e identificar os critérios prioritários para a AlibiJá.</p></section>
+<section class="doc-section"><h3>Diferenças culturais e proposta de valor</h3>
+<p>Uma das aprendizagens mais relevantes sobre internacionalização é compreender que o comportamento dos consumidores pode variar entre contextos culturais.</p>
+<p>Uma proposta de valor que seja bem recebida num mercado pode ser interpretada de forma diferente noutro.</p>
+<p>No caso da AlibiJá, existem diferentes formas possíveis de interpretar a utilização de uma chamada simulada. Algumas pessoas podem compreendê-la como uma ferramenta de autonomia e segurança. Outras podem associá-la à desonestidade ou à falta de transparência nas relações interpessoais.</p>
+<p>Estas diferenças não devem ser ignoradas quando se pretende internacionalizar uma solução. Considero necessário adaptar a comunicação, os exemplos de utilização e a forma como a proposta de valor é apresentada.</p>
+<p>No entanto, adaptar uma solução não significa abandonar completamente a sua identidade. A finalidade central deve permanecer reconhecível, enquanto os elementos de comunicação e implementação podem ser ajustados ao mercado.</p>
+<p>Esta aprendizagem tornou-se particularmente importante na resolução da Internationalisation Curveball.</p>
+<h4 class="sub-label" style="color:#9DA782">LEITURA A — AUTONOMIA E SEGURANÇA PESSOAL</h4>
+<p>A chamada simulada é percecionada como um recurso discreto de proteção e autodefesa social que devolve controlo ao utilizador em situações desconfortáveis.</p>
+<h4 class="sub-label" style="color:#9DA782">LEITURA B — DESONESTIDADE E FALTA DE TRANSPARÊNCIA</h4>
+<p>Noutros contextos culturais ou enquadramentos comunicacionais, o mesmo mecanismo pode ser associado a manipulação ou falta de frontalidade nas relações interpessoais.</p>
+<blockquote class="acad-quote" style="border-left-color:#9DA782"><p>«Internacionalizar não é apenas traduzir palavras. É compreender significados.»</p></blockquote></section>
+<section class="doc-section"><h3>Estratégias B2B e B2C</h3>
+<p>O B2C, Business to Consumer, corresponde à relação entre uma empresa e os consumidores individuais. O B2B, Business to Business, corresponde à relação comercial entre organizações.</p>
+<p>No caso da AlibiJá, a disponibilização da aplicação aos utilizadores individuais aproxima-se de uma estratégia B2C, mesmo que o acesso às funcionalidades essenciais seja gratuito.</p>
+<p>No entanto, a sustentabilidade do projeto poderia também ser estudada através de uma estratégia B2B. Universidades, empresas ou organizações poderiam contratar programas de formação, prevenção ou implementação institucional relacionados com a finalidade da aplicação.</p>
+<p>Esta abordagem permitiria distinguir o utilizador do serviço da entidade que o financia.</p>
+<p>Considero que combinar uma distribuição B2C com um possível financiamento B2B poderia ser coerente com a proposta de valor da AlibiJá. Contudo, seria necessário validar a existência de organizações interessadas em financiar esses serviços e compreender se as receitas conseguiriam cobrir os custos.</p>
+<p>Não existem contratos ou financiamentos confirmados.</p>
+<h4 class="sub-label" style="color:#9DA782">B2C — BUSINESS TO CONSUMER (UTILIZAÇÃO)</h4>
+<p class="bullet">• Utilizador individual.</p>
+<p class="bullet">• Acesso direto à aplicação.</p>
+<p class="bullet">• Foco na segurança e autonomia pessoal.</p>
+<p class="bullet">• Possibilidade de acesso gratuito às funcionalidades essenciais.</p>
+<h4 class="sub-label" style="color:#9DA782">B2B — BUSINESS TO BUSINESS (FINANCIAMENTO)</h4>
+<p class="bullet">• Organização financiadora ou cliente institucional (universidades, empresas, organizações).</p>
+<p class="bullet">• Contratos institucionais e programas.</p>
+<p class="bullet">• Prevenção e responsabilidade social.</p>
+<p class="bullet">• Potencial financiamento do funcionamento da plataforma.</p></section>
+<section class="doc-section"><h3>Investimento, custos e viabilidade económica</h3>
+<p>Uma ideia de negócio necessita de ser analisada não apenas pela sua proposta de valor, mas também pela sua viabilidade financeira.</p>
+<p>Uma das atividades trabalhadas na aula relacionou-se com a identificação dos custos fixos, investimento, previsão de vendas, concorrência, dimensão do mercado e quotas de mercado.</p>
+<p>Aprendi que uma previsão financeira deve resultar de pressupostos identificados e de dados que possam ser fundamentados.</p>
+<p>No caso da AlibiJá, começaria por distinguir os custos necessários à criação inicial da aplicação dos custos associados ao seu funcionamento.</p>
+<p>A análise da concorrência deveria identificar soluções que respondem à mesma necessidade, mesmo que utilizem tecnologias diferentes.</p>
+<h4 class="sub-label" style="color:#9DA782">RIGOR FINANCEIRO &amp; TRANSPARÊNCIA</h4>
+<p>Não são apresentadas estimativas monetárias como valores confirmados, porque ainda não foram recolhidos orçamentos técnicos nem dados financeiros suficientes para sustentar valores exatos.</p>
+<h4 class="sub-label" style="color:#9DA782">01. INVESTIMENTO INICIAL</h4>
+<p class="bullet">• Desenvolvimento do produto, design e programação.</p>
+<p class="bullet">• Testes funcionais e de usabilidade.</p>
+<p class="bullet">• Preparação jurídica e técnica (privacidade e termos).</p>
+<p class="bullet">• Criação dos materiais de lançamento.</p>
+<h4 class="sub-label" style="color:#9DA782">02. CUSTOS FIXOS RECORRENTES</h4>
+<p class="bullet">• Alojamento e serviços de infraestrutura contratados.</p>
+<p class="bullet">• Manutenção base e licenças de software.</p>
+<p class="bullet">• Equipa permanente e apoio administrativo e técnico.</p>
+<h4 class="sub-label" style="color:#9DA782">03. CUSTOS VARIÁVEIS</h4>
+<p class="bullet">• Utilização adicional de serviços tecnológicos.</p>
+<p class="bullet">• Processamento de chamadas simuladas.</p>
+<p class="bullet">• Recursos relacionados com o volume de utilizadores e apoio/distribuição.</p></section>
+<section class="doc-section"><h3>Projeções financeiras e métricas</h3>
+<p>Para desenvolver uma previsão de vendas, seria necessário identificar o mercado relevante, selecionar um concorrente comparável e conhecer a sua quota de mercado. Uma das hipóteses trabalhadas na aula consiste em assumir, para efeitos de simulação, uma quota equivalente à de um concorrente — utilizada como pressuposto de cenário e não como garantia.</p>
+<p>No caso da AlibiJá, é essencial distinguir utilizadores gratuitos de clientes efetivamente pagantes.</p>
+<h4 class="sub-label" style="color:#9DA782">FÓRMULAS DE SIMULAÇÃO FINANCEIRA</h4>
+<p class="bullet">• Quota de mercado = vendas da empresa ÷ vendas totais do mercado × 100</p>
+<p class="bullet">• Utilizadores estimados = dimensão do mercado relevante × quota de utilização assumida</p>
+<p class="bullet">• Receitas B2B = número de contratos × valor médio por contrato</p>
+<p class="bullet">• Receitas B2C = número de utilizadores pagantes × preço médio (se existirem serviços pagos)</p>
+<p class="bullet">• Receita total = receitas B2B + receitas B2C + outras receitas reconhecidas</p>
+<p class="bullet">• Resultado operacional = receita total − custos operacionais</p>
+<p class="bullet">• Ponto de equilíbrio (modelo B2B) = custos fixos ÷ margem de contribuição média por contrato</p>
+<blockquote class="acad-quote" style="border-left-color:#9DA782"><p>«Uma previsão é uma ferramenta de apoio à decisão, não uma promessa sobre o futuro.»</p></blockquote>
+<h4 class="sub-label" style="color:#9DA782">PRESSUPOSTOS E PROJEÇÃO (CENÁRIO BASE)</h4></section>
+
+      <section class="doc-section">
+        <h3>Simulação económica académica — mercado de Espanha (cenário base)</h3>
+        <p class="method-note">Nota metodológica: todos os valores apresentados nesta secção representam pressupostos académicos declarados de um projeto-piloto e não resultados financeiros observados, orçamentos comerciais nem contratos confirmados. Espanha constitui uma proposta individual para efeitos de simulação académica.</p>
+        <p>Para efeitos de simulação académica, selecionei Espanha como potencial mercado de expansão da AlibiJá. Esta escolha é uma proposta individual de trabalho académico — não correspondendo a uma escolha oficialmente confirmada pelo grupo — e fundamenta-se na proximidade geográfica com Portugal, na possibilidade de adaptação linguística e cultural e na existência de um segmento universitário que poderá facilitar uma estratégia inicial de entrada através de parcerias institucionais.</p>
+<p>De acordo com os dados provisórios publicados pelo Ministerio de Ciencia, Innovación y Universidades (Datos y cifras del Sistema Universitario Español 2025/26, tabela 3.1.1), o sistema universitário espanhol registou 1 827 272 estudantes no ano letivo de 2024/2025. Este valor representa a dimensão do segmento populacional considerado na análise, não correspondendo necessariamente à procura efetiva pela aplicação. Complementarmente, o Instituto Nacional de Estadística (INE) indica uma taxa de utilização da Internet de 96,3% na população entre os 16 e os 74 anos em 2025 (com atualização contextual posterior de 97,6% em 2026, referida apenas como enquadramento complementar sem alterar a base da simulação).</p>
+<p>A existência de aplicações de simulação de chamadas, como a Fake Call – Prank, demonstra que a funcionalidade tecnológica já possui expressão no mercado digital. No entanto, considero que a AlibiJá poderá diferenciar-se através de um posicionamento orientado para a autonomia, a discrição e a segurança pessoal, em vez de privilegiar exclusivamente o entretenimento.</p>
+<p>A proposta de sustentabilidade financeira baseia-se numa estratégia que combina a disponibilização gratuita das funcionalidades essenciais aos utilizadores individuais (B2C) com a possibilidade de financiamento institucional (B2B).</p>
+<p>Considerando uma taxa de adoção hipotética de 0,10% do segmento universitário espanhol, estima-se uma base inicial de aproximadamente 1 827 utilizadores.</p>
+<p>A contratação hipotética de doze programas institucionais, com um valor anual médio de 2 500 euros, permitiria gerar uma receita anual de 30 000 euros.</p>
+<p>Considerando custos operacionais anuais de 27 654 euros, o cenário base apresentaria um resultado operacional simplificado positivo de 2 346 euros. Contudo, a recuperação do investimento inicial de 12 000 euros não ocorreria integralmente durante o primeiro ano.</p>
+<p>Esta análise permite compreender que a gratuitidade para o utilizador não implica a inexistência de um modelo económico. A sustentabilidade dependeria da capacidade de estabelecer relações institucionais, controlar os custos tecnológicos e demonstrar o valor social da solução.</p>
+<p>Todos os valores financeiros apresentados constituem pressupostos académicos de um projeto-piloto — não são orçamentos comerciais, custos observados, receitas efetivas nem contratos confirmados. O termo «investimento inicial» é utilizado de forma abrangente para despesas iniciais de arranque, sem classificar automaticamente todas as rubricas de preparação, comunicação ou desenvolvimento como CAPEX contabilístico.</p>
+        <h4 class="sub-label" style="color:#9DA782">QUADRO SÍNTESE DO CENÁRIO BASE — ESPANHA</h4>
+        
+    <table class="acad-table" style="--accent:#9DA782">
+      <thead><tr><th class="">Indicador</th><th class="">Cenário Base (Simulação Académica — Espanha)</th></tr></thead>
+      <tbody><tr class=""><td class="">Mercado internacional experimental</td><td class="">Espanha (proposta individual para efeitos de simulação académica)</td></tr>
+<tr class=""><td class="">Segmento inicial</td><td class="">Estudantes universitários</td></tr>
+<tr class=""><td class="">Dimensão do segmento em 2024/2025</td><td class="">1 827 272 estudantes universitários (MICIU, Datos y cifras del SUE 2025/26, tabela 3.1.1 — dados provisórios)</td></tr>
+<tr class=""><td class="">Indicador de maturidade digital (base 2025)</td><td class="">96,3% da população espanhola entre os 16 e os 74 anos utilizou a Internet nos três meses anteriores ao inquérito de 2025 (INE, 2025). Nota contextual complementar: a edição de 2026 do INE indica 97,6% (sem alterar a base desta simulação).</td></tr>
+<tr class=""><td class="">Concorrente funcional</td><td class="">Fake Call – Prank, GameAndro</td></tr>
+<tr class=""><td class="">Indicador do concorrente</td><td class="">Mais de 50 milhões de transferências globais acumuladas na Google Play</td></tr>
+<tr class=""><td class="">Quota real do concorrente</td><td class="">Não determinável com os dados públicos disponíveis (as transferências globais acumuladas não equivalem a utilizadores ativos nem permitem calcular a quota no segmento universitário espanhol)</td></tr>
+<tr class=""><td class="">Taxa de adoção assumida</td><td class="">0,10% do segmento universitário</td></tr>
+<tr class=""><td class="">Utilizadores estimados</td><td class="">1 827 utilizadores</td></tr>
+<tr class=""><td class="">Investimento inicial</td><td class="">12 000 €</td></tr>
+<tr class=""><td class="">Custos fixos anuais</td><td class="">24 000 €</td></tr>
+<tr class=""><td class="">Custo variável anual por utilizador</td><td class="">2 €</td></tr>
+<tr class=""><td class="">Custos variáveis anuais</td><td class="">3 654 € (1 827 utilizadores × 2 €)</td></tr>
+<tr class=""><td class="">Contratos institucionais previstos</td><td class="">12 contratos institucionais</td></tr>
+<tr class=""><td class="">Valor anual por contrato</td><td class="">2 500 €</td></tr>
+<tr class=""><td class="">Receitas B2B previstas</td><td class="">30 000 €</td></tr>
+<tr class=""><td class="">Receitas B2C previstas</td><td class="">0 €, mantendo gratuitamente as funcionalidades essenciais</td></tr>
+<tr class=""><td class="">Custos operacionais</td><td class="">27 654 €</td></tr>
+<tr class="row-emphasis"><td class="">Resultado operacional simplificado</td><td class="">+2 346 € (positivo)</td></tr>
+<tr class="row-emphasis"><td class="">Saldo após investimento inicial</td><td class="">−9 654 € (negativo no primeiro ano)</td></tr>
+<tr class="row-emphasis"><td class="">Ponto de equilíbrio operacional</td><td class="">12 contratos institucionais (27 654 € ÷ 2 500 € = 11,0616 → 12 contratos inteiros)</td></tr>
+<tr class="row-emphasis"><td class="">Cobertura operacional e do investimento no primeiro ano</td><td class="">16 contratos institucionais ((27 654 € + 12 000 €) ÷ 2 500 € = 15,8616 → 16 contratos inteiros)</td></tr></tbody>
+    </table>
+  
+        <div class="two-col-tables">
+          <div>
+            <h4 class="sub-label" style="color:#9DA782">DESAGREGAÇÃO DO INVESTIMENTO INICIAL (12 000 €)</h4>
+            
+    <table class="acad-table" style="--accent:#9DA782">
+      <thead><tr><th class="">Rubrica de Investimento Inicial (Simulação Académica)</th><th class="num-col">Valor Estimado</th></tr></thead>
+      <tbody><tr class=""><td class="">Desenvolvimento e programação</td><td class="num-col">6 000 €</td></tr>
+<tr class=""><td class="">Design e experiência do utilizador</td><td class="num-col">2 000 €</td></tr>
+<tr class=""><td class="">Testes técnicos e de usabilidade</td><td class="num-col">1 000 €</td></tr>
+<tr class=""><td class="">Preparação jurídica e proteção de dados</td><td class="num-col">1 500 €</td></tr>
+<tr class=""><td class="">Adaptação linguística</td><td class="num-col">750 €</td></tr>
+<tr class=""><td class="">Materiais de lançamento</td><td class="num-col">750 €</td></tr>
+<tr class="row-emphasis"><td class="">Total de investimento inicial estimado</td><td class="num-col">12 000 €</td></tr></tbody>
+    </table>
+  
+          </div>
+          <div>
+            <h4 class="sub-label" style="color:#9DA782">DESAGREGAÇÃO DOS CUSTOS FIXOS ANUAIS (24 000 €)</h4>
+            
+    <table class="acad-table" style="--accent:#9DA782">
+      <thead><tr><th class="">Rubrica de Custos Fixos Anuais (Simulação Académica)</th><th class="num-col">Valor Anual Estimado</th></tr></thead>
+      <tbody><tr class=""><td class="">Manutenção e apoio técnico</td><td class="num-col">12 000 €</td></tr>
+<tr class=""><td class="">Infraestrutura digital base</td><td class="num-col">3 600 €</td></tr>
+<tr class=""><td class="">Licenças e serviços tecnológicos</td><td class="num-col">2 400 €</td></tr>
+<tr class=""><td class="">Administração, privacidade e apoio jurídico</td><td class="num-col">2 400 €</td></tr>
+<tr class=""><td class="">Comunicação e desenvolvimento de parcerias</td><td class="num-col">3 600 €</td></tr>
+<tr class="row-emphasis"><td class="">Total de custos fixos anuais estimados</td><td class="num-col">24 000 €</td></tr></tbody>
+    </table>
+  
+          </div>
+        </div>
+      </section>
+    
+
+      <section class="doc-section">
+        <h3>Simulação de equivalência competitiva</h3>
+        <p>Uma das metodologias exploradas em aula consiste em assumir, para efeitos de previsão, uma quota equivalente à de um concorrente comparável.</p>
+<p>A aplicação Fake Call – Prank constitui uma referência funcional devido à possibilidade de simular chamadas. Contudo, os dados públicos disponíveis sobre as suas transferências globais não permitem calcular a sua quota efetiva no segmento universitário espanhol.</p>
+<p>Por essa razão, considero mais rigoroso desenvolver uma simulação hipotética de equivalência competitiva, distinguindo a dimensão da população-alvo, a taxa de penetração e a quota do mercado relevante.</p>
+        <div class="eq-grid">
+          <div class="eq-box" style="border-top-color:#9DA782">
+            <div class="eq-label" style="color:#9DA782">01 · EXERCÍCIO DA TAXA DE PENETRAÇÃO (POPULAÇÃO UNIVERSITÁRIA)</div>
+            <p class="eq-formula">1 827 272 × 0,001 = 1 827,272 → 1 827 utilizadores</p>
+            <p class="eq-note">Denominador: população universitária espanhola em 2024/2025 (1 827 272 estudantes, dados provisórios MICIU). Taxa assumida: 0,10% (não observada).</p>
+          </div>
+          <div class="eq-box" style="border-top-color:#9DA782">
+            <div class="eq-label" style="color:#9DA782">02 · EXERCÍCIO DIDÁTICO DE QUOTA DE MERCADO (EXCLUSIVAMENTE HIPOTÉTICO)</div>
+            <p class="eq-formula">Concorrente: 1 827 ÷ 18 270 × 100 = 10%<br/>AlibiJá: 18 270 × 10% = 1 827 utilizadores</p>
+            <p class="eq-note">Pressupostos exclusivamente ilustrativos para aplicar a fórmula trabalhada em aula (mercado relevante hipotético de 18 270 utilizadores ativos de aplicações comparáveis, concorrente com 1 827 utilizadores ativos = 10% de quota).</p>
+          </div>
+        </div>
+        
+    <figure class="board-fig" style="--accent:#9DA782">
+      <div class="board-frame">
+        <img src="../assets/aistudio/01_equivalencia_competitiva_documento_53448d05.png" alt="Síntese gráfica da simulação hipotética de equivalência competitiva: distinção entre taxa de penetração no universo universitário (0,10% de 1 827 272 estudantes) e exercício didático de quota de mercado (10% num mercado relevante hipotético de 18 270 contas ativas)." />
+      </div>
+      <figcaption><span class="fig-num">Quadro Visual 02 (Equivalência Competitiva)</span> — Síntese gráfica da simulação hipotética de equivalência competitiva: distinção entre taxa de penetração no universo universitário (0,10% de 1 827 272 estudantes) e exercício didático de quota de mercado (10% num mercado relevante hipotético de 18 270 contas ativas).</figcaption>
+    </figure>
+  
+        <blockquote class="acad-quote" style="border-left-color:#9DA782">
+          <p>Este exercício permite aplicar a metodologia de equivalência competitiva trabalhada em aula sem apresentar dados fictícios como informação observada. Os valores de 18 270 utilizadores e 10% de quota são hipóteses exclusivamente ilustrativas, não correspondendo a medições reais do mercado espanhol. A taxa de penetração de 0,10% utiliza como denominador a população universitária, enquanto a quota hipotética de 10% utiliza como denominador um mercado relevante de utilizadores de aplicações comparáveis.</p>
+        </blockquote>
+        <p>Importa ainda sublinhar que o número de utilizadores gratuitos estimados (1 827 utilizadores B2C) não equivale diretamente ao número de clientes pagantes. Na proposta de modelo de negócio da AlibiJá, as receitas continuam a resultar exclusivamente do financiamento institucional B2B através de contratos anuais com entidades parceiras.</p>
+      </section>
+    
+
+      <section class="doc-section">
+        <h3>Análise de cenários financeiros</h3>
+        <p>Análise de sensibilidade em três cenários hipotéticos, mantendo constantes o número estimado de utilizadores (1 827), o custo variável (3 654 €), os custos fixos (24 000 €), o investimento inicial (12 000 €) e o valor anual por contrato (2 500 €).</p>
+        
+    <table class="acad-table" style="--accent:#9DA782">
+      <thead><tr><th class="">Indicador</th><th class="num-col">Prudente</th><th class="num-col">Base</th><th class="num-col">Favorável</th></tr></thead>
+      <tbody><tr class=""><td class="">Contratos institucionais</td><td class="num-col">8</td><td class="num-col">12</td><td class="num-col">16</td></tr>
+<tr class=""><td class="">Receita anual</td><td class="num-col">20 000 €</td><td class="num-col">30 000 €</td><td class="num-col">40 000 €</td></tr>
+<tr class=""><td class="">Custos fixos</td><td class="num-col">24 000 €</td><td class="num-col">24 000 €</td><td class="num-col">24 000 €</td></tr>
+<tr class=""><td class="">Custos variáveis</td><td class="num-col">3 654 €</td><td class="num-col">3 654 €</td><td class="num-col">3 654 €</td></tr>
+<tr class=""><td class="">Custos operacionais totais</td><td class="num-col">27 654 €</td><td class="num-col">27 654 €</td><td class="num-col">27 654 €</td></tr>
+<tr class="row-emphasis"><td class="">Resultado operacional</td><td class="num-col">−7 654 €</td><td class="num-col">+2 346 €</td><td class="num-col">+12 346 €</td></tr>
+<tr class=""><td class="">Investimento inicial</td><td class="num-col">12 000 €</td><td class="num-col">12 000 €</td><td class="num-col">12 000 €</td></tr>
+<tr class="row-emphasis"><td class="">Saldo após investimento</td><td class="num-col">−19 654 €</td><td class="num-col">−9 654 €</td><td class="num-col">+346 €</td></tr></tbody>
+    </table>
+  
+        
+    <figure class="board-fig" style="--accent:#9DA782">
+      <div class="board-frame">
+        <img src="../assets/aistudio/02_cenarios_financeiros_documento_8378925a.png" alt="Comparação gráfica dos três cenários financeiros hipotéticos (Prudente: 8 contratos; Base: 12 contratos; Favorável: 16 contratos), mantendo constantes os restantes pressupostos operacionais." />
+      </div>
+      <figcaption><span class="fig-num">Quadro Visual 03 (Cenários Financeiros)</span> — Comparação gráfica dos três cenários financeiros hipotéticos (Prudente: 8 contratos; Base: 12 contratos; Favorável: 16 contratos), mantendo constantes os restantes pressupostos operacionais.</figcaption>
+    </figure>
+  
+        <p>A comparação entre cenários permite compreender a sensibilidade do modelo de negócio à capacidade de estabelecer contratos institucionais.</p>
+<p>No cenário prudente, a receita não seria suficiente para cobrir os custos operacionais.</p>
+<p>No cenário base, seria possível alcançar um resultado operacional positivo, embora insuficiente para recuperar integralmente o investimento inicial durante o primeiro ano.</p>
+<p>No cenário favorável, a contratação de dezasseis programas institucionais permitiria cobrir os custos operacionais e o investimento inicial, de acordo com os pressupostos simplificados utilizados.</p>
+<p>Esta análise reforça a importância de validar o interesse dos potenciais financiadores antes de comprometer recursos significativos com a expansão internacional.</p>
+        <div class="eq-grid">
+          <div class="eq-box" style="border-top-color:#9DA782">
+            <div class="eq-label" style="color:#9DA782">EQUILÍBRIO OPERACIONAL</div>
+            <p class="eq-formula">27 654 ÷ 2 500 = 11,0616 → 12 contratos inteiros</p>
+          </div>
+          <div class="eq-box" style="border-top-color:#9DA782">
+            <div class="eq-label" style="color:#9DA782">COBERTURA OPERACIONAL + INVESTIMENTO (1.º ANO)</div>
+            <p class="eq-formula">(27 654 + 12 000) ÷ 2 500 = 15,8616 → 16 contratos inteiros</p>
+          </div>
+        </div>
+        <p class="method-note">Estes cálculos assumem que os custos permanecem constantes nos três cenários e não incluem impostos, depreciações, encargos financeiros ou alterações adicionais na estrutura de custos.</p>
+      </section>
+    
+          </div>
+        </article>
+      
+
+        <article id="cap-10" class="chapter" data-chapter-id="10">
+          <header class="chapter-header" style="--accent:#8B94B3">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#8B94B3"></span>
+              <span>CAPÍTULO 10 DE 13</span>
+            </div>
+            <h2>10 — Curveball: diagnóstico e alternativas</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Enquadramento do desafio individual</h3>
+<p>Ao longo de um projeto de internacionalização, podem surgir acontecimentos inesperados que obrigam uma empresa a rever decisões anteriormente tomadas.</p>
+<p>O desafio Internationalisation Curveball procura simular uma alteração às condições do projeto e avaliar a capacidade de adaptação estratégica.</p>
+<p>Neste exercício, não pretendo alterar o projeto real do grupo, mas analisar individualmente a forma como responderia ao cenário atribuído.</p>
+<p>A situação apresentada obriga-me a questionar a comunicação, o posicionamento e a interpretação da proposta de valor da AlibiJá.</p>
+<h4 class="sub-label" style="color:#8B94B3">COMUNICAÇÃO CONFIDENCIAL ATRIBUÍDA EM AULA</h4>
+<p>Data de atribuição: 8 de dezembro de 2026</p>
+<p>Cenário hipotético individual — A análise seguinte não altera o plano coletivo do grupo.</p></section>
+<section class="doc-section"><h3>Enunciado da Internationalisation Curveball</h3>
+<h4 class="sub-label" style="color:#8B94B3">CENÁRIO HIPOTÉTICO ATRIBUÍDO (08 DE DEZEMBRO DE 2026)</h4>
+<blockquote class="acad-quote" style="border-left-color:#8B94B3"><p>«Duas semanas antes do lançamento no mercado internacional escolhido, um vídeo sobre o vosso serviço torna-se viral. No entanto, ao contrário do esperado, uma parte significativa do público considera que o serviço promove a desonestidade nas relações pessoais. A marca começa a receber críticas e um potencial parceiro local suspende a colaboração. Como deverá adaptar a proposta de valor, o posicionamento e a estratégia sem perder a identidade do negócio?»</p></blockquote>
+<h4 class="sub-label" style="color:#8B94B3">GUIÃO ESTRUTURADO DE RESOLUÇÃO</h4>
+<h4 class="sub-label" style="color:#8B94B3">01. IMPACTO</h4>
+<p>Qual foi o impacto do acontecimento na reputação, procura, parceiros e recursos?</p>
+<h4 class="sub-label" style="color:#8B94B3">02. ALTERNATIVAS</h4>
+<p>Que caminhos estratégicos existem e quais os seus trade-offs?</p>
+<h4 class="sub-label" style="color:#8B94B3">03. DECISÃO</h4>
+<p>Que decisões tomaria perante a crise e que limites éticos preservaria?</p>
+<h4 class="sub-label" style="color:#8B94B3">04. ADAPTAÇÃO</h4>
+<p>Como adaptaria a proposta de valor, a comunicação, o calendário e o parceiro?</p>
+<h4 class="sub-label" style="color:#8B94B3">05. FUNDAMENTAÇÃO</h4>
+<p>Como justificaria essas decisões com base nas ferramentas e aprendizagens da UC?</p></section>
+<section class="doc-section"><h3>Impacto reputacional, comercial e financeiro</h3>
+<p>Perante este cenário, a minha primeira preocupação seria perceber que existe uma diferença entre a finalidade com que desenvolvemos a AlibiJá e a forma como parte do público interpreta a aplicação.</p>
+<p>O facto de um vídeo se tornar viral não representa necessariamente uma oportunidade positiva. Neste caso, o aumento da visibilidade é acompanhado por críticas que podem comprometer a confiança na marca precisamente antes do lançamento internacional.</p>
+<p>O principal problema é uma possível associação entre a utilização de chamadas simuladas e a promoção da desonestidade nas relações pessoais. Esta interpretação ameaça a proposta de valor da AlibiJá, porque desvia a atenção da sua finalidade de segurança e autonomia.</p>
+<p>A suspensão da colaboração por parte de um potencial parceiro local agrava o problema, reduzindo a credibilidade e podendo dificultar o acesso ao novo mercado.</p>
+<p>A existência destes riscos não significa que a procura tenha desaparecido. Significa que é necessário investigar e adaptar a estratégia.</p>
+<h4 class="sub-label" style="color:#8B94B3">1. REPUTAÇÃO</h4>
+<p>A marca pode passar a ser associada a comportamentos considerados desonestos.</p>
+<h4 class="sub-label" style="color:#8B94B3">2. COMERCIAL</h4>
+<p>A confiança dos consumidores e a adesão inicial podem diminuir.</p>
+<h4 class="sub-label" style="color:#8B94B3">3. PARCERIAS</h4>
+<p>A suspensão da colaboração reduz a capacidade de entrada no mercado.</p>
+<h4 class="sub-label" style="color:#8B94B3">4. FINANCEIRO</h4>
+<p>Podem surgir custos adicionais de comunicação, investigação e reformulação dos materiais.</p>
+<h4 class="sub-label" style="color:#8B94B3">5. ESTRATÉGICO</h4>
+<p>A empresa necessita de reconsiderar o posicionamento e a preparação do lançamento.</p></section>
+<section class="doc-section"><h3>Aplicação do Design Thinking à crise</h3>
+<p>Considero que a melhor forma de compreender este problema seria voltar a aplicar o Design Thinking antes de tomar decisões precipitadas.</p>
+<p>Responder à crise sem compreender primeiro as preocupações reais do público e do parceiro poderia agravar o problema.</p>
+<p>A iteração permitiria modificar novamente a comunicação caso os testes demonstrassem que a interpretação negativa permanecia.</p>
+<p>Perante a crise, considero prioritário compreender as preocupações do público antes de tomar decisões.</p>
+<h4 class="sub-label" style="color:#8B94B3">EMPATIZAR</h4>
+<p>Ouvir as pessoas que criticaram a aplicação, entrevistar potenciais utilizadores locais e conversar com o parceiro sobre os motivos da suspensão.</p>
+<h4 class="sub-label" style="color:#8B94B3">DEFINIR</h4>
+<p>Analisar se a reação negativa resulta da mensagem publicitária, do nome da aplicação, das funcionalidades, dos exemplos de utilização ou da sua combinação.</p>
+<h4 class="sub-label" style="color:#8B94B3">IDEALIZAR</h4>
+<p>Explorar alternativas de posicionamento, comunicação e apresentação da aplicação, mantendo o objetivo de segurança e autonomia.</p>
+<h4 class="sub-label" style="color:#8B94B3">PROTOTIPAR</h4>
+<p>Criar novas versões dos materiais de lançamento, exemplos de utilização e propostas de comunicação.</p>
+<h4 class="sub-label" style="color:#8B94B3">TESTAR</h4>
+<p>Apresentar as alternativas a potenciais utilizadores e avaliar a compreensão da proposta de valor, a confiança e a adequação cultural.</p></section>
+<section class="doc-section"><h3>Avaliação de alternativas estratégicas</h3>
+<p>ALTERNATIVA A — Manter o lançamento sem alterações.</p>
+<p>Vantagens: Preserva o calendário, evita custos imediatos de reformulação e mantém a estratégia inicialmente planeada.</p>
+<p>Desvantagens: Ignora as críticas, pode agravar a crise de reputação e dificultar a recuperação da relação com o parceiro.</p>
+<p>ALTERNATIVA B — Reposicionar a aplicação.</p>
+<p>Vantagens: Permite preservar a funcionalidade central e clarificar a finalidade de segurança. Pode melhorar a compreensão da proposta de valor.</p>
+<p>Desvantagens: Exige reformulação dos materiais, novos testes e investimento em comunicação.</p>
+<p>ALTERNATIVA C — Alterar profundamente o serviço.</p>
+<p>Vantagens: Poderia reduzir a associação entre chamadas simuladas e desonestidade.</p>
+<p>Desvantagens: Poderia eliminar uma funcionalidade central e afastar a aplicação da necessidade originalmente explorada.</p>
+<p>ALTERNATIVA D — Adiar temporariamente o lançamento.</p>
+<p>Vantagens: Permite investigar a crise, validar alternativas e recuperar confiança.</p>
+<p>Desvantagens: Atrasa a entrada no mercado e pode aumentar os custos.</p>
+<h4 class="sub-label" style="color:#8B94B3">A MINHA AVALIAÇÃO ESTRATÉGICA</h4>
+<p>A alternativa B, combinada com um eventual adiamento limitado da alternativa D, oferece uma possibilidade de adaptação sem abandonar a identidade central da AlibiJá. Não criaria uma nova aplicação apenas para responder às críticas, mas também não ignoraria um problema de interpretação que pode comprometer o lançamento.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-11" class="chapter" data-chapter-id="11">
+          <header class="chapter-header" style="--accent:#BE8D7D">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#BE8D7D"></span>
+              <span>CAPÍTULO 11 DE 13</span>
+            </div>
+            <h2>11 — Curveball: decisão e adaptação</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Decisão e preservação da identidade da marca</h3>
+<p>A decisão que tomaria seria reposicionar a AlibiJá como uma ferramenta de autonomia, segurança e saída discreta de situações desconfortáveis.</p>
+<p>Manteria a funcionalidade central das chamadas simuladas, mas alteraria a forma como esta é apresentada ao público.</p>
+<p>A comunicação não deveria incentivar a utilização da aplicação para manipular relações pessoais, inventar desculpas por conveniência ou promover comportamentos desonestos. Deveria apresentar situações em que uma pessoa pode necessitar de uma alternativa discreta para abandonar um contexto desconfortável.</p>
+<p>Considero que esta reformulação permite preservar a identidade do negócio, enquanto responde às preocupações manifestadas pelo público.</p>
+<h4 class="sub-label" style="color:#BE8D7D">SÍNTESE DA DECISÃO</h4>
+<p>Reposicionar, testar e lançar apenas quando existirem condições adequadas.</p>
+<h4 class="sub-label" style="color:#BE8D7D">SALVAGUARDAS E RIGOR NA EXECUÇÃO</h4>
+<p class="bullet">• Flexibilidade de calendário: estaria disponível para adiar temporariamente o lançamento caso os testes demonstrassem que a nova comunicação ainda não era suficientemente clara.</p>
+<p class="bullet">• Prioridade à confiança: avançar apenas para cumprir uma data poderia comprometer a confiança necessária ao desenvolvimento do projeto.</p>
+<p class="bullet">• Responsabilidade tecnológica: não anunciaria a funcionalidade SOS como resposta imediata à crise, uma vez que a sua implementação continua sujeita a validação.</p>
+<p class="bullet">• Coerência: o objetivo seria corrigir a interpretação da proposta de valor sem fazer promessas que a aplicação ainda não consegue cumprir.</p></section>
+<section class="doc-section"><h3>Reposicionamento e comunicação</h3>
+<h4 class="sub-label" style="color:#BE8D7D">NOVA MENSAGEM DE POSICIONAMENTO PROPOSTA</h4>
+<blockquote class="acad-quote" style="border-left-color:#BE8D7D"><p>«A AlibiJá ajuda pessoas a recuperar autonomia e encontrar uma forma discreta de sair de situações em que não se sintam confortáveis ou seguras.»</p></blockquote>
+<p>O novo posicionamento procuraria distinguir a finalidade do serviço de uma interpretação associada à promoção de comportamentos desonestos.</p>
+<p>A comunicação deveria utilizar uma linguagem responsável e exemplos centrados na autonomia pessoal.</p>
+<p>A identidade que pretendo preservar consiste em disponibilizar uma ferramenta acessível que permita ao utilizador recuperar algum controlo sobre uma situação desconfortável.</p>
+<p>Não preservaria mensagens ou materiais promocionais que incentivassem interpretações incompatíveis com a finalidade do projeto. Esta alteração representa uma adaptação estratégica, e não uma substituição da identidade do negócio.</p>
+<h4 class="sub-label" style="color:#BE8D7D">O QUE PRESERVARIA (NÚCLEO DA IDENTIDADE)</h4>
+<p class="bullet">• A finalidade de segurança.</p>
+<p class="bullet">• A autonomia pessoal.</p>
+<p class="bullet">• A funcionalidade de chamadas simuladas.</p>
+<p class="bullet">• A discrição.</p>
+<p class="bullet">• A intenção de acesso gratuito.</p>
+<h4 class="sub-label" style="color:#BE8D7D">O QUE ADAPTARIA (EXPRESSÃO NO MERCADO)</h4>
+<p class="bullet">• A mensagem publicitária e os exemplos apresentados.</p>
+<p class="bullet">• A comunicação nas redes sociais.</p>
+<p class="bullet">• A explicação das funcionalidades e dos seus limites.</p>
+<p class="bullet">• A estratégia de lançamento e a comunicação com parceiros locais.</p></section>
+<section class="doc-section"><h3>Plano operacional de 14 dias</h3>
+<h4 class="sub-label" style="color:#BE8D7D">DIAS 1–2 — COMPREENDER E RESPONDER</h4>
+<p>Analisar os principais comentários e críticas, suspender os materiais promocionais potencialmente problemáticos, reconhecer as preocupações do público e contactar o potencial parceiro local.</p>
+<h4 class="sub-label" style="color:#BE8D7D">DIAS 3–5 — INVESTIGAR</h4>
+<p>Realizar entrevistas exploratórias com pessoas do mercado internacional, identificar as principais razões da interpretação negativa e compreender as diferenças culturais relevantes.</p>
+<h4 class="sub-label" style="color:#BE8D7D">DIAS 6–8 — REFORMULAR</h4>
+<p>Desenvolver uma nova proposta de comunicação, criar materiais promocionais alternativos e melhorar a explicação da finalidade e dos limites da aplicação.</p>
+<h4 class="sub-label" style="color:#BE8D7D">DIAS 9–12 — TESTAR</h4>
+<p>Apresentar a comunicação reformulada a potenciais utilizadores locais. Avaliar se compreendem a finalidade de segurança, autonomia e discrição. Partilhar a estratégia revista com o potencial parceiro.</p>
+<h4 class="sub-label" style="color:#BE8D7D">DIAS 13–14 — DECIDIR</h4>
+<p>Avaliar os resultados dos testes, a preparação operacional e a possibilidade de retomar a colaboração. Se a nova proposta for compreendida e os requisitos essenciais estiverem assegurados, ponderar avançar. Caso contrário, adiar o lançamento.</p>
+<blockquote class="acad-quote" style="border-left-color:#BE8D7D"><p>«O cumprimento do calendário não deve ser mais importante do que a confiança e a responsabilidade perante os utilizadores.»</p></blockquote></section>
+
+    <figure class="board-fig" style="--accent:#BE8D7D">
+      <div class="board-frame">
+        <img src="../assets/aistudio/03_curveball_14_dias_documento_06d31450.png" alt="Representação visual do plano operacional hipotético de 14 dias proposto individualmente em resposta à Internationalisation Curveball (dias 1–2, 3–5, 6–8, 9–12 e decisão final nos dias 13–14)." />
+      </div>
+      <figcaption><span class="fig-num">Quadro Visual 04 (Plano Operacional de 14 Dias)</span> — Representação visual do plano operacional hipotético de 14 dias proposto individualmente em resposta à Internationalisation Curveball (dias 1–2, 3–5, 6–8, 9–12 e decisão final nos dias 13–14).</figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Proposta hipotética de comunicado público</h3>
+<h4 class="sub-label" style="color:#BE8D7D">PROPOSTA HIPOTÉTICA DE COMUNICADO PÚBLICO</h4>
+<blockquote class="acad-quote" style="border-left-color:#BE8D7D"><p>«A AlibiJá nasceu com o objetivo de apoiar a autonomia das pessoas em situações desconfortáveis.</p>
+<p>Reconhecemos que a nossa comunicação pode ter gerado uma interpretação diferente da finalidade do serviço.</p>
+<p>Estamos a ouvir as preocupações manifestadas e a rever a forma como apresentamos a solução, de modo a tornar a nossa proposta de valor mais clara e responsável.</p>
+<p>O nosso compromisso é desenvolver uma ferramenta acessível que respeite a autonomia, a segurança e a privacidade dos utilizadores.»</p></blockquote>
+<h4 class="sub-label" style="color:#BE8D7D">REFLEXÃO SOBRE A POSTURA DE COMUNICAÇÃO</h4>
+<p class="bullet">• Reconhecimento sem defensividade: considero que a resposta pública deveria reconhecer as preocupações manifestadas sem atacar os consumidores nem tentar desvalorizar as críticas.</p>
+<p class="bullet">• Escuta ativa: a empresa deveria demonstrar disponibilidade para ouvir, compreender e melhorar.</p>
+<p class="bullet">• Prudência nas promessas: também procuraria evitar promessas exageradas ou mensagens defensivas.</p>
+<p class="bullet">• Coerência entre palavras e ações: a comunicação de crise deveria ser acompanhada por ações concretas de investigação, reformulação e teste.</p>
+<p>Uma declaração pública, por si só, não resolve um problema de confiança.</p></section>
+<section class="doc-section"><h3>Gestão da relação com o parceiro local</h3>
+<p>A suspensão da colaboração por parte de um potencial parceiro local representa um sinal importante de que a proposta de valor pode não estar a ser compreendida da forma pretendida.</p>
+<p>A minha primeira decisão seria contactar o parceiro para compreender as suas preocupações. Não assumiria automaticamente que a colaboração estava definitivamente perdida.</p>
+<p>Apresentaria a finalidade original da AlibiJá, reconheceria os problemas de interpretação e explicaria as alterações que pretendemos realizar.</p>
+<p>Partilharia também os resultados dos novos testes, caso fossem positivos, demonstrando que a reformulação foi fundamentada na investigação.</p>
+<p>O objetivo seria reconstruir a confiança através de transparência, e não exercer pressão para recuperar imediatamente a parceria.</p>
+<h4 class="sub-label" style="color:#BE8D7D">CENÁRIO ALTERNATIVO &amp; RIGOR DOCUMENTAL</h4>
+<p>Caso o parceiro decidisse manter a suspensão, procuraria compreender essa decisão e estudar outras possibilidades de colaboração.</p>
+<p>No entanto, não apresentaria um novo parceiro como confirmado sem existir um acordo efetivo.</p>
+<h4 class="sub-label" style="color:#BE8D7D">POR QUE IMPORTAM OS PARCEIROS LOCAIS?</h4>
+<p>A existência de parceiros locais pode ser especialmente importante na internacionalização, porque permite compreender melhor o mercado, as diferenças culturais e as expectativas dos consumidores.</p></section>
+<section class="doc-section"><h3>Recursos, fundamentação e indicadores</h3>
+<p>Uma crise de reputação pode obrigar uma empresa a rever o seu investimento inicial, os custos de comunicação e as previsões de adesão.</p>
+<p>No caso da AlibiJá, a necessidade de desenvolver novos materiais, realizar entrevistas adicionais e testar o posicionamento poderia aumentar os custos de preparação do lançamento.</p>
+<p>Por essa razão, procuraria identificar as despesas essenciais e suspender temporariamente aquelas que poderiam ampliar a divulgação de uma mensagem ainda não validada.</p>
+<p>Também reveria as previsões de utilização e eventuais receitas institucionais, considerando que o parceiro local suspendeu a colaboração. Não assumiria que o contrato ou financiamento potencial se encontra garantido.</p>
+<p>A minha decisão fundamenta-se na abordagem centrada no utilizador do Design Thinking, na necessidade de adaptação cultural, na importância da confiança e na distinção entre proposta de valor e comunicação, considerando também o princípio da sustentabilidade financeira (Business Model Canvas e Lean Canvas).</p>
+<h4 class="sub-label" style="color:#BE8D7D">INDICADORES DE DECISÃO PARA A RETOMA</h4>
+<h4 class="sub-label" style="color:#BE8D7D">01. Compreensão da proposta de valor pelos utilizadores locais.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">02. Confiança manifestada nos testes da nova comunicação.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">03. Persistência ou redução da interpretação negativa.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">04. Custos adicionais de reformulação e testes.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">05. Preparação técnica do serviço.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">06. Interesse efetivo de potenciais parceiros.</h4>
+<h4 class="sub-label" style="color:#BE8D7D">07. Cobertura financeira do funcionamento.</h4>
+<p>Nota de rigor: não são atribuídos valores numéricos ou percentagens sem dados recolhidos.</p></section>
+
+      <section class="doc-section">
+        <h3>Evolução do raciocínio individual na Internationalisation Curveball</h3>
+        <p>Em resposta individual ao desafio atribuído em aula (08/12/2026), o meu raciocínio evoluiu progressivamente da leitura imediata da crise reputacional para uma decisão estruturada, assente nas metodologias trabalhadas ao longo da unidade curricular:</p>
+        <div class="evo-grid" style="--accent:#BE8D7D">
+          
+              <div class="evo-step">
+                <div class="evo-num" style="color:#BE8D7D">01</div>
+                <div class="evo-stage">Reação inicial</div>
+                <p>Reconhecimento imediato de que a viralidade negativa distorcia a finalidade original da AlibiJá, associando-a a desonestidade em vez de autonomia e segurança pessoal.</p>
+              </div>
+            
+              <div class="evo-step">
+                <div class="evo-num" style="color:#BE8D7D">02</div>
+                <div class="evo-stage">Compreensão do impacto</div>
+                <p>Análise estruturada das consequências reputacionais, comerciais, financeiras, estratégicas e institucionais — incluindo o peso da suspensão de um potencial parceiro local no modelo B2B.</p>
+              </div>
+            
+              <div class="evo-step">
+                <div class="evo-num" style="color:#BE8D7D">03</div>
+                <div class="evo-stage">Avaliação das alternativas</div>
+                <p>Comparação crítica de quatro caminhos possíveis (manter sem alterações, reposicionar, alterar profundamente o serviço ou adiar temporariamente), pesando vantagens, riscos e preservação da identidade.</p>
+              </div>
+            
+              <div class="evo-step">
+                <div class="evo-num" style="color:#BE8D7D">04</div>
+                <div class="evo-stage">Reposicionamento</div>
+                <p>Escolha fundamentada pelo reposicionamento comunicacional centrado em segurança, discrição e autonomia, mantendo a funcionalidade central e a coerência ética do projeto.</p>
+              </div>
+            
+              <div class="evo-step">
+                <div class="evo-num" style="color:#BE8D7D">05</div>
+                <div class="evo-stage">Validação antes do lançamento</div>
+                <p>Condicionamento do arranque à verificação empírica da confiança e adequação cultural no plano de 14 dias, aceitando o adiamento temporário caso não existam condições adequadas.</p>
+              </div>
+            
+        </div>
+        <p class="method-note">Nota de rigor: esta síntese documenta exclusivamente o raciocínio individual desenvolvido para o cenário hipotético atribuído em aula, não atribuindo estas decisões ao grupo nem relatando eventos ou resultados efetivamente ocorridos.</p>
+      </section>
+    
+<section class="doc-section"><h3>Síntese da resposta individual</h3>
+<p>Este cenário permitiu-me compreender que internacionalizar uma solução não significa apenas conseguir introduzi-la num novo mercado. Significa também possuir capacidade de resposta perante mudanças, interpretações inesperadas e dificuldades que podem afetar a estratégia inicialmente definida.</p>
+<p>A Curveball levou-me a relacionar várias aprendizagens da unidade curricular: empatia para compreender as críticas, definição do verdadeiro problema, ideação de alternativas, prototipagem e teste de nova comunicação, análise cultural e avaliação de recursos no modelo de negócio.</p>
+<p>A minha proposta final não consiste em abandonar a AlibiJá, mas em preservar a sua finalidade de segurança e adaptar a forma como é apresentada e introduzida no mercado.</p>
+<p>Considero que a capacidade de reconhecer um problema e mudar de direção constitui uma competência fundamental nos negócios internacionais.</p>
+<blockquote class="acad-quote" style="border-left-color:#BE8D7D"><p>«Adaptar não significa desistir da identidade. Significa encontrar uma nova forma de a preservar.»</p></blockquote>
+<p>Depois da tempestade — Clareza renovada sobre a proposta de valor e o mercado.</p>
+<h4 class="sub-label" style="color:#BE8D7D">ARTICULAÇÃO DE CONCEITOS DA UC NA CURVEBALL</h4>
+<p class="bullet">• Empatia &amp; Definição: ouvir críticas antes de reagir e isolar a causa da má interpretação.</p>
+<p class="bullet">• Ideação, Prototipagem &amp; Teste: reformular mensagens e validá-las localmente.</p>
+<p class="bullet">• Cultura &amp; Modelo de Negócio: alinhar posicionamento, parcerias e sustentabilidade.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-12" class="chapter" data-chapter-id="12">
+          <header class="chapter-header" style="--accent:#AD9F8B">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#AD9F8B"></span>
+              <span>CAPÍTULO 12 DE 13</span>
+            </div>
+            <h2>12 — Reflexão e evolução pessoal</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Crescimento pessoal e profissional</h3>
+<p>Ao refletir sobre o meu percurso nesta unidade curricular, reconheço que uma das aprendizagens mais importantes foi compreender a relação entre criatividade e responsabilidade.</p>
+<p>Sempre me identifiquei com a possibilidade de pensar de forma diferente e desenvolver ideias originais. Contudo, o projeto AlibiJá permitiu-me perceber que uma boa ideia necessita de investigação, capacidade de execução e validação.</p>
+<p>O meu papel como entrevistadora ajudou-me a compreender a importância de ouvir pessoas reais e de não assumir que conheço todas as suas necessidades.</p>
+<p>A proposta do modo SOS permitiu-me explorar a criatividade, mas também perceber que uma funcionalidade relacionada com a segurança exige uma avaliação responsável.</p>
+<p>As dificuldades de colaboração mostraram-me a necessidade de desenvolver competências de comunicação, gestão de conflitos e organização.</p>
+<p>O feedback sobre o protótipo reforçou a importância de tornar ideias concretas e aceitar opiniões externas. Finalmente, a Curveball permitiu-me compreender como as diferenças culturais e as alterações inesperadas podem obrigar uma empresa a rever as suas decisões.</p>
+<p>Considero que estas aprendizagens são relevantes não apenas para este projeto, mas também para a minha evolução profissional.</p>
+<h4 class="sub-label" style="color:#AD9F8B">CRIATIVIDADE COM RIGOR</h4>
+<p>Unir pensamento original a evidências, validação e responsabilidade ética.</p>
+<h4 class="sub-label" style="color:#AD9F8B">ESCUTA ATIVA DO UTILIZADOR</h4>
+<p>Substituir suposições internas por contacto direto com potenciais utilizadoras.</p>
+<h4 class="sub-label" style="color:#AD9F8B">COLABORAÇÃO E GESTÃO</h4>
+<p>Comunicar, gerir divergências e estruturar responsabilidades em equipa.</p>
+<h4 class="sub-label" style="color:#AD9F8B">ADAPTABILIDADE INTERNACIONAL</h4>
+<p>Rever posicionamento e estratégia perante choques culturais ou reputacionais.</p></section>
+<section class="doc-section"><h3>Análise retrospetiva: o que faria diferente</h3>
+<p>Se voltasse a desenvolver este projeto, procuraria melhorar alguns aspetos do meu percurso.</p>
+<p>Em primeiro lugar, organizaria de forma mais clara as responsabilidades dentro do grupo. Criaria um registo das tarefas, dos responsáveis e das principais decisões, permitindo acompanhar melhor a evolução do trabalho.</p>
+<p>Em segundo lugar, procuraria estruturar melhor a investigação através das entrevistas. Utilizaria perguntas mais abertas, registaria as respostas de forma sistemática e procuraria incluir pessoas com perfis mais diversificados.</p>
+<p>Também distinguiria desde o início as hipóteses das funcionalidades efetivamente validadas. No caso do modo SOS, procuraria compreender antecipadamente as condições técnicas, jurídicas e operacionais necessárias.</p>
+<p>Relativamente à internacionalização, desenvolveria uma comparação estruturada de mercados antes de assumir uma estratégia de disponibilidade mundial. Por fim, procuraria validar o modelo de financiamento em paralelo com o desenvolvimento da aplicação.</p>
+<p>Acredito que estas alterações permitiriam tomar decisões mais fundamentadas e melhorar a organização do projeto.</p>
+<h4 class="sub-label" style="color:#AD9F8B">1. Governação do grupo</h4>
+<p>Registo claro de tarefas, responsáveis e decisões desde o início.</p>
+<h4 class="sub-label" style="color:#AD9F8B">2. Rigor nas entrevistas</h4>
+<p>Perguntas mais abertas, registo sistemático e perfis mais diversificados.</p>
+<h4 class="sub-label" style="color:#AD9F8B">3. Separação hipótese vs. validação</h4>
+<p>Avaliar antecipadamente viabilidade técnica e jurídica (ex.: modo SOS).</p>
+<h4 class="sub-label" style="color:#AD9F8B">4. Seleção estruturada de mercados</h4>
+<p>Comparar critérios objetivos antes de assumir presença global.</p>
+<h4 class="sub-label" style="color:#AD9F8B">5. Financiamento em paralelo</h4>
+<p>Testar a viabilidade institucional enquanto o produto evolui.</p>
+<blockquote class="acad-quote" style="border-left-color:#AD9F8B"><p>«Reconhecer aquilo que faria diferente não desvaloriza o trabalho — comprova que aprendi.»</p></blockquote></section>
+<section class="doc-section"><h3>Memórias das entrevistas</h3>
+<p>Um dos momentos que mais me marcou durante o percurso foi a realização das entrevistas com a Zânia, sobretudo o episódio de que me recordo como o das senhoras dos iPhones.</p>
+<p>Foi um momento muito engraçado e acabou por ficar na minha memória.</p>
+<p>Considero importante incluir esta experiência porque um percurso académico não é constituído apenas por avaliações e resultados. Também é feito de pessoas, momentos inesperados, conversas e experiências partilhadas.</p>
+<p>A realização das entrevistas permitiu-me desenvolver competências e, ao mesmo tempo, viver alguns dos momentos mais divertidos deste projeto.</p>
+<p>Por isso, esta memória representa uma dimensão pessoal do meu Diário de Bordo. Não é apenas uma evidência de trabalho académico, mas também uma recordação de uma experiência que gostei de viver.</p>
+<blockquote class="acad-quote" style="border-left-color:#AD9F8B"><p>«Algumas aprendizagens ficam nos apontamentos. Outras ficam simplesmente na memória.»</p></blockquote></section>
+
+    <div class="media-duo" style="--accent:#AD9F8B">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.21.56_b794ccab.jpeg" alt="Momento informal de descontração com colegas durante o semestre." />
+        </div>
+        <figcaption><span class="fig-num">Figura 16</span> — Momento informal de descontração com colegas durante o semestre.</figcaption>
+      </figure>
+      <figure class="gif-plate compact gif-portrait" style="--accent:#AD9F8B">
+        <div class="gif-header">
+          <span class="gif-dot"></span>
+          <span class="gif-tag">SEQUÊNCIA 07 · GIF ANIMADO</span>
+        </div>
+        <div class="gif-main-frame">
+          <img src="./gifs/ch12-corredor-ipam.gif" class="animatable-gif" data-gif-src="./gifs/ch12-corredor-ipam.gif" data-static-src="./frames/ch12-corredor-ipam-key.jpg" alt="Momento espontâneo de descontração com uma colega nos corredores do IPAM entre sessões (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip">
+      <div class="strip-cell">
+        <img src="./frames/ch12-corredor-ipam-f1.jpg" alt="Fotograma 1" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch12-corredor-ipam-f2.jpg" alt="Fotograma 2" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch12-corredor-ipam-f3.jpg" alt="Fotograma 3" />
+        <span class="strip-idx">03</span>
+      </div></div>
+        <figcaption>
+          <span class="fig-num">Sequência 07</span> — Momento espontâneo de descontração com uma colega nos corredores do IPAM entre sessões (sequência animada GIF e fotogramas de compatibilidade).
+        </figcaption>
+      </figure>
+    </div>
+  
+<section class="doc-section"><h3>Competências e objetivos futuros</h3>
+<p>Esta unidade curricular permitiu-me desenvolver competências que considero importantes para futuros projetos académicos e profissionais.</p>
+<p>Aprendi a fazer entrevistas, a valorizar as opiniões dos consumidores e a compreender a importância de relacionar uma solução com uma necessidade concreta.</p>
+<p>Desenvolvi também a minha capacidade de contribuir criativamente para um projeto coletivo. A experiência de trabalho em equipa mostrou-me a necessidade de melhorar a organização e a gestão de conflitos.</p>
+<p>A análise dos modelos de negócio permitiu-me compreender que uma ideia necessita de sustentabilidade financeira. A internacionalização demonstrou-me a importância de compreender diferenças culturais e condições específicas de cada mercado. A Curveball reforçou a necessidade de saber adaptar decisões perante acontecimentos inesperados.</p>
+<p>No futuro, quero continuar a desenvolver competências de investigação, comunicação, pensamento crítico, gestão de projetos e análise de mercados. Considero que criatividade e pensamento crítico se complementam: quero continuar a ter ideias diferentes, mas também aprender a questioná-las, fundamentá-las e reconhecer quando precisam de mudar.</p>
+<p>Síntese de competências desenvolvidas</p>
+<p>Investigação e análise de evidências; empatia e comunicação; criatividade aplicada; trabalho em equipa; gestão de projetos e do tempo; análise de mercados; sustentabilidade financeira; adaptação estratégica.</p></section>
+          </div>
+        </article>
+      
+
+        <article id="cap-13" class="chapter" data-chapter-id="13">
+          <header class="chapter-header" style="--accent:#B5A5C2">
+            <div class="chapter-eyebrow">
+              <span class="chapter-swatch" style="background:#B5A5C2"></span>
+              <span>CAPÍTULO 13 DE 13</span>
+            </div>
+            <h2>13 — Arquivo, referências e conclusão</h2>
+          </header>
+          <div class="chapter-body">
+            <section class="doc-section"><h3>Memórias em imagem</h3>
+<p>Estas fotografias representam diferentes momentos do meu percurso académico. Cada uma contribui para recordar uma experiência, uma aprendizagem ou uma etapa do desenvolvimento do projeto.</p></section>
+<section class="doc-section"><h3>Registos complementares</h3>
+<p>O arquivo reúne registos pessoais e de aula distribuídos pelos capítulos anteriores. As legendas identificam apenas o contexto confirmado.</p></section>
+
+    <div class="fig-pair" style="--accent:#B5A5C2">
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17-1_d1b05061.jpeg" alt="Colegas na fase final de organização do projeto em sala de aula no IPAM." />
+        </div>
+        <figcaption><span class="fig-num">Figura 17</span> — Colegas na fase final de organização do projeto em sala de aula no IPAM.</figcaption>
+      </figure>
+      <figure class="photo-fig fig-cell">
+        <div class="fig-frame">
+          <img src="../assets/aistudio/WhatsApp-Image-2026-12-08-at-16.23.17_22f0d754.jpeg" alt="Colegas em momento de pausa durante as últimas sessões do semestre." />
+        </div>
+        <figcaption><span class="fig-num">Figura 18</span> — Colegas em momento de pausa durante as últimas sessões do semestre.</figcaption>
+      </figure>
+    </div>
+  
+
+    <figure class="gif-plate standard gif-portrait" style="--accent:#B5A5C2">
+      <div class="gif-header">
+        <span class="gif-dot"></span>
+        <span class="gif-tag">REGISTO AUDIOVISUAL 08 · SEQUÊNCIA ANIMADA (216×384)</span>
+      </div>
+      <div class="gif-stage">
+        <div class="gif-main-frame">
+          <img src="./gifs/ch13-campus-pausa.gif" class="animatable-gif" data-gif-src="./gifs/ch13-campus-pausa.gif" data-static-src="./frames/ch13-campus-pausa-key.jpg" alt="Momento de descontração com colegas fora das aulas, nos corredores e elevador do campus (sequência animada GIF e fotogramas de compatibilidade)." />
+        </div>
+        <div class="gif-strip" aria-label="Progressão temporal da sequência">
+          
+      <div class="strip-cell">
+        <img src="./frames/ch13-campus-pausa-f1.jpg" alt="Fotograma 1 da sequência 8" />
+        <span class="strip-idx">01</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch13-campus-pausa-f2.jpg" alt="Fotograma 2 da sequência 8" />
+        <span class="strip-idx">02</span>
+      </div>
+      <div class="strip-cell">
+        <img src="./frames/ch13-campus-pausa-f3.jpg" alt="Fotograma 3 da sequência 8" />
+        <span class="strip-idx">03</span>
+      </div>
+        </div>
+      </div>
+      <figcaption>
+        <span class="fig-num">Sequência 08</span> — Momento de descontração com colegas fora das aulas, nos corredores e elevador do campus (sequência animada GIF e fotogramas de compatibilidade).
+        <span class="gif-compat-note">Duração original do registo no website: 6,0 s (reprodução contínua integrada no capítulo 13 do website <em>EM PROCESSO.</em>).</span>
+      </figcaption>
+    </figure>
+  
+<section class="doc-section"><h3>Arquivo de evidências</h3>
+<p>Arquivo de evidências primárias e registos académicos, sujeito à autorização dos intervenientes identificáveis.</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 01</h4>
+<p>Guião das entrevistas • Data de registo: 19/11/2026, 15h01</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 02</h4>
+<p>Proposta individual de modo SOS • Data de registo: 19/11/2026, 16h05</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 03</h4>
+<p>Registos fotográficos das entrevistas — não disponibilizados como evidência identificada.</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 04</h4>
+<p>Áudios originais das entrevistas — mencionados no diário, mas não anexados.</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 05</h4>
+<p>Demonstração em vídeo do protótipo da AlibiJá — trabalho de grupo, capítulo 06.</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 06</h4>
+<p>Registos fotográficos do trabalho de grupo • Sessões em aula</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 07</h4>
+<p>Apontamentos das aulas — não anexados como documentos autónomos.</p>
+<h4 class="sub-label" style="color:#B5A5C2">DOCUMENTO 08</h4>
+<p>Cenário Internationalisation Curveball • Data de atribuição: 08/12/2026</p>
+<p>Nota de ética e privacidade: os registos são identificados segundo a sua origem. A sua disponibilização a terceiros depende da autorização dos intervenientes identificáveis.</p>
+<p>O guião de dez perguntas encontra-se transcrito no capítulo 04; a proposta individual de modo SOS é descrita no capítulo 05; o vídeo do protótipo está no capítulo 06; os registos de aula estão no capítulo 07; o cenário individual da Curveball está no capítulo 10. As gravações originais das entrevistas e os documentos autónomos não disponibilizados não são apresentados como anexos existentes.</p></section>
+<section class="doc-section"><h3>Referências bibliográficas e fontes primárias</h3>
+<h4 class="sub-label" style="color:#B5A5C2">REFERÊNCIAS DA UNIDADE CURRICULAR (FORMATO APA 7)</h4>
+<p>Silva, M. (2026). Laboratório de Internacionalização: Aula 1 — Introdução à unidade curricular [Diapositivos]. IPAM.</p>
+<p>Silva, M. (s.d.). Design Thinking [Diapositivos, Aula 2]. IPAM.</p>
+<p>Silva, M. (s.d.). Relatório: Revisão de literatura [Diapositivos, Aula 3]. IPAM.</p>
+<p>Silva, M. (s.d.). Design Thinking: Empatia [Diapositivos, Aula 4]. IPAM.</p>
+<p>Silva, M. (s.d.). Design Thinking: Prototipagem [Diapositivos, Aula 10]. IPAM.</p>
+<p>Silva, M. (s.d.). Business Model Canvas vs. Lean Canvas [Diapositivos, Aula 13]. IPAM.</p>
+<p>IPAM. (2026). Diário de Bordo 2026/2027: Laboratório de Internacionalização [Guião de trabalho individual].</p>
+<p>IPAM. (2026). Internationalisation Curveball [Desafio académico atribuído em aula].</p>
+<h4 class="sub-label" style="color:#B5A5C2">FONTES PRIMÁRIAS E EVIDÊNCIAS DO PERCURSO</h4>
+<p class="bullet">• Guião de entrevista da AlibiJá, registado em 19 de novembro de 2026.</p>
+<p class="bullet">• Proposta individual de modo SOS, registada em 19 de novembro de 2026.</p>
+<p class="bullet">• Registos pessoais da estudante ao longo do semestre.</p>
+<p class="bullet">• Entrevistas exploratórias realizadas a alunas do IPAM.</p>
+<p class="bullet">• Protótipo da AlibiJá desenvolvido pelo grupo.</p>
+<p class="bullet">• Fotografias do arquivo pessoal e académico.</p>
+<p>Nota metodológica: as referências identificam os materiais da unidade curricular e as fontes primárias utilizadas; não foram acrescentadas fontes que não constem do trabalho ou dos materiais disponibilizados.</p></section>
+
+      <section class="doc-section">
+        <h4 class="sub-label" style="color:#B5A5C2">FONTES ESTATÍSTICAS E DE MERCADO (SIMULAÇÃO DE INTERNACIONALIZAÇÃO — CAPÍTULO 09)</h4>
+        <p class="ref-hanging">Ministerio de Ciencia, Innovación y Universidades. (2025). Datos y cifras del Sistema Universitario Español: Publicación 2025-2026 (Tabela 3.1.1 — Estadística de Estudiantes Universitarios, Curso 2024-2025, dados provisórios). https://www.ciencia.gob.es/InfoGeneralPortal/documento/08f45793-116d-4df2-8ddd-207662c3c6ee<br/><span class="ref-note">Fonte oficial da dimensão do segmento universitário espanhol (1 827 272 estudantes em 2024/2025).</span></p>
+<p class="ref-hanging">Instituto Nacional de Estadística. (2025). Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares (TICH 2025). https://www.ine.es/dyngs/Prensa/TICH2025.htm<br/><span class="ref-note">Base de maturidade digital utilizada na simulação (96,3% da população entre os 16 e os 74 anos).</span></p>
+<p class="ref-hanging">Instituto Nacional de Estadística. (2026). Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares (TICH 2026). https://www.ine.es/dyngs/Prensa/TICH2026.htm<br/><span class="ref-note">Atualização contextual complementar (97,6% em 2026), referida sem alterar a base 2024/2025–2025 da simulação financeira.</span></p>
+<p class="ref-hanging">GameAndro. (s.d.). Fake Call – Prank [Aplicação móvel]. Google Play. https://play.google.com/store/apps/details?id=com.fakecallgame<br/><span class="ref-note">Referência funcional (+50 milhões de transferências globais acumuladas; não corresponde a quota de mercado espanhola).</span></p>
+      </section>
+    
+<section class="doc-section"><h3>Créditos e integridade académica</h3>
+<p>O Gemini foi utilizado pelo grupo para apoiar o desenvolvimento do protótipo da aplicação AlibiJá.</p>
+<p>Nota de integridade académica: ferramentas de inteligência artificial não são apresentadas como fontes de dados científicos ou estatísticos.</p>
+<p>Direção editorial: Paloma Alexandra Jones Manuel. Referência visual do website: HOLMCHROME, https://holmchrome.byholm.co/. Fotografias e vídeos: arquivo pessoal e académico, conforme as legendas. Desenvolvimento do website com apoio do Google AI Studio.</p></section>
+
+      <section class="doc-section credits-grid">
+        <div class="credit-box">
+          <h4 class="sub-label" style="color:#B5A5C2">ARQUIVO PESSOAL DA AUTORA</h4>
+          <p>Exclusivamente as dez fotografias e o registo em vídeo da infância (Capítulos 01 e 02) retratam Paloma Alexandra Jones Manuel e pertencem ao seu arquivo pessoal.</p>
+        </div>
+        <div class="credit-box">
+          <h4 class="sub-label" style="color:#B5A5C2">REGISTOS ACADÉMICOS E COLETIVOS</h4>
+          <p>Todas as restantes fotografias e registos audiovisuais atuais (incluindo registos de deslocações e quotidiano académico) documentam colegas, a docente Mafalda Silva, o campus do IPAM e a demonstração do protótipo coletivo AlibiJá.</p>
+        </div>
+        <div class="credit-box">
+          <h4 class="sub-label" style="color:#B5A5C2">RECURSOS AUDIOVISUAIS, BANDA SONORA E APOIO TECNOLÓGICO</h4>
+          <p>A versão digital interativa do website integra os oito vídeos originais em reprodução contínua e banda sonora ambiente de C418 (<em>Minecraft — Volume Alpha</em> e <em>Volume Beta</em>: Aria Math, Biome Fest, Sweden, Haggstrom, Living Mice, Wet Hands, Subwoofer Lullaby e Taswell), exclusivamente para audição no website (sem transferência). O apoio tecnológico (Gemini na prototipagem coletiva e apoio no desenvolvimento web) não substitui fontes científicas, jurídicas ou estatísticas verificáveis.</p>
+        </div>
+      </section>
+    
+<section class="doc-section"><h3>Conclusão</h3>
+<p>O encerramento da unidade curricular não representa o fim da minha aprendizagem. As ideias desenvolvidas, as dificuldades enfrentadas e as experiências do semestre permitiram-me compreender melhor o contexto dos negócios internacionais.</p>
+<p>Aprendi que criar uma solução exige mais do que criatividade. Exige investigação, empatia, capacidade de comunicação, responsabilidade e disponibilidade para aceitar que nem sempre teremos razão.</p>
+<p>Compreendi também que os imprevistos não representam necessariamente o fim de um projeto. Podem constituir oportunidades para questionar decisões, compreender novas perspetivas e encontrar melhores caminhos.</p>
+<p>O meu objetivo é continuar a desenvolver estas competências e aplicá-las em futuros projetos académicos e profissionais. Este percurso permitiu-me compreender que a capacidade de rever uma decisão perante novas evidências é tão importante como a própria definição da estratégia inicial.</p>
+<p>Paloma Alexandra Jones Manuel</p>
+<p>IPAM — dezembro de 2026</p></section>
+
+      <footer class="acad-colophon">
+        <div class="colophon-brand">EM PROCESSO.</div>
+        <div class="colophon-meta">
+          <span>Paloma Alexandra Jones Manuel · N.º 2251145 · Turma D02</span>
+          <span>CTeSP de Gestão de Negócios Internacionais · Laboratório de Internacionalização · Docente: Mafalda Silva · IPAM · 2026/2027</span>
+        </div>
+      </footer>
+    
+          </div>
+        </article>
+      
+  </div>
+  
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-motion-btn');
+      if (!btn) return;
+      var imgs = Array.prototype.slice.call(document.querySelectorAll('img.animatable-gif'));
+      var paused = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function apply() {
+        imgs.forEach(function (img) {
+          var target = paused ? img.getAttribute('data-static-src') : img.getAttribute('data-gif-src');
+          if (target && img.getAttribute('src') !== target) img.setAttribute('src', target);
+        });
+        btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+        btn.textContent = paused ? 'Retomar animações' : 'Pausar animações';
+      }
+      apply();
+      btn.addEventListener('click', function () {
+        paused = !paused;
+        apply();
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "HOLMCHROME",
+  "description": "Interactive 3D deformable 35mm analog film strip archive with seamless shared-element cinematic transitions, semantic search, and photographic research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+EM PROCESSO — materiais complementares
+
+01: capítulo 09, após a simulação de equivalência competitiva. O exemplo de quota de 10% é independente, exclusivamente didático e não representa dados reais. 18 270 contas ativas por aplicação é uma dimensão hipotética da categoria; o universo de estudantes é um dado oficial provisório.
+02: capítulo 09, após os cálculos. Cenários ilustrativos; não alteram o cenário base. O CSV permite recriar uma tabela HTML acessível.
+03: capítulo 11, junto do plano de 14 dias, sem substituir o texto.
+04: capítulo 06, junto da demonstração. Fotogramas reais extraídos do vídeo de 09/12/2026. Confirmar a designação visível no protótipo e se os fotogramas correspondem à AlibiJá. Não apresentar como validação técnica.
+
+Usar variantes _site no site e _documento no PDF/Word; não duplicar as duas variantes no mesmo suporte. Manter legendas e texto alternativo. Os quadros são propostas complementares, não novos resultados de investigação.
+
+Fonte oficial: https://www.ciencia.gob.es/dam/jcr%3A747444d8-7089-4b15-97e1-0fc27874e6a7/DatoyCifras_SUE2025_2026.pdf (tabela 3.1.1, p. 51).
+Concorrente: https://play.google.com/store/apps/details?id=com.fakecallgame
